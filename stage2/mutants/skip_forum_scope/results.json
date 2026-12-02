@@ -1,0 +1,185 @@
+{
+  "tested": 283,
+  "differences": [
+    {
+      "source": "own-vectors.json",
+      "id": "forum-no-authorization",
+      "actual": {
+        "binding": "valid",
+        "pre_execution_evidence": "executor_attested",
+        "discoverability": "complete",
+        "forum_acknowledgement": "valid_exact",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "valid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "open",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": []
+      },
+      "expected": {
+        "binding": "valid",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "complete",
+        "forum_acknowledgement": "invalid",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": [
+          "forum_terms_mismatch"
+        ]
+      },
+      "error": null
+    },
+    {
+      "source": "own-vectors.json",
+      "id": "forum-wildcard",
+      "actual": {
+        "binding": "valid",
+        "pre_execution_evidence": "executor_attested",
+        "discoverability": "complete",
+        "forum_acknowledgement": "valid_exact",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "valid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "open",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": []
+      },
+      "expected": {
+        "binding": "valid",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "complete",
+        "forum_acknowledgement": "invalid",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": [
+          "forum_terms_mismatch"
+        ]
+      },
+      "error": null
+    },
+    {
+      "source": "author-01",
+      "id": "b16-p03-c2-20",
+      "actual": {
+        "binding": "valid",
+        "pre_execution_evidence": "executor_attested",
+        "discoverability": "complete",
+        "forum_acknowledgement": "valid_exact",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "valid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "open",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": []
+      },
+      "expected": {
+        "access_binding": "indeterminate",
+        "binding": "valid",
+        "declared_effect": "none",
+        "discoverability": "complete",
+        "effect_acceptance": "not_required",
+        "effect_application": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_trigger": "not_applicable",
+        "filing_window_status": "indeterminate",
+        "forum_acknowledgement": "invalid",
+        "forum_operational_status": "not_checked",
+        "notice_evidence": "not_claimed",
+        "policy_freshness": "indeterminate",
+        "pre_execution_evidence": "indeterminate",
+        "reasons": [
+          "forum_terms_mismatch"
+        ],
+        "retrievability": "not_checked",
+        "selection_provenance": "unilateral"
+      },
+      "error": null
+    },
+    {
+      "source": "author-01",
+      "id": "b16-p03-forum-authorization",
+      "actual": {
+        "binding": "valid",
+        "pre_execution_evidence": "executor_attested",
+        "discoverability": "complete",
+        "forum_acknowledgement": "valid_exact",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "valid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "open",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": []
+      },
+      "expected": {
+        "access_binding": "indeterminate",
+        "binding": "valid",
+        "declared_effect": "none",
+        "discoverability": "complete",
+        "effect_acceptance": "not_required",
+        "effect_application": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_trigger": "not_applicable",
+        "filing_window_status": "indeterminate",
+        "forum_acknowledgement": "invalid",
+        "forum_operational_status": "not_checked",
+        "notice_evidence": "not_claimed",
+        "policy_freshness": "indeterminate",
+        "pre_execution_evidence": "indeterminate",
+        "reasons": [
+          "forum_terms_mismatch"
+        ],
+        "retrievability": "not_checked",
+        "selection_provenance": "unilateral"
+      },
+      "error": null
+    }
+  ]
+}

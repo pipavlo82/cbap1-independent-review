@@ -1,0 +1,581 @@
+[
+  {
+    "name": "A-identity",
+    "input": {
+      "$map": [
+        [
+          "raw",
+          {
+            "$bytes": "a801010259023ed2844ba201320446697373756572a05901eaa60101020103b00150414141414141414141414141414141410258208d446b2763be237fc5e6dfed8eabafec7a82bfcbf948d58e873b1f347491876c035820600dd85247139e5c0c8bfb2811101054a2460233fd4f57bfcfefff9bb097521b04666973737565720582186418c8065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a0407837668747470733a2f2f666f72756d2e6578616d706c652f781c68747470733a2f2f666f72756d2e6578616d706c652f7375626d697465666f72756d08827568747470733a2f2f706f6c2e6578616d706c652f3058206fd57803a75fd1d669fb00312790fc08736ce5387016de39a2029faf00c35ab909827568747470733a2f2f706f6c2e6578616d706c652f315820e9b961dd28dc82c4b78d494203d53ae8989892df96f2d21dc6ece0f1a7aed4c50a8201181e0b81000c827568747470733a2f2f706f6c2e6578616d706c652f325820708ee741b9775963294db28113bf6dd1872888a2556fbc8d3fea3119ea366d6e0d8183037768747470733a2f2f6163636573732e6578616d706c652f19012c0e185a0f19012c10504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e04820058208e18f5c41d4734676d3790cf7b3ab79f7d75808e5676378663a69ff361344677058006666973737565725840586666666666666666666666666666666666666666666666666666666666666601000000000000000000000000000000000000000000000000000000000000000358ffd2844aa201320445666f72756da058ada9010102020358202bc23e8e54b0214eec325db569b2687967b3b5fffc63f0b135a33d198f7c2ef304185a0519012c06827568747470733a2f2f706f6c2e6578616d706c652f335820e34923e89904f63c86b50de647209d99c992a1bf4d1a61f6115472923ff458b607827568747470733a2f2f706f6c2e6578616d706c652f345820306a47f320f1908bfb8f9c6492bdc181eb5aa48630871a77cbe3a49b9fa1aa5808185a0965666f72756d58409bb9987c6167827bbe854b84d52b300a9d5e6f7b9346fe7efb27a37ee94c67df1854d7e178ce78fae62eed6ecea8a7f2a13373285d023557b0a3eef680880b050458e1d2844ba201320446697373756572a0588eaa010102030350414141414141414141414141414141410466697373756572056f73796e7468657469632d6167656e74065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a040718640818c809582082a47121d3961f4371399d7688b98fff90707e6727113e3d67ba0f719a94fad90a504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e5840586666666666666666666666666666666666666666666666666666666666666601000000000000000000000000000000000000000000000000000000000000000558f6d2844da2013204486578656375746f72a058a1aa010102040358208af7642e8d95c002d6a82b2bf6e9ec2e6f132f62f1f1403406e5f50506533ff8045041414141414141414141414141414141055820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a0406582082a47121d3961f4371399d7688b98fff90707e6727113e3d67ba0f719a94fad9070108186e09504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e0a686578656375746f725840cd2132b423121f388178328fd1b2536462d29c9bdce723e1857e10e7cc2a218008aad0ff8392a8c7102d0952000216ed1b043372f18df4e58824dd649012db060658f6d2844da2013204486578656375746f72a058a1aa010102050358208af7642e8d95c002d6a82b2bf6e9ec2e6f132f62f1f1403406e5f50506533ff80458208564d34690c1e910aaad7342a13b8994ddea162a639c93bba3b5aaf040f7a1bf055041414141414141414141414141414141065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a04070108187809504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e0a686578656375746f725840a3155e423e851419d6d77762bbb109c7088f5eba6cab45a07e1acf7944cba8906836745fa8fc15a1124d24cf3067c08271703e7818e67b7d94ae5476850675050758246c6f63616c2073796e74686574696320616374696f6e3b206e6f20657865637574696f6e0885825820306a47f320f1908bfb8f9c6492bdc181eb5aa48630871a77cbe3a49b9fa1aa584f6f706171756520706f6c69637920348258206fd57803a75fd1d669fb00312790fc08736ce5387016de39a2029faf00c35ab94f6f706171756520706f6c6963792030825820708ee741b9775963294db28113bf6dd1872888a2556fbc8d3fea3119ea366d6e4f6f706171756520706f6c6963792032825820e34923e89904f63c86b50de647209d99c992a1bf4d1a61f6115472923ff458b64f6f706171756520706f6c6963792033825820e9b961dd28dc82c4b78d494203d53ae8989892df96f2d21dc6ece0f1a7aed4c54f6f706171756520706f6c6963792031"
+          }
+        ],
+        [
+          "verification_time",
+          125
+        ],
+        [
+          "expected_atp",
+          {
+            "$bytes": "600dd85247139e5c0c8bfb2811101054a2460233fd4f57bfcfefff9bb097521b"
+          }
+        ],
+        [
+          "trust",
+          [
+            {
+              "$map": [
+                [
+                  "role",
+                  "issuer-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "697373756572"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "0100000000000000000000000000000000000000000000000000000000000000"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "forum-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "666f72756d"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "dafd8eadcf2f5be81e973a3fba491f916c9c9e0b9e48bc87e735b2c025017dfa"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  "forum-id-authorization",
+                  "https://forum.example/"
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "executor-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "6578656375746f72"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "9a26eceb7d4b881f90531ba4d96c977fa5c20931d23c3a5ddad419019bd59d2d"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "executor-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "6578656375746f7232"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "f3dfad0c859abae38f1bca77df8e660c605399f007bf56ed8150cbceda499d80"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    "expected": {
+      "binding": "invalid",
+      "pre_execution_evidence": "indeterminate",
+      "discoverability": "indeterminate",
+      "forum_acknowledgement": "indeterminate",
+      "forum_operational_status": "not_checked",
+      "selection_provenance": "indeterminate",
+      "access_binding": "invalid",
+      "notice_evidence": "not_claimed",
+      "retrievability": "not_checked",
+      "filing_window_status": "indeterminate",
+      "policy_freshness": "indeterminate",
+      "declared_effect": "indeterminate",
+      "effect_acceptance": "indeterminate",
+      "effect_trigger": "indeterminate",
+      "effect_ordering": "indeterminate",
+      "effect_application": "indeterminate",
+      "reasons": [
+        "cpo_invalid"
+      ]
+    }
+  },
+  {
+    "name": "A-order2",
+    "input": {
+      "$map": [
+        [
+          "raw",
+          {
+            "$bytes": "a801010259023ed2844ba201320446697373756572a05901eaa60101020103b00150414141414141414141414141414141410258208d446b2763be237fc5e6dfed8eabafec7a82bfcbf948d58e873b1f347491876c035820600dd85247139e5c0c8bfb2811101054a2460233fd4f57bfcfefff9bb097521b04666973737565720582186418c8065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a0407837668747470733a2f2f666f72756d2e6578616d706c652f781c68747470733a2f2f666f72756d2e6578616d706c652f7375626d697465666f72756d08827568747470733a2f2f706f6c2e6578616d706c652f3058206fd57803a75fd1d669fb00312790fc08736ce5387016de39a2029faf00c35ab909827568747470733a2f2f706f6c2e6578616d706c652f315820e9b961dd28dc82c4b78d494203d53ae8989892df96f2d21dc6ece0f1a7aed4c50a8201181e0b81000c827568747470733a2f2f706f6c2e6578616d706c652f325820708ee741b9775963294db28113bf6dd1872888a2556fbc8d3fea3119ea366d6e0d8183037768747470733a2f2f6163636573732e6578616d706c652f19012c0e185a0f19012c10504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e04820058208e18f5c41d4734676d3790cf7b3ab79f7d75808e5676378663a69ff361344677058006666973737565725840d4b4f5784868c3020403246717ec169ff79e26608ea126a1ab69ee77d1b1671203000000000000000000000000000000000000000000000000000000000000000358ffd2844aa201320445666f72756da058ada9010102020358202bc23e8e54b0214eec325db569b2687967b3b5fffc63f0b135a33d198f7c2ef304185a0519012c06827568747470733a2f2f706f6c2e6578616d706c652f335820e34923e89904f63c86b50de647209d99c992a1bf4d1a61f6115472923ff458b607827568747470733a2f2f706f6c2e6578616d706c652f345820306a47f320f1908bfb8f9c6492bdc181eb5aa48630871a77cbe3a49b9fa1aa5808185a0965666f72756d58409bb9987c6167827bbe854b84d52b300a9d5e6f7b9346fe7efb27a37ee94c67df1854d7e178ce78fae62eed6ecea8a7f2a13373285d023557b0a3eef680880b050458e1d2844ba201320446697373756572a0588eaa010102030350414141414141414141414141414141410466697373756572056f73796e7468657469632d6167656e74065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a040718640818c80958202b242bf9e046b587d20afb0ceb330998ba79246953036efc99fc0ba4d15024170a504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e5840c9a3f86aae465f0e56513864510f3997561fa2c9e85ea21dc2292309f3cd602202000000000000000000000000000000000000000000000000000000000000000558f6d2844da2013204486578656375746f72a058a1aa01010204035820938ddc97f571bf524ce176c85a3c02d35f5f5c03e276cc69c54be692a74d47d3045041414141414141414141414141414141055820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a040658202b242bf9e046b587d20afb0ceb330998ba79246953036efc99fc0ba4d1502417070108186e09504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e0a686578656375746f72584029106a2ad6edad474898e778d09249591810232217f7c3995d13be46005eb7a5470275f6eeefbee81a07ce3b4b7812781bc3ad3e6a46efd51e54014df248030e0658f6d2844da2013204486578656375746f72a058a1aa01010205035820938ddc97f571bf524ce176c85a3c02d35f5f5c03e276cc69c54be692a74d47d304582058a29f4fbdf80e57a5b6d8f4ad4eae379f89f7695d0857523d105aeee91af39a055041414141414141414141414141414141065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a04070108187809504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e0a686578656375746f7258400d4dbfe144d7eb8dde1f621cb543e070195756450b626ac66fe568ce824aa7e1d4b8b2be23bb3d552046a5ac5a421cf4da26c4f6c71f059a8ca23b3827ed8e090758246c6f63616c2073796e74686574696320616374696f6e3b206e6f20657865637574696f6e0885825820306a47f320f1908bfb8f9c6492bdc181eb5aa48630871a77cbe3a49b9fa1aa584f6f706171756520706f6c69637920348258206fd57803a75fd1d669fb00312790fc08736ce5387016de39a2029faf00c35ab94f6f706171756520706f6c6963792030825820708ee741b9775963294db28113bf6dd1872888a2556fbc8d3fea3119ea366d6e4f6f706171756520706f6c6963792032825820e34923e89904f63c86b50de647209d99c992a1bf4d1a61f6115472923ff458b64f6f706171756520706f6c6963792033825820e9b961dd28dc82c4b78d494203d53ae8989892df96f2d21dc6ece0f1a7aed4c54f6f706171756520706f6c6963792031"
+          }
+        ],
+        [
+          "verification_time",
+          125
+        ],
+        [
+          "expected_atp",
+          {
+            "$bytes": "600dd85247139e5c0c8bfb2811101054a2460233fd4f57bfcfefff9bb097521b"
+          }
+        ],
+        [
+          "trust",
+          [
+            {
+              "$map": [
+                [
+                  "role",
+                  "issuer-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "697373756572"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "ecffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "forum-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "666f72756d"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "dafd8eadcf2f5be81e973a3fba491f916c9c9e0b9e48bc87e735b2c025017dfa"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  "forum-id-authorization",
+                  "https://forum.example/"
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "executor-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "6578656375746f72"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "9a26eceb7d4b881f90531ba4d96c977fa5c20931d23c3a5ddad419019bd59d2d"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "executor-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "6578656375746f7232"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "f3dfad0c859abae38f1bca77df8e660c605399f007bf56ed8150cbceda499d80"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    "expected": {
+      "binding": "invalid",
+      "pre_execution_evidence": "indeterminate",
+      "discoverability": "indeterminate",
+      "forum_acknowledgement": "indeterminate",
+      "forum_operational_status": "not_checked",
+      "selection_provenance": "indeterminate",
+      "access_binding": "invalid",
+      "notice_evidence": "not_claimed",
+      "retrievability": "not_checked",
+      "filing_window_status": "indeterminate",
+      "policy_freshness": "indeterminate",
+      "declared_effect": "indeterminate",
+      "effect_acceptance": "indeterminate",
+      "effect_trigger": "indeterminate",
+      "effect_ordering": "indeterminate",
+      "effect_application": "indeterminate",
+      "reasons": [
+        "cpo_invalid"
+      ]
+    }
+  },
+  {
+    "name": "R-identity-equation-valid",
+    "input": {
+      "$map": [
+        [
+          "raw",
+          {
+            "$bytes": "a801010259023ed2844ba201320446697373756572a05901eaa60101020103b00150414141414141414141414141414141410258208d446b2763be237fc5e6dfed8eabafec7a82bfcbf948d58e873b1f347491876c035820600dd85247139e5c0c8bfb2811101054a2460233fd4f57bfcfefff9bb097521b04666973737565720582186418c8065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a0407837668747470733a2f2f666f72756d2e6578616d706c652f781c68747470733a2f2f666f72756d2e6578616d706c652f7375626d697465666f72756d08827568747470733a2f2f706f6c2e6578616d706c652f3058206fd57803a75fd1d669fb00312790fc08736ce5387016de39a2029faf00c35ab909827568747470733a2f2f706f6c2e6578616d706c652f315820e9b961dd28dc82c4b78d494203d53ae8989892df96f2d21dc6ece0f1a7aed4c50a8201181e0b81000c827568747470733a2f2f706f6c2e6578616d706c652f325820708ee741b9775963294db28113bf6dd1872888a2556fbc8d3fea3119ea366d6e0d8183037768747470733a2f2f6163636573732e6578616d706c652f19012c0e185a0f19012c10504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e04820058208e18f5c41d4734676d3790cf7b3ab79f7d75808e5676378663a69ff3613446770580066669737375657258400100000000000000000000000000000000000000000000000000000000000000261f552067de6fb102091c19ff238a092bb522047cff5f786cc7129b1e21cb060358ffd2844aa201320445666f72756da058ada9010102020358202bc23e8e54b0214eec325db569b2687967b3b5fffc63f0b135a33d198f7c2ef304185a0519012c06827568747470733a2f2f706f6c2e6578616d706c652f335820e34923e89904f63c86b50de647209d99c992a1bf4d1a61f6115472923ff458b607827568747470733a2f2f706f6c2e6578616d706c652f345820306a47f320f1908bfb8f9c6492bdc181eb5aa48630871a77cbe3a49b9fa1aa5808185a0965666f72756d58409bb9987c6167827bbe854b84d52b300a9d5e6f7b9346fe7efb27a37ee94c67df1854d7e178ce78fae62eed6ecea8a7f2a13373285d023557b0a3eef680880b050458e1d2844ba201320446697373756572a0588eaa010102030350414141414141414141414141414141410466697373756572056f73796e7468657469632d6167656e74065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a040718640818c809582092f612a6d135dbaa53eea6bc4def3443e5be9ab5595cbc4a734f462b4c2975f50a504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e584001000000000000000000000000000000000000000000000000000000000000007f8e1e602dae3784591e6621589c467d108b941d2dfa2faa8ed964177dded8070558f6d2844da2013204486578656375746f72a058a1aa0101020403582077abdc0a71ca246fc996e1bca3ed60d561f1750128679fe2577c9e26dded4bba045041414141414141414141414141414141055820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a0406582092f612a6d135dbaa53eea6bc4def3443e5be9ab5595cbc4a734f462b4c2975f5070108186e09504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e0a686578656375746f725840488c9a00dcd88288c23e04747123b9397d074c5bf72f15fcee3790cb8665b8e355afda72cd4b002e0ce9c566ac1a861863f24c4fe48b08d2fdc3d0c16423c2000658f6d2844da2013204486578656375746f72a058a1aa0101020503582077abdc0a71ca246fc996e1bca3ed60d561f1750128679fe2577c9e26dded4bba045820d9133aff99122a84ae710ab8183ee52f45edcec927e89dd8885e957ebc236178055041414141414141414141414141414141065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a04070108187809504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e0a686578656375746f725840db3a4b8c92c8fc70c38bd4db74d059adcc88e7509861aeaf13b9918d2a650e2f6f4c361784c40a3a0f45ae4a24f613ab3a333f86a05e08e18247a8275c70190c0758246c6f63616c2073796e74686574696320616374696f6e3b206e6f20657865637574696f6e0885825820306a47f320f1908bfb8f9c6492bdc181eb5aa48630871a77cbe3a49b9fa1aa584f6f706171756520706f6c69637920348258206fd57803a75fd1d669fb00312790fc08736ce5387016de39a2029faf00c35ab94f6f706171756520706f6c6963792030825820708ee741b9775963294db28113bf6dd1872888a2556fbc8d3fea3119ea366d6e4f6f706171756520706f6c6963792032825820e34923e89904f63c86b50de647209d99c992a1bf4d1a61f6115472923ff458b64f6f706171756520706f6c6963792033825820e9b961dd28dc82c4b78d494203d53ae8989892df96f2d21dc6ece0f1a7aed4c54f6f706171756520706f6c6963792031"
+          }
+        ],
+        [
+          "verification_time",
+          125
+        ],
+        [
+          "expected_atp",
+          {
+            "$bytes": "600dd85247139e5c0c8bfb2811101054a2460233fd4f57bfcfefff9bb097521b"
+          }
+        ],
+        [
+          "trust",
+          [
+            {
+              "$map": [
+                [
+                  "role",
+                  "issuer-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "697373756572"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "3272e9c777d0f0d23c55b0cd7bb497a9f379552741770b3bdd903422c396bebc"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "forum-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "666f72756d"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "dafd8eadcf2f5be81e973a3fba491f916c9c9e0b9e48bc87e735b2c025017dfa"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  "forum-id-authorization",
+                  "https://forum.example/"
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "executor-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "6578656375746f72"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "9a26eceb7d4b881f90531ba4d96c977fa5c20931d23c3a5ddad419019bd59d2d"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "executor-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "6578656375746f7232"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "f3dfad0c859abae38f1bca77df8e660c605399f007bf56ed8150cbceda499d80"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    "expected": {
+      "binding": "invalid",
+      "pre_execution_evidence": "indeterminate",
+      "discoverability": "indeterminate",
+      "forum_acknowledgement": "indeterminate",
+      "forum_operational_status": "not_checked",
+      "selection_provenance": "indeterminate",
+      "access_binding": "invalid",
+      "notice_evidence": "not_claimed",
+      "retrievability": "not_checked",
+      "filing_window_status": "indeterminate",
+      "policy_freshness": "indeterminate",
+      "declared_effect": "indeterminate",
+      "effect_acceptance": "indeterminate",
+      "effect_trigger": "indeterminate",
+      "effect_ordering": "indeterminate",
+      "effect_application": "indeterminate",
+      "reasons": [
+        "cpo_invalid"
+      ]
+    }
+  }
+]

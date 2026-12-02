@@ -1,0 +1,124 @@
+{
+  "rows": [
+    {
+      "name": "A-identity",
+      "actual": {
+        "binding": "invalid",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "invalid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      },
+      "match": true
+    },
+    {
+      "name": "A-order2",
+      "actual": {
+        "binding": "invalid",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "invalid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      },
+      "match": true
+    },
+    {
+      "name": "R-identity-equation-valid",
+      "actual": {
+        "binding": "invalid",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "invalid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      },
+      "match": true
+    }
+  ],
+  "controls": [
+    {
+      "name": "depth32",
+      "accepted": true,
+      "match": true
+    },
+    {
+      "name": "depth33",
+      "accepted": false,
+      "match": true
+    },
+    {
+      "name": "codec-582078787878787878787878787878",
+      "accepted": true,
+      "match": true
+    },
+    {
+      "name": "codec-5a00100001",
+      "accepted": false,
+      "match": true
+    },
+    {
+      "name": "codec-a2186420201864",
+      "accepted": true,
+      "match": true
+    },
+    {
+      "name": "codec-a2201864186420",
+      "accepted": false,
+      "match": true
+    },
+    {
+      "name": "codec-a20001f401",
+      "accepted": true,
+      "match": true
+    }
+  ],
+  "fuzz_seed": 2026120201,
+  "fuzz_cases": 1500,
+  "fuzz_sha256": "35e0ace2ebb89498e13b6e8e5999cb479be8d36b9ea1440dd0140f6976141104",
+  "fuzz_exceptions": [],
+  "fuzz_counts": {
+    "('outer_encoding_invalid',)": 1496,
+    "('bundle_schema_invalid',)": 4
+  }
+}

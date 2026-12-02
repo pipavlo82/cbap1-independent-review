@@ -1,0 +1,99 @@
+{
+  "tested": 283,
+  "differences": [
+    {
+      "source": "own-vectors.json",
+      "id": "deadline-overflow",
+      "actual": {
+        "binding": "valid",
+        "pre_execution_evidence": "executor_attested",
+        "discoverability": "complete",
+        "forum_acknowledgement": "invalid_scope",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": [
+          "filing_horizon_invalid"
+        ]
+      },
+      "expected": {
+        "binding": "valid",
+        "pre_execution_evidence": "executor_attested",
+        "discoverability": "complete",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": [
+          "filing_deadline_overflow"
+        ]
+      },
+      "error": null
+    },
+    {
+      "source": "author-01",
+      "id": "b21-p01-deadline-overflow",
+      "actual": {
+        "binding": "valid",
+        "pre_execution_evidence": "executor_attested",
+        "discoverability": "complete",
+        "forum_acknowledgement": "invalid_scope",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": [
+          "filing_horizon_invalid"
+        ]
+      },
+      "expected": {
+        "access_binding": "indeterminate",
+        "binding": "valid",
+        "declared_effect": "none",
+        "discoverability": "complete",
+        "effect_acceptance": "not_required",
+        "effect_application": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_trigger": "not_applicable",
+        "filing_window_status": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "notice_evidence": "not_claimed",
+        "policy_freshness": "indeterminate",
+        "pre_execution_evidence": "executor_attested",
+        "reasons": [
+          "filing_deadline_overflow"
+        ],
+        "retrievability": "not_checked",
+        "selection_provenance": "unilateral"
+      },
+      "error": null
+    }
+  ]
+}

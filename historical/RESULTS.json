@@ -1,0 +1,21 @@
+{
+  "status": "PASS_SCOPED_CORPUS_AGREEMENT",
+  "utc": "2026-12-02T20:59:57.732897+00:00",
+  "stage1_seal_sha256": "c8212d7fc8eafbe1d0df356681615d8ce281f2e4124036cbb0afcfb7fd29b2bc",
+  "stage1_preservation_differences": [],
+  "source_sha256": "abc09260c9034708c747ee268f7c884780fc61d35bc688d75b27e48a3de93279",
+  "author_commit": "65f3b7eea4be4727ed0c79bb88f56961b9f13b69",
+  "own_cases": 95,
+  "author_cases": 185,
+  "author_full_result_matches": 185,
+  "physical_mutations": 21,
+  "killed": 18,
+  "survived": [
+    "remove_R_prime_only",
+    "map_order_primary_guard",
+    "remove_complete_consumption"
+  ],
+  "crashed": [],
+  "integration": false,
+  "publication": false
+}

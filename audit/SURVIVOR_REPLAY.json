@@ -1,0 +1,130 @@
+[
+  {
+    "name": "healthy",
+    "exit": 0,
+    "tests": 70,
+    "passed": 70,
+    "failed": [],
+    "source_hashes": {
+      "codec.py": "34278b5256eccba9f372019d5feb5041a41c5438aa12a8d1e028553c91ac9ae0",
+      "edwards.py": "090f9fa8fc67a906e53febe2353c303cb8e9888c95723b4f1de943861fdf65a8",
+      "verifier.py": "6d1c3d20110a8e54438e289dcb529922de4fabc392e7bea1fbddea46ecde207e"
+    }
+  },
+  {
+    "name": "remove_R_prime_only",
+    "exit": 0,
+    "tests": 70,
+    "passed": 70,
+    "failed": [],
+    "source_hashes": {
+      "codec.py": "34278b5256eccba9f372019d5feb5041a41c5438aa12a8d1e028553c91ac9ae0",
+      "edwards.py": "a948bc2f88a9c92f997dc9f830f2783519b230dfcdc4952dc909bbd8ce2fce02",
+      "verifier.py": "6d1c3d20110a8e54438e289dcb529922de4fabc392e7bea1fbddea46ecde207e"
+    }
+  },
+  {
+    "name": "map_order_primary_guard",
+    "exit": 0,
+    "tests": 70,
+    "passed": 70,
+    "failed": [],
+    "source_hashes": {
+      "codec.py": "d899dded5cd8fa8c68a4d14094f2f8872ebc06e976a9977dc44558a0e6cc0c8e",
+      "edwards.py": "090f9fa8fc67a906e53febe2353c303cb8e9888c95723b4f1de943861fdf65a8",
+      "verifier.py": "6d1c3d20110a8e54438e289dcb529922de4fabc392e7bea1fbddea46ecde207e"
+    }
+  },
+  {
+    "name": "remove_complete_consumption",
+    "exit": 0,
+    "tests": 70,
+    "passed": 70,
+    "failed": [],
+    "source_hashes": {
+      "codec.py": "b63644797d8e000614e4286c5096035c5ff3f98e13c5e18879c8def09afc02b4",
+      "edwards.py": "090f9fa8fc67a906e53febe2353c303cb8e9888c95723b4f1de943861fdf65a8",
+      "verifier.py": "6d1c3d20110a8e54438e289dcb529922de4fabc392e7bea1fbddea46ecde207e"
+    }
+  },
+  {
+    "name": "ordering_and_reencode_removed",
+    "exit": 0,
+    "tests": 70,
+    "passed": 46,
+    "failed": [
+      "duplicate-map",
+      "key-permutation-1",
+      "key-permutation-2",
+      "key-permutation-3",
+      "key-permutation-4",
+      "key-permutation-5",
+      "key-permutation-6",
+      "key-permutation-7",
+      "key-permutation-8",
+      "key-permutation-9",
+      "key-permutation-10",
+      "key-permutation-11",
+      "key-permutation-12",
+      "key-permutation-13",
+      "key-permutation-14",
+      "key-permutation-15",
+      "key-permutation-16",
+      "key-permutation-17",
+      "key-permutation-18",
+      "key-permutation-19",
+      "key-permutation-20",
+      "key-permutation-21",
+      "key-permutation-22",
+      "key-permutation-23"
+    ],
+    "source_hashes": {
+      "codec.py": "5fd9fe05322dc9ad5bf8d4a13141555faf6f776a14e24465957fa61faf4a5e82",
+      "edwards.py": "090f9fa8fc67a906e53febe2353c303cb8e9888c95723b4f1de943861fdf65a8",
+      "verifier.py": "6d1c3d20110a8e54438e289dcb529922de4fabc392e7bea1fbddea46ecde207e"
+    }
+  },
+  {
+    "name": "trailing_and_reencode_removed",
+    "exit": 0,
+    "tests": 70,
+    "passed": 69,
+    "failed": [
+      "trailing"
+    ],
+    "source_hashes": {
+      "codec.py": "e31d7319e385c51ce83f1dc70dd3bf49cd9dc52d5ca276dddba353d170206f0e",
+      "edwards.py": "090f9fa8fc67a906e53febe2353c303cb8e9888c95723b4f1de943861fdf65a8",
+      "verifier.py": "6d1c3d20110a8e54438e289dcb529922de4fabc392e7bea1fbddea46ecde207e"
+    }
+  },
+  {
+    "name": "remove_A_subgroup",
+    "exit": 0,
+    "tests": 70,
+    "passed": 68,
+    "failed": [
+      "A-identity",
+      "A-order2"
+    ],
+    "source_hashes": {
+      "codec.py": "34278b5256eccba9f372019d5feb5041a41c5438aa12a8d1e028553c91ac9ae0",
+      "edwards.py": "9757f58ef8dbed32172e760e29a21a9a121f9e90f89c9f7e97e80add86822d82",
+      "verifier.py": "6d1c3d20110a8e54438e289dcb529922de4fabc392e7bea1fbddea46ecde207e"
+    }
+  },
+  {
+    "name": "remove_R_subgroup",
+    "exit": 0,
+    "tests": 70,
+    "passed": 69,
+    "failed": [
+      "R-identity-equation-valid"
+    ],
+    "source_hashes": {
+      "codec.py": "34278b5256eccba9f372019d5feb5041a41c5438aa12a8d1e028553c91ac9ae0",
+      "edwards.py": "82f06bbc744dace60b88e094933bc49fe532f60ea62fdeff30e61a2d4e488696",
+      "verifier.py": "6d1c3d20110a8e54438e289dcb529922de4fabc392e7bea1fbddea46ecde207e"
+    }
+  }
+]

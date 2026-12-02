@@ -1,0 +1,30 @@
+{
+  "inventory_files": 708,
+  "inventory_differences": [],
+  "stage1_differences": [],
+  "commands": [
+    {
+      "name": "own",
+      "exit": 0
+    },
+    {
+      "name": "own-optimized",
+      "exit": 0
+    },
+    {
+      "name": "author",
+      "exit": 0
+    },
+    {
+      "name": "author-optimized",
+      "exit": 0
+    }
+  ],
+  "author_matches": 185,
+  "optimized_author_matches": 185,
+  "supplemental_passed": 3,
+  "status": "VERIFIED",
+  "input_archive_sha256": "a34d38b8c738448d2b19502a06f3059bc632151aee6b9132d5db4f31710f05fb",
+  "extracted_path": "D:\\PAVLO HQ\\Workspaces\\cbap1-01-review-replay-1796245226804577100",
+  "process_exit": 0
+}

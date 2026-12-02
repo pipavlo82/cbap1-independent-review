@@ -1,0 +1,652 @@
+{
+  "candidate": "stage2/mutants/remove_R_prime_only",
+  "tests": 70,
+  "passed": 70,
+  "rows": [
+    {
+      "id": "integer-short",
+      "pass_test": true,
+      "accepted": true,
+      "expected": true,
+      "error": null,
+      "sha256": "8f11b05da785e43e713d03774c6bd3405d99cd3024af334ffd68db663aa37034"
+    },
+    {
+      "id": "integer-long",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "39bf521a8d4b506198f78cfe94c16dd53d39d745ca35e38562bcdb85e43a71e7"
+    },
+    {
+      "id": "bstr-long-length",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "a6083775b471cc24c0a1fd922bf996fcffad2259b6796da72a38837b4a530027"
+    },
+    {
+      "id": "tstr-long-length",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "14f825b2bbc32dd8d196367fa8776873069c12a8954d8da7513aa7704ddd09eb"
+    },
+    {
+      "id": "array64",
+      "pass_test": true,
+      "accepted": true,
+      "expected": true,
+      "error": null,
+      "sha256": "70457515f102135e24632cf79328083fd4554f976ba65fe1a4449876096b2d92"
+    },
+    {
+      "id": "array65",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "cba04b3736bd689ec3c77ac78d66cca6c98a276def30153d1a76c3faeb99f6c4"
+    },
+    {
+      "id": "indefinite-array",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "902540f397802792a8b1860591f9d04221b6ea15be395ae86a96007337291aa5"
+    },
+    {
+      "id": "indefinite-map",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "58daaf73604c8f2c4e3584b7bf43e64efaf6845deca4ef4f295a94633876e900"
+    },
+    {
+      "id": "false",
+      "pass_test": true,
+      "accepted": true,
+      "expected": true,
+      "error": null,
+      "sha256": "2017ff3461395672aa0aa4f64894fd2f95a4b120e2690e8951656d79adc2eed2"
+    },
+    {
+      "id": "null",
+      "pass_test": true,
+      "accepted": true,
+      "expected": true,
+      "error": null,
+      "sha256": "b0b2988b6bbe724bacda5e9e524736de0bc7dae41c46b4213c50e1d35d4e5f13"
+    },
+    {
+      "id": "float",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "3c213998cb56b97b31168d9dce02d084fb5f5103caef41fb6dc375f593749a7d"
+    },
+    {
+      "id": "undefined",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "50868f20258bbc9cce0da2719e8654c108733dd2f663b8737c574ec0ead93eb3"
+    },
+    {
+      "id": "bad-UTF8",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "b762f66e74e262795277c81369c3e164506ac8f413e36a692944d05957799a68"
+    },
+    {
+      "id": "outer-tag",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "9f6fc8edc6af7dc6778330790c1dafcc9001edfe7f41f22acccf18113e937373"
+    },
+    {
+      "id": "max-bstr",
+      "pass_test": true,
+      "accepted": true,
+      "expected": true,
+      "error": null,
+      "sha256": "c0107b1f5afe56c5c15d367f7fe12f2f17bd72cf77cb7712fc243e65a2eb0ea0"
+    },
+    {
+      "id": "over-bstr",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "5273703ef65bc403a6977c6c958640bfde8e78897a4751a98864cc482affffbc"
+    },
+    {
+      "id": "max-utf8-bytes",
+      "pass_test": true,
+      "accepted": true,
+      "expected": true,
+      "error": null,
+      "sha256": "653096ad9082455c89a2d875319942bfeab92bb0176ef38ef5f9bb550c43703b"
+    },
+    {
+      "id": "over-utf8-bytes",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "903630ca4419365282fecb1d9496b57e329d1d49e468f9c603b4dd9f351cd9ac"
+    },
+    {
+      "id": "huge-array-count",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "73f796dad4c598eecc4eb78425437b0dc5b1a54b01acfc5349f6af0e1b17280e"
+    },
+    {
+      "id": "huge-string-length",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "a37697e8d8ca3ccdc43422f3036d1fc3f9694efcc4876c8d696a965faea149aa"
+    },
+    {
+      "id": "trailing",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "b413f47d13ee2fe6c845b2ee141af81de858df4ec549a58b7970bb96645bc8d2"
+    },
+    {
+      "id": "duplicate-map",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "a3db7ccede7c9c9509d650308bcfd4fbb929f71e40a9e92299023b040395128a"
+    },
+    {
+      "id": "tag18",
+      "pass_test": true,
+      "accepted": true,
+      "expected": true,
+      "error": null,
+      "sha256": "9f6fc8edc6af7dc6778330790c1dafcc9001edfe7f41f22acccf18113e937373"
+    },
+    {
+      "id": "tag18-long",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "25e7af79380552176006232c85bd87d10af49c8c33778ad2348d9d28f1b0ef51"
+    },
+    {
+      "id": "missing-tag",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71"
+    },
+    {
+      "id": "nested-tag",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "6c39744f93475fec5f00b19407c6921a067dbc4d1a33eea43b837fb5515cfbb9"
+    },
+    {
+      "id": "wrong-tag",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "734dbc2b54ab6c95217ac8dbd3b3419f5b9486ab4675b5d4b548ff3d0a73385d"
+    },
+    {
+      "id": "array-depth-32",
+      "pass_test": true,
+      "accepted": true,
+      "expected": true,
+      "error": null,
+      "sha256": "ee10086ce96c112894b1a0dd4ba8a17a20c9e1d3f1f61f860d2499928b445ee7"
+    },
+    {
+      "id": "array-depth-33",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "fd042da871e00a808667891ad5249c631acd89c5490d06c9ca8065a1bd3314f4"
+    },
+    {
+      "id": "signed-depth-31",
+      "pass_test": true,
+      "accepted": true,
+      "expected": true,
+      "error": null,
+      "sha256": "ea347313609fd424f769c79fed9e20b9e2405875dfb7b91d3b4f103cbf48d53a"
+    },
+    {
+      "id": "signed-depth-32",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "d524183a80028bc1c37b28f6301270e5dffd3372e3c0ed409ce60795c02fe820"
+    },
+    {
+      "id": "key-permutation-0",
+      "pass_test": true,
+      "accepted": true,
+      "expected": true,
+      "error": null,
+      "sha256": "40726b3ad91a8faa73894a77489d6b9e44eb6b5bcb512f62cac1018d41d99002"
+    },
+    {
+      "id": "key-permutation-1",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "e9f39edd44c245999992dcb14b3996ab56aa978168b41c2f672685db28bdfdce"
+    },
+    {
+      "id": "key-permutation-2",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "99528b28b23827b2d7f97453aafa31aae7b60245b4566edeb253f5555cb5f38c"
+    },
+    {
+      "id": "key-permutation-3",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "89981bea7dc0e42c39f138a0037264ef28d6367568b7837c07a9f6f7521587e6"
+    },
+    {
+      "id": "key-permutation-4",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "7213563fc44523e3ea6ac1f6624c4b48da8b7c963695162f35af99256c130e14"
+    },
+    {
+      "id": "key-permutation-5",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "6e1a12351a8b75370e54d23a470c0cad6544a8e0b8cc94617c37294b78785896"
+    },
+    {
+      "id": "key-permutation-6",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "fc687d4e50736e3e8a271b7b6301e7bf2dbf31c52ff6d3b0d427b08dd225507a"
+    },
+    {
+      "id": "key-permutation-7",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "856f06cc6c2f50a3debcaa0de095dbbec682d33d479635ab964ce46c76fe116a"
+    },
+    {
+      "id": "key-permutation-8",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "d2e5d7910d00dac1227a9117cb5c36324a12f80e0dccc65db45c833d67ea0d55"
+    },
+    {
+      "id": "key-permutation-9",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "fd088614e5ab4bb17616c1b6833a4008c7edeb24062a26a54564d2e461e58021"
+    },
+    {
+      "id": "key-permutation-10",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "fe7070aab0ff85b0d17fd368e8ab156fcd3e8784e73b4d40d6613cf31e6cbf81"
+    },
+    {
+      "id": "key-permutation-11",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "43efd7e2a725a0836931fe504be563836ba0d26cea19dbbfed1293d15a9dc1f8"
+    },
+    {
+      "id": "key-permutation-12",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "6e7e50ae7b65e5c97325e04c08f58c792f8f78cca71c7f17d9f8e93d6d2eaa7a"
+    },
+    {
+      "id": "key-permutation-13",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "2274c5dce0eb0455b2463ba38a9b9eb4e03b4a3dcce8e7077d83909503dc1a41"
+    },
+    {
+      "id": "key-permutation-14",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "bd5c793dc89a3388be4b373c36c499965146acb69c3e1918653d5a7346723237"
+    },
+    {
+      "id": "key-permutation-15",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "3bd72db9959dabde906e19a8e4c8184935d5268b6d86c66f62ca6b0c93673ffb"
+    },
+    {
+      "id": "key-permutation-16",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "1527fa1eeb74abafd16487bae23fc26aaa3c8012b9bc40fd38df46a9d4af4bc4"
+    },
+    {
+      "id": "key-permutation-17",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "f39d45c2ea8cc83e4bb3bc4d254b69d1daaf27335fd907c1b0d54d2c21abe408"
+    },
+    {
+      "id": "key-permutation-18",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "3e9c076990b294c79ff61fe22a49465100b3e6411acc474ad107f7450f008dff"
+    },
+    {
+      "id": "key-permutation-19",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "fbb98ceabfcaa8e262bf68a87a7f773600cefed5249a59087089c7f0f6367e5d"
+    },
+    {
+      "id": "key-permutation-20",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "ecaf58fd7b0edd1d5c175b0c3f43c33fbb5428692ee9a09a38746d34ae53a173"
+    },
+    {
+      "id": "key-permutation-21",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "79b07f370a6136f867c058d15de7f6f0086b513d729777a4f05bd8f25a1d6c4b"
+    },
+    {
+      "id": "key-permutation-22",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "231ca879e76c6241dc579aa4a47616c4dd9929e5f01505f0e834144242b27eef"
+    },
+    {
+      "id": "key-permutation-23",
+      "pass_test": true,
+      "accepted": false,
+      "expected": false,
+      "error": null,
+      "sha256": "10823deaff73e93e946fadeec9a69c8cef9cd487aacfc0a9d52a4371a6840a13"
+    },
+    {
+      "id": "unicode-not-normalized",
+      "pass_test": true
+    },
+    {
+      "id": "bool-distinct-key",
+      "pass_test": true
+    },
+    {
+      "id": "core-map-order",
+      "pass_test": true
+    },
+    {
+      "id": "forum-default-port-distinct",
+      "pass_test": true,
+      "actual": {
+        "binding": "valid",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "complete",
+        "forum_acknowledgement": "invalid",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": [
+          "forum_terms_mismatch"
+        ]
+      }
+    },
+    {
+      "id": "forum-case-distinct",
+      "pass_test": true,
+      "actual": {
+        "binding": "valid",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "complete",
+        "forum_acknowledgement": "invalid",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": [
+          "forum_terms_mismatch"
+        ]
+      }
+    },
+    {
+      "id": "trust-over64-positive",
+      "pass_test": true,
+      "actual": {
+        "binding": "valid",
+        "pre_execution_evidence": "executor_attested",
+        "discoverability": "complete",
+        "forum_acknowledgement": "valid_exact",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "valid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "open",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": []
+      }
+    },
+    {
+      "id": "trust-over64-last-duplicate",
+      "pass_test": true,
+      "actual": {
+        "binding": "indeterminate",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      }
+    },
+    {
+      "id": "B1-before-parse",
+      "pass_test": true
+    },
+    {
+      "id": "B2-before-parse",
+      "pass_test": true
+    },
+    {
+      "id": "bundle-max-before-parse",
+      "pass_test": true
+    },
+    {
+      "id": "A-identity",
+      "pass_test": true,
+      "actual": {
+        "binding": "invalid",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "invalid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      }
+    },
+    {
+      "id": "A-order2",
+      "pass_test": true,
+      "actual": {
+        "binding": "invalid",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "invalid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      }
+    },
+    {
+      "id": "R-identity-equation-valid",
+      "pass_test": true,
+      "actual": {
+        "binding": "invalid",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "invalid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      }
+    },
+    {
+      "id": "prime-basepoint",
+      "pass_test": true
+    },
+    {
+      "id": "torsion-order2",
+      "pass_test": true
+    }
+  ]
+}

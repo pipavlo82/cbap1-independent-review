@@ -1,0 +1,5 @@
+{'name': 'own', 'exit': 0}
+{'name': 'own-optimized', 'exit': 0}
+{'name': 'author', 'exit': 0}
+{'name': 'author-optimized', 'exit': 0}
+{'inventory_files': 708, 'inventory_differences': [], 'stage1_differences': [], 'commands': [{'name': 'own', 'exit': 0}, {'name': 'own-optimized', 'exit': 0}, {'name': 'author', 'exit': 0}, {'name': 'author-optimized', 'exit': 0}], 'author_matches': 185, 'optimized_author_matches': 185, 'supplemental_passed': 3, 'status': 'VERIFIED'}

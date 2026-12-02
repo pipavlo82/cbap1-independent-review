@@ -1,0 +1,29 @@
+{
+  "stage": "cold-stage1",
+  "utc": "2026-12-02T20:51:04.339438+00:00",
+  "source_sha256": "abc09260c9034708c747ee268f7c884780fc61d35bc688d75b27e48a3de93279",
+  "author_repository_content_read": false,
+  "files": {
+    "codec.py": "34278b5256eccba9f372019d5feb5041a41c5438aa12a8d1e028553c91ac9ae0",
+    "COLD_REVIEW_REPORT.md": "c8839c1a95dcc95127cf1e941b80549ee8f562956204e798a431d25102fd3ab7",
+    "edwards.py": "090f9fa8fc67a906e53febe2353c303cb8e9888c95723b4f1de943861fdf65a8",
+    "initial/own-vectors.json": "b656fee3d4bae4d2815ce5d7e39808e5c761578976cac268735d4196fb75f287",
+    "initial/vectors.py": "19a8d39e0031e876329b30bab3f96f5b73bf306d3ac19e671b3dd04d39d6e027",
+    "initial/verifier.py": "07316dbdcaf7c953e48ac0ce07a98b9393a03ae95a6efc3ba429230442b2fdbb",
+    "initial-test-results.json": "be7f788d2110f5b829657ff81fda24fdef513bdaa9f6ba8bfadfe52ebb3792e5",
+    "NORMATIVE_MATRIX.json": "78407a49a23301e246e42bca764f6cfc76f79e9261b5a240ccb89701fbd2009f",
+    "NORMATIVE_MATRIX.md": "50dda21898c1b86f2b3d12356070dac684d3763d7291d6a4a98f58eab9dce490",
+    "optimized-test-results.json": "48f2d0f53ac112db6604055f921fd26157f92b77705c499397ff248938037807",
+    "own-vectors.json": "0c993c5f016d0f5a4b7aee3cccb4dfb6afad2fbe629865885e01ea5eed4d9115",
+    "README.md": "85dbdc88a62808c7fd7945eaaaedb7ad2104db73fc7380ad0797e616a9affe4f",
+    "run_tests.py": "b9386076c621c9859f262e2636231c621f38972f86bd0465b91873141565b5d3",
+    "source/acquisition.json": "77ae1ef54b2a1e457674c9171f3ce33af215084566c815fd10b3cb90f69af16b",
+    "source/draft-pinto-cbap-1-01.html": "88efd7a8385db5486a0ac73f57a1570945c83b785a1a20a7ed271ba90f148110",
+    "source/draft-pinto-cbap-1-01.txt": "abc09260c9034708c747ee268f7c884780fc61d35bc688d75b27e48a3de93279",
+    "test-results.json": "839fdf1809713bb062e6349a7522d592bfaddfb6941552d73e33b288a73fbc54",
+    "vectors.py": "0e709fe3ee3f37c529067146abd737cc04a7ca52f2b07ab6f92a4e29b25c6992",
+    "verifier.py": "6d1c3d20110a8e54438e289dcb529922de4fabc392e7bea1fbddea46ecde207e"
+  },
+  "python": "3.12.10",
+  "scope": "Local hash/time seal, not external timestamp attestation"
+}

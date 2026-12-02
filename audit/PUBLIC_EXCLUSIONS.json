@@ -1,0 +1,8 @@
+[
+  {
+    "file": "stage1/source/acquisition.json",
+    "sha256": "77ae1ef54b2a1e457674c9171f3ce33af215084566c815fd10b3cb90f69af16b",
+    "reason": "Raw HTTP response headers include cookies; original retained unchanged locally; all headers omitted from public derivative",
+    "replacement": "audit/acquisition.redacted.json"
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "name": "skip_signature",
+    "file": "verifier.py",
+    "sha256": "26995b41c169f180615aa133eda648fda54239c99ee21483a929f586d0828fe6",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 18,
+    "false_positive": 11
+  },
+  {
+    "name": "ignore_role",
+    "file": "verifier.py",
+    "sha256": "63b8eda8cb62168938b3a0d775a9b1b6411db8a5b6502f4fe259e38da82fae5b",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 14,
+    "false_positive": 4
+  },
+  {
+    "name": "duplicate_trust",
+    "file": "verifier.py",
+    "sha256": "b641899499c7a9430afc1983f2978fbbfbc0d3ad236fd9096fcebdb1b5e4d4b1",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 7,
+    "false_positive": 6
+  },
+  {
+    "name": "ignore_atp",
+    "file": "verifier.py",
+    "sha256": "854041b256dd54acdf84ad5bee1775bd689dbc0d0806e7dc9611453f79063851",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 3,
+    "false_positive": 3
+  },
+  {
+    "name": "skip_cpo_binding",
+    "file": "verifier.py",
+    "sha256": "dd908b79c8560e065cc7b024df30492a022a7db90456f3ffca82374214bad364",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 2,
+    "false_positive": 2
+  },
+  {
+    "name": "skip_forum_scope",
+    "file": "verifier.py",
+    "sha256": "9089ae8b5fa7d18069bc00109a9df345fdef8c0e9a1af22a57eda956cd39b26c",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 4,
+    "false_positive": 4
+  },
+  {
+    "name": "skip_forum_projection",
+    "file": "verifier.py",
+    "sha256": "3bf525b6e6f868255cd5a74f9a4af28fb88b27aa86f15a33d28115c394896452",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 2,
+    "false_positive": 2
+  },
+  {
+    "name": "skip_auth_binding",
+    "file": "verifier.py",
+    "sha256": "e6fdbc7349a82b43bc1be9111796d8f023a6536670e213eb93ea1719f7399eb3",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 3,
+    "false_positive": 3
+  },
+  {
+    "name": "skip_time_order",
+    "file": "verifier.py",
+    "sha256": "76ca406e231e403ef042223ad4fb242ac9378dfe5bea31f2e54fb01c595092a0",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 4,
+    "false_positive": 3
+  },
+  {
+    "name": "skip_overflow",
+    "file": "verifier.py",
+    "sha256": "bec43f0792b8e6cd0dae6f196252da4a7fa991312dad7317a2c6b7e8fc7dc549",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 2,
+    "false_positive": 0
+  },
+  {
+    "name": "closed_deadline",
+    "file": "verifier.py",
+    "sha256": "e6f9b6675d8b91a1c85700d859de875cd6a37806321b6c4117991971f6302d6c",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 1,
+    "false_positive": 0
+  },
+  {
+    "name": "skip_access_horizon",
+    "file": "verifier.py",
+    "sha256": "d3bbfeec0f7b2c4689fc5366e689949e6decbf8ddc27d0081464c4117979e148",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 2,
+    "false_positive": 2
+  },
+  {
+    "name": "key_independence_invented",
+    "file": "verifier.py",
+    "sha256": "73060f506abd716ead993878ece5d43dc8096782eb4cfc11e0215641b56727c8",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 2,
+    "false_positive": 0
+  },
+  {
+    "name": "remove_A_subgroup",
+    "file": "edwards.py",
+    "sha256": "9757f58ef8dbed32172e760e29a21a9a121f9e90f89c9f7e97e80add86822d82",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 2,
+    "false_positive": 2
+  },
+  {
+    "name": "remove_R_subgroup",
+    "file": "edwards.py",
+    "sha256": "82f06bbc744dace60b88e094933bc49fe532f60ea62fdeff30e61a2d4e488696",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 1,
+    "false_positive": 1
+  },
+  {
+    "name": "remove_R_prime_only",
+    "file": "edwards.py",
+    "sha256": "a948bc2f88a9c92f997dc9f830f2783519b230dfcdc4952dc909bbd8ce2fce02",
+    "exit": 0,
+    "status": "SURVIVED",
+    "differences": 0,
+    "false_positive": 0
+  },
+  {
+    "name": "map_order_primary_guard",
+    "file": "codec.py",
+    "sha256": "d899dded5cd8fa8c68a4d14094f2f8872ebc06e976a9977dc44558a0e6cc0c8e",
+    "exit": 0,
+    "status": "SURVIVED",
+    "differences": 0,
+    "false_positive": 0
+  },
+  {
+    "name": "remove_complete_consumption",
+    "file": "codec.py",
+    "sha256": "b63644797d8e000614e4286c5096035c5ff3f98e13c5e18879c8def09afc02b4",
+    "exit": 0,
+    "status": "SURVIVED",
+    "differences": 0,
+    "false_positive": 0
+  },
+  {
+    "name": "bool_as_integer",
+    "file": "verifier.py",
+    "sha256": "729e857829b53d87c0e470f3003e4d6b4f74c36ac7147b9937f4aaded0b202f3",
+    "exit": 0,
+    "status": "KILLED",
+    "differences": 3,
+    "false_positive": 1
+  }
+]

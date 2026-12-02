@@ -1,0 +1,97 @@
+{
+  "tested": 283,
+  "differences": [
+    {
+      "source": "own-vectors.json",
+      "id": "same-key-all-roles-placeholder",
+      "actual": {
+        "binding": "indeterminate",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": [
+          "execution_record_invalid"
+        ]
+      },
+      "expected": {
+        "binding": "valid",
+        "pre_execution_evidence": "executor_attested",
+        "discoverability": "complete",
+        "forum_acknowledgement": "valid_exact",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "valid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "open",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": []
+      },
+      "error": null
+    },
+    {
+      "source": "author-01",
+      "id": "b10-p07-no-role-match",
+      "actual": {
+        "binding": "indeterminate",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": [
+          "execution_record_invalid"
+        ]
+      },
+      "expected": {
+        "access_binding": "indeterminate",
+        "binding": "indeterminate",
+        "declared_effect": "none",
+        "discoverability": "indeterminate",
+        "effect_acceptance": "not_required",
+        "effect_application": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_trigger": "not_applicable",
+        "filing_window_status": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "notice_evidence": "not_claimed",
+        "policy_freshness": "indeterminate",
+        "pre_execution_evidence": "invalid",
+        "reasons": [
+          "execution_record_invalid"
+        ],
+        "retrievability": "not_checked",
+        "selection_provenance": "indeterminate"
+      },
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+[
+  {
+    "id": "B01",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Typed uint64 time; no text/bool coercion, before bytes",
+    "implementation": "verify:uint",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B02",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Closed abstract local inputs; ATP then sequence then entries; no key filtering",
+    "implementation": "verify:local",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B03",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Complete deterministic outer item, resource limits, re-encode equality, no tags",
+    "implementation": "codec.decode",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B04",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Closed eight-member bundle; full nonempty policy-pair shape",
+    "implementation": "verify:bundle",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B05",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "At most five policy pairs; nondecreasing hashes, unique, hash integrity",
+    "implementation": "verify:policy",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B06",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "CPO ordered signed pipeline; issuer role",
+    "implementation": "signed:kind1",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B07",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Acceptance ordered signed pipeline; forum role",
+    "implementation": "signed:kind2",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B08",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Authorization ordered signed pipeline; issuer role",
+    "implementation": "signed:kind3",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B09",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Verification record signed pipeline; executor role",
+    "implementation": "signed:kind4",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B10",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Execution record signed pipeline; executor role",
+    "implementation": "signed:kind5",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B11",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Authorization binds exact received CPO bytes",
+    "implementation": "verify:ch",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B12",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "CPO binds exact received acceptance bytes",
+    "implementation": "verify:ah",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B13",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Action hash equals terms, authorization, verification and execution in order",
+    "implementation": "verify:action",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B14",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "ABP/opaque ATP/issuer/validity/duration/URI/forum-key/policy-set predicates in order",
+    "implementation": "verify:B14",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B15",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Authorization identifier, issuer, validity project to CPO",
+    "implementation": "verify:B15",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B16",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Forum projection, signer id, exact forum authorization",
+    "implementation": "verify:B16",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B17",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Both executor records bind authorization hash",
+    "implementation": "verify:B17",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B18",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Verification binds authorization identifier and CPO hash",
+    "implementation": "verify:B18",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B19",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Execution binds verification hash and authorization identifier",
+    "implementation": "verify:B19",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B20",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Inclusive validity and verified<=executed order",
+    "implementation": "verify:B20",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B21",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Checked uint64 filing deadline addition",
+    "implementation": "verify:B21",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "B22",
+    "section": "7.1; 7.2; 7.2.1",
+    "requirement": "Forum/CPO/access horizons; half-open window, no wall-clock inference",
+    "implementation": "verify:B22",
+    "coverage": "own-vectors.json; full 17-field expectations"
+  },
+  {
+    "id": "P01",
+    "section": "5.2; 7.1",
+    "requirement": "One complete tagged18 deterministic item, no other tags",
+    "implementation": "signed; edwards.verify",
+    "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive"
+  },
+  {
+    "id": "P02",
+    "section": "5.2; 7.1",
+    "requirement": "Array4; byte protected/payload, empty unprotected map, signature64",
+    "implementation": "signed; edwards.verify",
+    "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive"
+  },
+  {
+    "id": "P03",
+    "section": "5.2; 7.1",
+    "requirement": "Complete untagged deterministic protected map exactly alg=-19/kid bytes1..64",
+    "implementation": "signed; edwards.verify",
+    "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive"
+  },
+  {
+    "id": "P04",
+    "section": "5.2; 7.1",
+    "requirement": "Complete untagged deterministic payload item",
+    "implementation": "signed; edwards.verify",
+    "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive"
+  },
+  {
+    "id": "P05",
+    "section": "5.2; 7.1",
+    "requirement": "Closed CDDL/version/type; numeric labels; exact fixed values",
+    "implementation": "signed; edwards.verify",
+    "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive"
+  },
+  {
+    "id": "P06",
+    "section": "5.2; 7.1",
+    "requirement": "Exact protected kid equals UTF8 signer-id",
+    "implementation": "signed; edwards.verify",
+    "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive"
+  },
+  {
+    "id": "P07",
+    "section": "5.2; 7.1",
+    "requirement": "Count every role+entry-kid occurrence, exactly one; then key structure",
+    "implementation": "signed; edwards.verify",
+    "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive"
+  },
+  {
+    "id": "P08",
+    "section": "5.2; 7.1",
+    "requirement": "Canonical A/R/S, nonidentity prime subgroups, uncofactored Ed25519 equation",
+    "implementation": "signed; edwards.verify",
+    "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive"
+  },
+  {
+    "id": "E01",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Preferred shortest integer/length/tag arguments",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E02",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Only definite containers, <=64 members",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E03",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Unsigned/signed integers remain distinct from booleans",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E04",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Lexicographic encoded-key ordering, not length-first",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E05",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Duplicate rejection before host-map conversion",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E06",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Only false/true/null simple values; no floats",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E07",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: UTF8 strict, no Unicode or URI normalization",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E08",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Outer tags forbidden; signed outer18 exactly once",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E09",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Root depth0; child depth+1; maximum32 per decoding boundary",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E10",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Byte string<=1048576 and UTF8 text<=4096",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E11",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Bundle<=8388608 before decode, after B1/B2",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E12",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Check declared length against remaining bytes before slicing/iteration",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E13",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Outer re-encoding equality is confirmation, not an independent reachable reason",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "E14",
+    "section": "5.1; 5.4",
+    "requirement": "MUST: Digest signed exact received bytes; SHA256 and domain H([domain,value])",
+    "implementation": "codec; verifier.digest/H",
+    "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established"
+  },
+  {
+    "id": "S01",
+    "section": "5.3",
+    "requirement": "terms labels1..16: id/profile/trust/issuer/validity/action/forum/policies/window/effect/access/times/nonce",
+    "implementation": "schema; terms",
+    "coverage": "own vectors + source mapping; no schema generated from author tooling"
+  },
+  {
+    "id": "S02",
+    "section": "5.3",
+    "requirement": "CPO labels1..6; no selection statements, exact acceptance mode0",
+    "implementation": "schema; terms",
+    "coverage": "own vectors + source mapping; no schema generated from author tooling"
+  },
+  {
+    "id": "S03",
+    "section": "5.3",
+    "requirement": "Acceptance labels1..9; digest/times/two policies/key-id",
+    "implementation": "schema; terms",
+    "coverage": "own vectors + source mapping; no schema generated from author tooling"
+  },
+  {
+    "id": "S04",
+    "section": "5.3",
+    "requirement": "Authorization labels1..10; issuer/agent/action/validity/CPO/nonce",
+    "implementation": "schema; terms",
+    "coverage": "own vectors + source mapping; no schema generated from author tooling"
+  },
+  {
+    "id": "S05",
+    "section": "5.3",
+    "requirement": "Verification labels1..10; action at5, CPO at6, execute=1",
+    "implementation": "schema; terms",
+    "coverage": "own vectors + source mapping; no schema generated from author tooling"
+  },
+  {
+    "id": "S06",
+    "section": "5.3",
+    "requirement": "Execution labels1..10; authorization-id at5, action at6, executed=1",
+    "implementation": "schema; terms",
+    "coverage": "own vectors + source mapping; no schema generated from author tooling"
+  },
+  {
+    "id": "S07",
+    "section": "5.3",
+    "requirement": "Bundle labels1..8; embedded signed bstr, opaque action bstr, nonempty policy list",
+    "implementation": "schema; terms",
+    "coverage": "own vectors + source mapping; no schema generated from author tooling"
+  },
+  {
+    "id": "S08",
+    "section": "5.3",
+    "requirement": "Every fixed vocabulary is closed; zero duration is B14, not CDDL failure",
+    "implementation": "schema; terms",
+    "coverage": "own vectors + source mapping; no schema generated from author tooling"
+  },
+  {
+    "id": "S09",
+    "section": "5.3",
+    "requirement": "Nonce objects have no equality, freshness or single-use relation",
+    "implementation": "schema; terms",
+    "coverage": "own vectors + source mapping; no schema generated from author tooling"
+  },
+  {
+    "id": "U01",
+    "section": "5.1; 7.1 B14",
+    "requirement": "Exact lowercase https and authority with nonempty host",
+    "implementation": "uri",
+    "coverage": "23 normative URI probes plus uppercase IPvFuture V"
+  },
+  {
+    "id": "U02",
+    "section": "5.1; 7.1 B14",
+    "requirement": "No userinfo, fragment or zone identifier",
+    "implementation": "uri",
+    "coverage": "23 normative URI probes plus uppercase IPvFuture V"
+  },
+  {
+    "id": "U03",
+    "section": "5.1; 7.1 B14",
+    "requirement": "Explicit port1..65535 lexical shortest decimal before conversion",
+    "implementation": "uri",
+    "coverage": "23 normative URI probes plus uppercase IPvFuture V"
+  },
+  {
+    "id": "U04",
+    "section": "5.1; 7.1 B14",
+    "requirement": "Complete RFC3986 component grammar, percent triplets and ASCII",
+    "implementation": "uri",
+    "coverage": "23 normative URI probes plus uppercase IPvFuture V"
+  },
+  {
+    "id": "U05",
+    "section": "5.1; 7.1 B14",
+    "requirement": "IP-literal validates IPv6/IPvFuture; brackets forbidden elsewhere",
+    "implementation": "uri",
+    "coverage": "23 normative URI probes plus uppercase IPvFuture V"
+  },
+  {
+    "id": "U06",
+    "section": "5.1; 7.1 B14",
+    "requirement": "No normalization; default-port spellings remain distinct",
+    "implementation": "uri",
+    "coverage": "23 normative URI probes plus uppercase IPvFuture V"
+  },
+  {
+    "id": "T01",
+    "section": "5.2; 5.5; 7.1",
+    "requirement": "ATP is caller-trusted exact32bytes; ABP independently derived",
+    "implementation": "verify; signed",
+    "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised"
+  },
+  {
+    "id": "T02",
+    "section": "5.2; 5.5; 7.1",
+    "requirement": "Empty trust list is valid; unknown role without forum authorization is valid",
+    "implementation": "verify; signed",
+    "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised"
+  },
+  {
+    "id": "T03",
+    "section": "5.2; 5.5; 7.1",
+    "requirement": "key-value contents opaque at B2; malformed matched keys count before structural test",
+    "implementation": "verify; signed",
+    "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised"
+  },
+  {
+    "id": "T04",
+    "section": "5.2; 5.5; 7.1",
+    "requirement": "COSE key kty1/crv6/x32, optional alg=-19; kid/key_ops ignored",
+    "implementation": "verify; signed",
+    "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised"
+  },
+  {
+    "id": "T05",
+    "section": "5.2; 5.5; 7.1",
+    "requirement": "Forum authorization absent means none; exact text, no wildcard/prefix",
+    "implementation": "verify; signed",
+    "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised"
+  },
+  {
+    "id": "T06",
+    "section": "5.2; 5.5; 7.1",
+    "requirement": "Executor records resolve independently; no same-key or same-operator inference",
+    "implementation": "verify; signed",
+    "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised"
+  },
+  {
+    "id": "T07",
+    "section": "5.2; 5.5; 7.1",
+    "requirement": "No protocol numeric ceiling on local trust list; operational failure must not fabricate result",
+    "implementation": "verify; signed",
+    "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised"
+  },
+  {
+    "id": "R01",
+    "section": "3; 6; 7.2.1; 9",
+    "requirement": "Exactly16 semantic fields plus reasons; initialized table preserved",
+    "implementation": "verify; scope",
+    "coverage": "full-result expectations and review"
+  },
+  {
+    "id": "R02",
+    "section": "3; 6; 7.2.1; 9",
+    "requirement": "First failure only; no later derivation, no extra diagnostics in result",
+    "implementation": "verify; scope",
+    "coverage": "full-result expectations and review"
+  },
+  {
+    "id": "R03",
+    "section": "3; 6; 7.2.1; 9",
+    "requirement": "Per-field transitions as 7.2.1, including signature-vs-shape distinction",
+    "implementation": "verify; scope",
+    "coverage": "full-result expectations and review"
+  },
+  {
+    "id": "R04",
+    "section": "3; 6; 7.2.1; 9",
+    "requirement": "B15 binding valid can survive later rejection; not whole-protocol success",
+    "implementation": "verify; scope",
+    "coverage": "full-result expectations and review"
+  },
+  {
+    "id": "R05",
+    "section": "3; 6; 7.2.1; 9",
+    "requirement": "B22 completes three positive fields only after all its predicates pass",
+    "implementation": "verify; scope",
+    "coverage": "full-result expectations and review"
+  },
+  {
+    "id": "R06",
+    "section": "3; 6; 7.2.1; 9",
+    "requirement": "Reachability/retrievability always not_checked; freshness indeterminate",
+    "implementation": "verify; scope",
+    "coverage": "full-result expectations and review"
+  },
+  {
+    "id": "R07",
+    "section": "3; 6; 7.2.1; 9",
+    "requirement": "Never infer adjudication, remedy, legal validity, operator independence or physical order",
+    "implementation": "verify; scope",
+    "coverage": "full-result expectations and review"
+  },
+  {
+    "id": "R08",
+    "section": "3; 6; 7.2.1; 9",
+    "requirement": "Separate application clock/skew/abuse policy must not rewrite result",
+    "implementation": "verify; scope",
+    "coverage": "full-result expectations and review"
+  },
+  {
+    "id": "D01",
+    "section": "9.3\u20139.7",
+    "requirement": "Consistency claim: transparency registration SHOULD and split-view detection MUST be defined",
+    "implementation": "outside offline verifier",
+    "coverage": "NOT_EXECUTED: no deployment/network dereferencing"
+  },
+  {
+    "id": "D02",
+    "section": "9.3\u20139.7",
+    "requirement": "Optional dereferencing SHOULD bound redirects/time/bytes and reject privileged destinations unless authorized",
+    "implementation": "outside offline verifier",
+    "coverage": "NOT_EXECUTED: no deployment/network dereferencing"
+  },
+  {
+    "id": "D03",
+    "section": "9.3\u20139.7",
+    "requirement": "Minimum-window SHOULD be local policy; syntactic validity MUST NOT imply legitimacy",
+    "implementation": "outside offline verifier",
+    "coverage": "NOT_EXECUTED: no deployment/network dereferencing"
+  },
+  {
+    "id": "D04",
+    "section": "9.3\u20139.7",
+    "requirement": "Standing SHOULD use roles/policy; personal evidence SHOULD have confidentiality",
+    "implementation": "outside offline verifier",
+    "coverage": "NOT_EXECUTED: no deployment/network dereferencing"
+  },
+  {
+    "id": "D05",
+    "section": "9.3\u20139.7",
+    "requirement": "Abuse/replay controls MUST NOT silently alter bound standing/window",
+    "implementation": "outside offline verifier",
+    "coverage": "NOT_EXECUTED: no deployment/network dereferencing"
+  }
+]

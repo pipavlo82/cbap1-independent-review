@@ -1,0 +1,73 @@
+{
+  "archive_sha256": "12bab43ff79ded71ea1e466bd22f51ff70d64e41f55e8039ddc9b433f7abef92",
+  "payload_files": 742,
+  "replay": {
+    "payload_files": 742,
+    "public_seal_verified": 18,
+    "private_sealed_exclusion": 1,
+    "checks": [
+      {
+        "name": "own-normal",
+        "exit": 0,
+        "ok": true
+      },
+      {
+        "name": "author-normal",
+        "exit": 0,
+        "ok": true
+      },
+      {
+        "name": "own-optimized",
+        "exit": 0,
+        "ok": true
+      },
+      {
+        "name": "author-optimized",
+        "exit": 0,
+        "ok": true
+      },
+      {
+        "name": "audit-healthy",
+        "exit": 0,
+        "ok": true
+      },
+      {
+        "name": "audit-remove_R_prime_only",
+        "exit": 0,
+        "ok": true
+      },
+      {
+        "name": "audit-map_order_primary_guard",
+        "exit": 0,
+        "ok": true
+      },
+      {
+        "name": "audit-remove_complete_consumption",
+        "exit": 0,
+        "ok": true
+      },
+      {
+        "name": "audit-ordering_and_reencode_removed",
+        "exit": 0,
+        "ok": true
+      },
+      {
+        "name": "audit-trailing_and_reencode_removed",
+        "exit": 0,
+        "ok": true
+      },
+      {
+        "name": "audit-remove_A_subgroup",
+        "exit": 0,
+        "ok": true
+      },
+      {
+        "name": "audit-remove_R_subgroup",
+        "exit": 0,
+        "ok": true
+      }
+    ],
+    "passed": true
+  },
+  "secret_scan_passed": true
+}

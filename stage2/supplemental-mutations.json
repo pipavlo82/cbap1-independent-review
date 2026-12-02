@@ -1,0 +1,16 @@
+[
+  {
+    "name": "trailing_and_reencode_removed",
+    "exit": 0,
+    "differences": 18,
+    "status": "KILLED",
+    "sha256": "e31d7319e385c51ce83f1dc70dd3bf49cd9dc52d5ca276dddba353d170206f0e"
+  },
+  {
+    "name": "ordering_and_reencode_removed",
+    "exit": 0,
+    "differences": 1,
+    "status": "KILLED",
+    "sha256": "5fd9fe05322dc9ad5bf8d4a13141555faf6f776a14e24465957fa61faf4a5e82"
+  }
+]

@@ -1,0 +1,3117 @@
+{
+  "summary": {
+    "rows": 79,
+    "counts": {
+      "PARTIAL_COLD_CASES": 57,
+      "NO_DIRECT_COLD_VECTOR": 15,
+      "SCOPE_REVIEW_ONLY": 2,
+      "DEPLOYMENT_NOT_EXECUTED": 5
+    },
+    "all_rows_accounted_for": true,
+    "all79_independently_tested": false,
+    "coverage_claim": "TRACEABILITY_AUDITED_WITH_GAPS",
+    "timing": "New audit probes are post-exposure, not additions to the frozen95 cold set"
+  },
+  "rows": [
+    {
+      "id": "B01",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Typed uint64 time; no text/bool coercion, before bytes",
+      "implementation": "verify:uint",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "bad-time-True",
+          "json_index": 7,
+          "case_sha256": "ce8886ca5ad7bfd55c22f1b9b03611d05f4815213f84e436be040f3ef66cd217"
+        },
+        {
+          "name": "bad-time-False",
+          "json_index": 8,
+          "case_sha256": "4f3d1e2241b8bd3c56159defc0cb4c41eff90d3a25b2cc639a8c25f2791c6d7a"
+        },
+        {
+          "name": "bad-time-None",
+          "json_index": 9,
+          "case_sha256": "5ba6f8b3bfbc611630889c98ef7c8293acb80da409a087322e38520a6000b538"
+        },
+        {
+          "name": "bad-time-'5'",
+          "json_index": 10,
+          "case_sha256": "dd4c2534484aefc996ed4a543e337e3b72f000d81ebc3510ce4f1deecc58c7db"
+        },
+        {
+          "name": "bad-time--1",
+          "json_index": 11,
+          "case_sha256": "587a2ec76c6c6a2851e3cd16081145d68df5a2cfa7971253635d6b32647be4e0"
+        },
+        {
+          "name": "bad-time-18446744073709551616",
+          "json_index": 12,
+          "case_sha256": "e774806e06f1007d1ea0aa9d5a46769980012ff18bdeb89d4312711f42929eb8"
+        },
+        {
+          "name": "bad-time-1.5",
+          "json_index": 13,
+          "case_sha256": "482867e6db6b07451c860dfc656e8328fc64c47259720db91a9b8f8a09526ead"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "B1-before-parse"
+      ],
+      "author_vector_refs": [
+        "b1-p01-c2-27",
+        "b1-p01-c2-28",
+        "b1-p01-c2-29",
+        "b1-p01-c2-46",
+        "b1-p01-time-text"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B02",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Closed abstract local inputs; ATP then sequence then entries; no key filtering",
+      "implementation": "verify:local",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "bad-atp",
+          "json_index": 14,
+          "case_sha256": "5ca693fa09322943e6af4eeb40d99e7cf1aa86ca28d54866034db6737f1189d9"
+        },
+        {
+          "name": "nonforum-auth-member",
+          "json_index": 18,
+          "case_sha256": "d4d5993596c07236bbe21c15104c5a3cc0f355c80be8bfc14a47f34bba824b9d"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "B2-before-parse",
+        "trust-over64-positive",
+        "trust-over64-last-duplicate"
+      ],
+      "author_vector_refs": [
+        "b2-p01-atp-absent",
+        "b2-p01-c2-01",
+        "b2-p01-c2-02",
+        "b2-p01-c2-03",
+        "b2-p01-c2-25",
+        "b2-p02-c2-05",
+        "b2-p02-c2-06",
+        "b2-p02-trust-nonsequence",
+        "b2-p03-c2-08",
+        "b2-p03-entry-not-map",
+        "b2-p04-c2-09",
+        "b2-p04-c2-22",
+        "b2-p04-c2-23",
+        "b2-p04-c2-24",
+        "b2-p04-c2-44",
+        "b2-p04-unknown-member",
+        "b2-p05-c2-10",
+        "b2-p05-c2-11",
+        "b2-p05-c2-42",
+        "b2-p05-role-absent",
+        "b2-p06-c2-13",
+        "b2-p06-c2-14",
+        "b2-p06-kid-absent",
+        "b2-p07-c2-15",
+        "b2-p07-c2-40",
+        "b2-p07-key-absent",
+        "b2-p08-c2-17",
+        "b2-p08-c2-18",
+        "b2-p08-c2-19",
+        "b2-p08-c2-41",
+        "b2-p08-forum-on-issuer"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B03",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Complete deterministic outer item, resource limits, re-encode equality, no tags",
+      "implementation": "codec.decode",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "outer-trailing",
+          "json_index": 19,
+          "case_sha256": "4caa89d9cc26a669aaa1ae14875fea13cf531f82a92779ad92c04a31dc067407"
+        },
+        {
+          "name": "nonshortest",
+          "json_index": 22,
+          "case_sha256": "d177870e0591bb42752b1497e6fbec6b80f9b962fd220386944674de904760e3"
+        },
+        {
+          "name": "duplicate-keys",
+          "json_index": 23,
+          "case_sha256": "82a295542897f4bbfa53d70b2574cb56e0a635251a05a5622361c959d73ca4b8"
+        },
+        {
+          "name": "truncated-length",
+          "json_index": 24,
+          "case_sha256": "e904ef96ecb4e9f0de11fbc837cb64876def3c930821e3360c9ff58cdb6f7455"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "bundle-max-before-parse",
+        "outer-tag"
+      ],
+      "author_vector_refs": [
+        "b3-p01-outer-too-large",
+        "b3-p02-c2-04",
+        "b3-p02-c2-21",
+        "b3-p02-c2-26",
+        "b3-p02-c2-31",
+        "b3-p02-c2-32",
+        "b3-p02-c2-33",
+        "b3-p02-c2-38",
+        "b3-p02-outer-trailing"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B04",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Closed eight-member bundle; full nonempty policy-pair shape",
+      "implementation": "verify:bundle",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "outer-simple-valid-schema-invalid",
+          "json_index": 20,
+          "case_sha256": "f0e02a78ec7960db9759f639547c4049f3d8e9a731cb0c910b15c9f6579dc45b"
+        },
+        {
+          "name": "outer-array-key",
+          "json_index": 21,
+          "case_sha256": "52806f14403a246edffbf2c3488bb7e102c34fa4c625556f84063d6f4a247107"
+        },
+        {
+          "name": "unknown-member",
+          "json_index": 25,
+          "case_sha256": "ee1add56a2d8ae6b946e18b0cb2368a737f418ce2e809c5266c3bd0d35ab215c"
+        },
+        {
+          "name": "empty-policy",
+          "json_index": 26,
+          "case_sha256": "92ff6d217e51e322199f18a699d4513c19500837c9105f0eb53936c9b1428e09"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b4-p01-bundle-version",
+        "b4-p02-empty-policy",
+        "b4-p03-pair-arity",
+        "b4-p04-digest-width",
+        "b4-p05-policy-type"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B05",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "At most five policy pairs; nondecreasing hashes, unique, hash integrity",
+      "implementation": "verify:policy",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "policy-unsorted",
+          "json_index": 27,
+          "case_sha256": "a568618a1244d6d7b096b6bbfead67c0dfcf98737553b80590c4d0d4362c9160"
+        },
+        {
+          "name": "policy-integrity",
+          "json_index": 28,
+          "case_sha256": "6d450f036eeba8904e5100ad5851d203320718681596b45fe657c2a42e7e3695"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b5-p01-six-policy-pairs",
+        "b5-p02-policy-order",
+        "b5-p03-policy-duplicate",
+        "b5-p04-policy-bad-digest"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B06",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "CPO ordered signed pipeline; issuer role",
+      "implementation": "signed:kind1",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "local-null-key-present",
+          "json_index": 15,
+          "case_sha256": "9ee05580359cd741a952401002479df873f1d9936a6ab46b6aada865c1611bf5"
+        },
+        {
+          "name": "empty-trust",
+          "json_index": 16,
+          "case_sha256": "5b04f294b4919c040125f0f410c6fae4349b35a1258a7e64f73dffa70ecd8acf"
+        },
+        {
+          "name": "duplicate-malformed-key-entry",
+          "json_index": 17,
+          "case_sha256": "10a1dbc36c9afcad0c44312a88a08dff812466b531439802bd95cbb0e1eba7e9"
+        },
+        {
+          "name": "bad-signature-2",
+          "json_index": 29,
+          "case_sha256": "02ddb96009ff0dc4646b0a9158f9071229c613d370ac69645ac836dfd157ca81"
+        },
+        {
+          "name": "effect-vocabulary",
+          "json_index": 34,
+          "case_sha256": "cca1e62884b6bda278fca329736cd7333b354f6c4a9d4aa79408e038a43d67c7"
+        },
+        {
+          "name": "cpo-protected-trailing",
+          "json_index": 84,
+          "case_sha256": "2e7e31b8bd2f2e3f3b8451ae719e978980939fe03ad9bf1b247d7a9bb7824dd1"
+        },
+        {
+          "name": "cpo-payload-trailing",
+          "json_index": 85,
+          "case_sha256": "a62b5718d29ab5d578075d7bd14cd1088308e63c9ab99de2cd94d194dc4fc520"
+        },
+        {
+          "name": "deprecated-alg",
+          "json_index": 86,
+          "case_sha256": "c2724cce50f55bdc638d30797dbf1bb9208bd66c9ec3b9eff4ffb944f82665fb"
+        },
+        {
+          "name": "wrong-protected-kid",
+          "json_index": 87,
+          "case_sha256": "222c1ce393868f04ad6bd72a994bad74d8d664a9bae3791cf715ac00bbf85c2b"
+        },
+        {
+          "name": "short-signature-before-trust",
+          "json_index": 88,
+          "case_sha256": "bbe61ced32adfed9567d43daf6a43c8da0032aa65fdd376f1f56617ecedf8f41"
+        },
+        {
+          "name": "S-equals-L",
+          "json_index": 89,
+          "case_sha256": "85f852a6ffec3853755f0b75af96cfad1365b2b86edfbd769f6feff9746a1daa"
+        },
+        {
+          "name": "R-identity",
+          "json_index": 90,
+          "case_sha256": "3b40e3107877169aa3d97629da65f8ff3a230f78e153842b4f2125e5d1fa635d"
+        },
+        {
+          "name": "R-noncanonical",
+          "json_index": 91,
+          "case_sha256": "c90962e211b6c36f5c20937425aa38d29a9b57f31b93f6f7b48908769577609f"
+        },
+        {
+          "name": "bad-key-point-edffffff",
+          "json_index": 93,
+          "case_sha256": "68817cf14f35f4f232aa410f1491aa1fee596e4aea5dc1cbcda569fe11bbcc27"
+        },
+        {
+          "name": "bad-key-point-01000000",
+          "json_index": 94,
+          "case_sha256": "eed44dc6c974a1f082aa75dfa86cff3e6b3b6647c5f3786bbf5941217d045634"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b6-p01-signed-trailing",
+        "b6-p02-signature-63",
+        "b6-p03-protected-trailing",
+        "b6-p04-payload-trailing",
+        "b6-p05-payload-type-fixed",
+        "b6-p06-protected-kid-mismatch",
+        "b6-p07-c2-07",
+        "b6-p07-c2-12",
+        "b6-p07-c2-16",
+        "b6-p07-c2-30",
+        "b6-p07-c2-34",
+        "b6-p07-c2-35",
+        "b6-p07-c2-36",
+        "b6-p07-c2-37",
+        "b6-p07-c2-43",
+        "b6-p07-c2-47",
+        "b6-p07-c2-48",
+        "b6-p07-duplicate-matching-trust",
+        "b6-p07-key-alg-wrong",
+        "b6-p07-key-crv-wrong",
+        "b6-p07-key-kty-wrong",
+        "b6-p07-key-x-short",
+        "b6-p07-key-x-wrong-type",
+        "b6-p07-no-role-match",
+        "b6-p08-signature-flip"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B07",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Acceptance ordered signed pipeline; forum role",
+      "implementation": "signed:kind2",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "bad-signature-3",
+          "json_index": 30,
+          "case_sha256": "91b0758d13958bb8b1068b7075d2be10c0c62f3db6f5ed442767316dd5a86a74"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b7-p01-signed-trailing",
+        "b7-p02-signature-63",
+        "b7-p03-protected-trailing",
+        "b7-p04-payload-trailing",
+        "b7-p05-payload-type-fixed",
+        "b7-p06-protected-kid-mismatch",
+        "b7-p07-duplicate-matching-trust",
+        "b7-p07-key-alg-wrong",
+        "b7-p07-key-crv-wrong",
+        "b7-p07-key-kty-wrong",
+        "b7-p07-key-x-short",
+        "b7-p07-key-x-wrong-type",
+        "b7-p07-no-role-match",
+        "b7-p08-signature-flip"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B08",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Authorization ordered signed pipeline; issuer role",
+      "implementation": "signed:kind3",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "bad-signature-4",
+          "json_index": 31,
+          "case_sha256": "b007776b0cad0e865d64f16f0a8b5b8ae8930b24b188844fa3fa60c67b83f413"
+        },
+        {
+          "name": "utf8-limit-4097",
+          "json_index": 80,
+          "case_sha256": "dc834f6ebe68b3c8282b2aacc48b556ae99265dac2beb65322b37374b5aecdcc"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b8-p01-signed-trailing",
+        "b8-p02-signature-63",
+        "b8-p03-protected-trailing",
+        "b8-p04-payload-trailing",
+        "b8-p05-payload-type-fixed",
+        "b8-p06-protected-kid-mismatch",
+        "b8-p07-duplicate-matching-trust",
+        "b8-p07-key-alg-wrong",
+        "b8-p07-key-crv-wrong",
+        "b8-p07-key-kty-wrong",
+        "b8-p07-key-x-short",
+        "b8-p07-key-x-wrong-type",
+        "b8-p07-no-role-match",
+        "b8-p08-signature-flip"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B09",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Verification record signed pipeline; executor role",
+      "implementation": "signed:kind4",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "bad-signature-5",
+          "json_index": 32,
+          "case_sha256": "2e8f49d932732725e73190f40abbb64d8f0d199c2d3c6844e93f74f3e8736f34"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b9-p01-signed-trailing",
+        "b9-p02-signature-63",
+        "b9-p03-protected-trailing",
+        "b9-p04-payload-trailing",
+        "b9-p05-payload-type-fixed",
+        "b9-p06-protected-kid-mismatch",
+        "b9-p07-duplicate-matching-trust",
+        "b9-p07-key-alg-wrong",
+        "b9-p07-key-crv-wrong",
+        "b9-p07-key-kty-wrong",
+        "b9-p07-key-x-short",
+        "b9-p07-key-x-wrong-type",
+        "b9-p07-no-role-match",
+        "b9-p08-signature-flip"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B10",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Execution record signed pipeline; executor role",
+      "implementation": "signed:kind5",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "bad-signature-6",
+          "json_index": 33,
+          "case_sha256": "528bf9446944aaeeaa21bd2bf571230cddd354281c4d993421c6cfcb0603998c"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b10-p01-signed-trailing",
+        "b10-p02-signature-63",
+        "b10-p03-protected-trailing",
+        "b10-p04-payload-trailing",
+        "b10-p05-payload-type-fixed",
+        "b10-p06-protected-kid-mismatch",
+        "b10-p07-duplicate-matching-trust",
+        "b10-p07-key-alg-wrong",
+        "b10-p07-key-crv-wrong",
+        "b10-p07-key-kty-wrong",
+        "b10-p07-key-x-short",
+        "b10-p07-key-x-wrong-type",
+        "b10-p07-no-role-match",
+        "b10-p08-signature-flip"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B11",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Authorization binds exact received CPO bytes",
+      "implementation": "verify:ch",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "cpo-digest",
+          "json_index": 35,
+          "case_sha256": "d9afed4cc5963b779a4720c65e953edcb2a24dec3164b58cbe2f552fb0e427b4"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b11-p01-cpo-digest-in-auth"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B12",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "CPO binds exact received acceptance bytes",
+      "implementation": "verify:ah",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "acceptance-digest",
+          "json_index": 36,
+          "case_sha256": "6294b4b2c42bfdcfaaf813ae4e0a6bd21813636d286224e5cb79005b23f4b81b"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b12-p01-acceptance-digest-in-cpo"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B13",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Action hash equals terms, authorization, verification and execution in order",
+      "implementation": "verify:action",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "action-bytes",
+          "json_index": 37,
+          "case_sha256": "6c519d6d6521c25fab1e64f0a344acff7bba52ca6146f0f6613de0acc19eabef"
+        },
+        {
+          "name": "ev-action",
+          "json_index": 38,
+          "case_sha256": "432e9eff1367248bb8649f88030398cc70ddd36888becb070c8dca790a950b6c"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b13-p01-action-in-terms",
+        "b13-p02-action-in-authorization",
+        "b13-p03-action-in-ev",
+        "b13-p04-action-in-er"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B14",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "ABP/opaque ATP/issuer/validity/duration/URI/forum-key/policy-set predicates in order",
+      "implementation": "verify:B14",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "abp",
+          "json_index": 39,
+          "case_sha256": "814c6b34af922d7c3bfd92e4dafec96cc624f76991184c78e9449b6df847d5c1"
+        },
+        {
+          "name": "opaque-atp",
+          "json_index": 40,
+          "case_sha256": "eaade8c4f0677f85b34636a969a31dfbf843537a2b955857f5ab24b9d10ec139"
+        },
+        {
+          "name": "issuer-term",
+          "json_index": 41,
+          "case_sha256": "0dc8d624019521afc6d4827e44518a2a8b12bfeaa8898af7a9d8b1feccd25a03"
+        },
+        {
+          "name": "zero-duration",
+          "json_index": 42,
+          "case_sha256": "33e4b433813263eb09e256485f6b2086ca65b2608b96a99c6e7ed748568bdd14"
+        },
+        {
+          "name": "missing-policy",
+          "json_index": 43,
+          "case_sha256": "e12d399a90cc5b675fd1f05b62ffbe6b22759ccee5abce0ace8f02a3d51db9c3"
+        },
+        {
+          "name": "uri-7",
+          "json_index": 63,
+          "case_sha256": "13c2e95669bf5c44a59b50d504e1b888c4bd2c106cf35fdd9c03e69b680efdde"
+        },
+        {
+          "name": "uri-8",
+          "json_index": 64,
+          "case_sha256": "7c6c19ec4555f8d9318ab4e7a11552e3fb0c6b32b329e4c324c064926bae854d"
+        },
+        {
+          "name": "uri-9",
+          "json_index": 65,
+          "case_sha256": "06649a574f6804c0b7af685d001d03855d3bc6c5ca41bdd019fc6127ff861404"
+        },
+        {
+          "name": "uri-10",
+          "json_index": 66,
+          "case_sha256": "5f23551d45ff6510216c7119d446d3e54858270feede30938ddd9b03dfd82147"
+        },
+        {
+          "name": "uri-11",
+          "json_index": 67,
+          "case_sha256": "9f3ea288f5b97e4d57a85ecd528480bf40795adeb542e500f3b661742fe18fca"
+        },
+        {
+          "name": "uri-12",
+          "json_index": 68,
+          "case_sha256": "c9653d8ead6887d82e47e5b46340557d42b51be2de3b9340e26c6f27e2274187"
+        },
+        {
+          "name": "uri-13",
+          "json_index": 69,
+          "case_sha256": "b4151ecdabefc6d585b05bd6f737579b19096bb77065f33047916b4fab954f09"
+        },
+        {
+          "name": "uri-14",
+          "json_index": 70,
+          "case_sha256": "5b748123498e85566fa60ae38093194821c6a19831451d914b67b57a3c9ceccd"
+        },
+        {
+          "name": "uri-15",
+          "json_index": 71,
+          "case_sha256": "181528969fff8d55465512bbeced770390283ee8b1d7956b0639102998b92e72"
+        },
+        {
+          "name": "uri-16",
+          "json_index": 72,
+          "case_sha256": "c7d8915f5315e4750270b97fe384dc28a07002a1e6b8921991355c540707a466"
+        },
+        {
+          "name": "uri-17",
+          "json_index": 73,
+          "case_sha256": "b8600d6d58ad7509610eb73d0d3764be97640cfdd1f1c5aaeb35116222c37927"
+        },
+        {
+          "name": "uri-18",
+          "json_index": 74,
+          "case_sha256": "9442c0e1a8ef60e934097b7e08ac4c539f53cbf15e9e6b15e75863378a93fc20"
+        },
+        {
+          "name": "uri-19",
+          "json_index": 75,
+          "case_sha256": "00977b793f1cd23587a64dbabc5187f5086ab6156e5a5e9a13aa6e58bd021183"
+        },
+        {
+          "name": "uri-20",
+          "json_index": 76,
+          "case_sha256": "410434ac5886d6ed3bfdf498037ed91c064332ad12aad9d7f817b5a043a8f6cf"
+        },
+        {
+          "name": "uri-21",
+          "json_index": 77,
+          "case_sha256": "3ca0a7ab1e2cf59748606f801bb55bb5e56673d142450cf0be5338be7f799119"
+        },
+        {
+          "name": "uri-22",
+          "json_index": 78,
+          "case_sha256": "8f042f06b273897424b2969fcbc43ac780321d43348b1fd68bf3eb4771ed6c12"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b14-p01-abp-different",
+        "b14-p02-atp-different",
+        "b14-p02-c2-45",
+        "b14-p03-issuer-id-different",
+        "b14-p04-reversed-validity",
+        "b14-p05-duration-zero",
+        "b14-p06-affected-discovery-uri",
+        "b14-p06-procedure-uri",
+        "b14-p06-receipt-profile-uri",
+        "b14-p06-selection-policy-uri",
+        "b14-p06-standing-policy-uri",
+        "b14-p06-submission-endpoint",
+        "b14-p06-uri-forum-id",
+        "b14-p06-withdrawal-policy-uri",
+        "b14-p07-forum-key-id-width",
+        "b14-p08-missing-policy",
+        "b14-p09-unreferenced-policy"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B15",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Authorization identifier, issuer, validity project to CPO",
+      "implementation": "verify:B15",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "auth-projection",
+          "json_index": 44,
+          "case_sha256": "5ea4eb4dae482bb59751861405bb95840c2934427205a208e8e5212967fde4ec"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b15-p01-authorization-id",
+        "b15-p02-issuer-id-projection",
+        "b15-p03-validity-not-after",
+        "b15-p03-validity-not-before"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B16",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Forum projection, signer id, exact forum authorization",
+      "implementation": "verify:B16",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "forum-projection",
+          "json_index": 45,
+          "case_sha256": "d5d49268f9c3759b97b7edccd93f56ab36f442947e23aab5bff2895666ad3bb0"
+        },
+        {
+          "name": "forum-no-authorization",
+          "json_index": 46,
+          "case_sha256": "b15363161321031760c98e1f291a76da4e7dbc3ba4686bdf81b51776504c66c7"
+        },
+        {
+          "name": "forum-wildcard",
+          "json_index": 47,
+          "case_sha256": "8945a9bbbe759ea0e8de9386757dc2aaf34e239633138ab1644b2ee9fe746a9a"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b16-p01-forum-terms-digest",
+        "b16-p02-acceptance-signer",
+        "b16-p03-c2-20",
+        "b16-p03-forum-authorization"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B17",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Both executor records bind authorization hash",
+      "implementation": "verify:B17",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "authorization-digest",
+          "json_index": 48,
+          "case_sha256": "5d4d6f6530992a7368df7f216a8b8b6f6ddcb21bc6924a444b094e4acf9fbc95"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b17-p01-auth-hash-ev",
+        "b17-p02-auth-hash-er"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B18",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Verification binds authorization identifier and CPO hash",
+      "implementation": "verify:B18",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "ev-cpo-binding",
+          "json_index": 49,
+          "case_sha256": "a878cb0e8e5cc35f3ed90dca5bcad8146e02a16d4d764934bc95a83dda4ba88b"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b18-p01-auth-id-ev",
+        "b18-p02-cpo-digest-ev"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B19",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Execution binds verification hash and authorization identifier",
+      "implementation": "verify:B19",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "execution-binding",
+          "json_index": 50,
+          "case_sha256": "9931741b12ba7a2b1c22108374ff52a53254f0f97b6ff2d55657900ca1ce3aba"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b19-p01-ev-digest-er",
+        "b19-p02-auth-id-er"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B20",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Inclusive validity and verified<=executed order",
+      "implementation": "verify:B20",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "time-order",
+          "json_index": 51,
+          "case_sha256": "e6612d58ef56b467ab87fa06616a06e20d29756423290821f7c13ae216de66cd"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b20-p01-ev-after-execution",
+        "b20-p01-executed-after-not-after",
+        "b20-p01-verified-before-not-before"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B21",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Checked uint64 filing deadline addition",
+      "implementation": "verify:B21",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "deadline-overflow",
+          "json_index": 52,
+          "case_sha256": "83fce8e6887237d765fd58b91987cb9a16a0f6120fa8d626e4e5050e300311dc"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b21-p01-deadline-overflow"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "B22",
+      "section": "7.1; 7.2; 7.2.1",
+      "requirement": "Forum/CPO/access horizons; half-open window, no wall-clock inference",
+      "implementation": "verify:B22",
+      "coverage": "own-vectors.json; full 17-field expectations",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "forum-horizon",
+          "json_index": 53,
+          "case_sha256": "d593fefcfc5ebc969b71e3dcc60d03c0b0988a314e0eda4e2cac4dbf525a6a72"
+        },
+        {
+          "name": "cpo-horizon",
+          "json_index": 54,
+          "case_sha256": "3ae893c469a812f32f2c796c7581caeff1388bb030d2040d1b920d16ede64845"
+        },
+        {
+          "name": "access-horizon",
+          "json_index": 55,
+          "case_sha256": "3a4f17cf2a4d9f38c074d9048a9118a991ecb24c2f6fe41cea5d5a256530b09b"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [
+        "b22-p01-acceptance-signed-late",
+        "b22-p02-acceptance-valid-from-late",
+        "b22-p03-acceptance-valid-until-early",
+        "b22-p04-cpo-issued-late",
+        "b22-p05-cpo-expires-early",
+        "b22-p06-access-expires-early"
+      ],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "P01",
+      "section": "5.2; 7.1",
+      "requirement": "One complete tagged18 deterministic item, no other tags",
+      "implementation": "signed; edwards.verify",
+      "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [
+        "tag18",
+        "tag18-long",
+        "missing-tag",
+        "nested-tag",
+        "wrong-tag",
+        "signed-depth-31",
+        "signed-depth-32"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "P02",
+      "section": "5.2; 7.1",
+      "requirement": "Array4; byte protected/payload, empty unprotected map, signature64",
+      "implementation": "signed; edwards.verify",
+      "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "short-signature-before-trust",
+          "json_index": 88,
+          "case_sha256": "bbe61ced32adfed9567d43daf6a43c8da0032aa65fdd376f1f56617ecedf8f41"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "P03",
+      "section": "5.2; 7.1",
+      "requirement": "Complete untagged deterministic protected map exactly alg=-19/kid bytes1..64",
+      "implementation": "signed; edwards.verify",
+      "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "deprecated-alg",
+          "json_index": 86,
+          "case_sha256": "c2724cce50f55bdc638d30797dbf1bb9208bd66c9ec3b9eff4ffb944f82665fb"
+        },
+        {
+          "name": "cpo-protected-trailing",
+          "json_index": 84,
+          "case_sha256": "2e7e31b8bd2f2e3f3b8451ae719e978980939fe03ad9bf1b247d7a9bb7824dd1"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "P04",
+      "section": "5.2; 7.1",
+      "requirement": "Complete untagged deterministic payload item",
+      "implementation": "signed; edwards.verify",
+      "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "cpo-payload-trailing",
+          "json_index": 85,
+          "case_sha256": "a62b5718d29ab5d578075d7bd14cd1088308e63c9ab99de2cd94d194dc4fc520"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "P05",
+      "section": "5.2; 7.1",
+      "requirement": "Closed CDDL/version/type; numeric labels; exact fixed values",
+      "implementation": "signed; edwards.verify",
+      "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "effect-vocabulary",
+          "json_index": 34,
+          "case_sha256": "cca1e62884b6bda278fca329736cd7333b354f6c4a9d4aa79408e038a43d67c7"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "P06",
+      "section": "5.2; 7.1",
+      "requirement": "Exact protected kid equals UTF8 signer-id",
+      "implementation": "signed; edwards.verify",
+      "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "wrong-protected-kid",
+          "json_index": 87,
+          "case_sha256": "222c1ce393868f04ad6bd72a994bad74d8d664a9bae3791cf715ac00bbf85c2b"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "P07",
+      "section": "5.2; 7.1",
+      "requirement": "Count every role+entry-kid occurrence, exactly one; then key structure",
+      "implementation": "signed; edwards.verify",
+      "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "empty-trust",
+          "json_index": 16,
+          "case_sha256": "5b04f294b4919c040125f0f410c6fae4349b35a1258a7e64f73dffa70ecd8acf"
+        },
+        {
+          "name": "duplicate-malformed-key-entry",
+          "json_index": 17,
+          "case_sha256": "10a1dbc36c9afcad0c44312a88a08dff812466b531439802bd95cbb0e1eba7e9"
+        },
+        {
+          "name": "local-null-key-present",
+          "json_index": 15,
+          "case_sha256": "9ee05580359cd741a952401002479df873f1d9936a6ab46b6aada865c1611bf5"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "P08",
+      "section": "5.2; 7.1",
+      "requirement": "Canonical A/R/S, nonidentity prime subgroups, uncofactored Ed25519 equation",
+      "implementation": "signed; edwards.verify",
+      "coverage": "signature, deprecated-alg, kid, trust, key-point cases; not exhaustive",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "bad-signature-2",
+          "json_index": 29,
+          "case_sha256": "02ddb96009ff0dc4646b0a9158f9071229c613d370ac69645ac836dfd157ca81"
+        },
+        {
+          "name": "S-equals-L",
+          "json_index": 89,
+          "case_sha256": "85f852a6ffec3853755f0b75af96cfad1365b2b86edfbd769f6feff9746a1daa"
+        },
+        {
+          "name": "R-identity",
+          "json_index": 90,
+          "case_sha256": "3b40e3107877169aa3d97629da65f8ff3a230f78e153842b4f2125e5d1fa635d"
+        },
+        {
+          "name": "R-noncanonical",
+          "json_index": 91,
+          "case_sha256": "c90962e211b6c36f5c20937425aa38d29a9b57f31b93f6f7b48908769577609f"
+        },
+        {
+          "name": "bad-key-point-edffffff",
+          "json_index": 93,
+          "case_sha256": "68817cf14f35f4f232aa410f1491aa1fee596e4aea5dc1cbcda569fe11bbcc27"
+        },
+        {
+          "name": "bad-key-point-01000000",
+          "json_index": 94,
+          "case_sha256": "eed44dc6c974a1f082aa75dfa86cff3e6b3b6647c5f3786bbf5941217d045634"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "A-identity",
+        "A-order2",
+        "R-identity-equation-valid"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E01",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Preferred shortest integer/length/tag arguments",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "nonshortest",
+          "json_index": 22,
+          "case_sha256": "d177870e0591bb42752b1497e6fbec6b80f9b962fd220386944674de904760e3"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "integer-short",
+        "integer-long",
+        "bstr-long-length",
+        "tstr-long-length",
+        "tag18-long"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E02",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Only definite containers, <=64 members",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [
+        "array64",
+        "array65",
+        "indefinite-array",
+        "indefinite-map"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E03",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Unsigned/signed integers remain distinct from booleans",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "bad-time-True",
+          "json_index": 7,
+          "case_sha256": "ce8886ca5ad7bfd55c22f1b9b03611d05f4815213f84e436be040f3ef66cd217"
+        },
+        {
+          "name": "bad-time-False",
+          "json_index": 8,
+          "case_sha256": "4f3d1e2241b8bd3c56159defc0cb4c41eff90d3a25b2cc639a8c25f2791c6d7a"
+        },
+        {
+          "name": "outer-simple-valid-schema-invalid",
+          "json_index": 20,
+          "case_sha256": "f0e02a78ec7960db9759f639547c4049f3d8e9a731cb0c910b15c9f6579dc45b"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "bool-distinct-key"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E04",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Lexicographic encoded-key ordering, not length-first",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [
+        "core-map-order",
+        "key-permutation-0",
+        "key-permutation-1",
+        "key-permutation-2",
+        "key-permutation-3",
+        "key-permutation-4",
+        "key-permutation-5",
+        "key-permutation-6",
+        "key-permutation-7",
+        "key-permutation-8",
+        "key-permutation-9",
+        "key-permutation-10",
+        "key-permutation-11",
+        "key-permutation-12",
+        "key-permutation-13",
+        "key-permutation-14",
+        "key-permutation-15",
+        "key-permutation-16",
+        "key-permutation-17",
+        "key-permutation-18",
+        "key-permutation-19",
+        "key-permutation-20",
+        "key-permutation-21",
+        "key-permutation-22",
+        "key-permutation-23"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage. Original normal/-O controls include core_lex_order; re-encoding first-failure is unreachable when earlier gates pass. Internal ordering is not established by output agreement."
+    },
+    {
+      "id": "E05",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Duplicate rejection before host-map conversion",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "duplicate-keys",
+          "json_index": 23,
+          "case_sha256": "82a295542897f4bbfa53d70b2574cb56e0a635251a05a5622361c959d73ca4b8"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "duplicate-map"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E06",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Only false/true/null simple values; no floats",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "outer-simple-valid-schema-invalid",
+          "json_index": 20,
+          "case_sha256": "f0e02a78ec7960db9759f639547c4049f3d8e9a731cb0c910b15c9f6579dc45b"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "false",
+        "null",
+        "float",
+        "undefined"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E07",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: UTF8 strict, no Unicode or URI normalization",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [
+        "bad-UTF8",
+        "unicode-not-normalized"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E08",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Outer tags forbidden; signed outer18 exactly once",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [
+        "outer-tag",
+        "tag18",
+        "missing-tag",
+        "nested-tag",
+        "wrong-tag"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E09",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Root depth0; child depth+1; maximum32 per decoding boundary",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [
+        "array-depth-32",
+        "array-depth-33",
+        "signed-depth-31",
+        "signed-depth-32"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E10",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Byte string<=1048576 and UTF8 text<=4096",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "utf8-limit-4096",
+          "json_index": 79,
+          "case_sha256": "f7f3ec0e9d757ff8b1fdbaf3ef94a2fc1e7714663b55a8862c88aa6b6571c04e"
+        },
+        {
+          "name": "utf8-limit-4097",
+          "json_index": 80,
+          "case_sha256": "dc834f6ebe68b3c8282b2aacc48b556ae99265dac2beb65322b37374b5aecdcc"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "max-bstr",
+        "over-bstr",
+        "max-utf8-bytes",
+        "over-utf8-bytes"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E11",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Bundle<=8388608 before decode, after B1/B2",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [
+        "bundle-max-before-parse"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E12",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Check declared length against remaining bytes before slicing/iteration",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "truncated-length",
+          "json_index": 24,
+          "case_sha256": "e904ef96ecb4e9f0de11fbc837cb64876def3c930821e3360c9ff58cdb6f7455"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "huge-array-count",
+        "huge-string-length"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "E13",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Outer re-encoding equality is confirmation, not an independent reachable reason",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [
+        "trailing"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage. Original normal/-O controls include core_lex_order; re-encoding first-failure is unreachable when earlier gates pass. Internal ordering is not established by output agreement."
+    },
+    {
+      "id": "E14",
+      "section": "5.1; 5.4",
+      "requirement": "MUST: Digest signed exact received bytes; SHA256 and domain H([domain,value])",
+      "implementation": "codec; verifier.digest/H",
+      "coverage": "code inspection + synthetic codec/bounds vectors; exhaustive safety not established",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "cpo-digest",
+          "json_index": 35,
+          "case_sha256": "d9afed4cc5963b779a4720c65e953edcb2a24dec3164b58cbe2f552fb0e427b4"
+        },
+        {
+          "name": "acceptance-digest",
+          "json_index": 36,
+          "case_sha256": "6294b4b2c42bfdcfaaf813ae4e0a6bd21813636d286224e5cb79005b23f4b81b"
+        },
+        {
+          "name": "action-bytes",
+          "json_index": 37,
+          "case_sha256": "6c519d6d6521c25fab1e64f0a344acff7bba52ca6146f0f6613de0acc19eabef"
+        },
+        {
+          "name": "forum-projection",
+          "json_index": 45,
+          "case_sha256": "d5d49268f9c3759b97b7edccd93f56ab36f442947e23aab5bff2895666ad3bb0"
+        },
+        {
+          "name": "authorization-digest",
+          "json_index": 48,
+          "case_sha256": "5d4d6f6530992a7368df7f216a8b8b6f6ddcb21bc6924a444b094e4acf9fbc95"
+        },
+        {
+          "name": "execution-binding",
+          "json_index": 50,
+          "case_sha256": "9931741b12ba7a2b1c22108374ff52a53254f0f97b6ff2d55657900ca1ce3aba"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "S01",
+      "section": "5.3",
+      "requirement": "terms labels1..16: id/profile/trust/issuer/validity/action/forum/policies/window/effect/access/times/nonce",
+      "implementation": "schema; terms",
+      "coverage": "own vectors + source mapping; no schema generated from author tooling",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "effect-vocabulary",
+          "json_index": 34,
+          "case_sha256": "cca1e62884b6bda278fca329736cd7333b354f6c4a9d4aa79408e038a43d67c7"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "S02",
+      "section": "5.3",
+      "requirement": "CPO labels1..6; no selection statements, exact acceptance mode0",
+      "implementation": "schema; terms",
+      "coverage": "own vectors + source mapping; no schema generated from author tooling",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage. Positive fixtures instantiate this schema, but no dedicated cold malformed-schema case covers this grouped row."
+    },
+    {
+      "id": "S03",
+      "section": "5.3",
+      "requirement": "Acceptance labels1..9; digest/times/two policies/key-id",
+      "implementation": "schema; terms",
+      "coverage": "own vectors + source mapping; no schema generated from author tooling",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage. Positive fixtures instantiate this schema, but no dedicated cold malformed-schema case covers this grouped row."
+    },
+    {
+      "id": "S04",
+      "section": "5.3",
+      "requirement": "Authorization labels1..10; issuer/agent/action/validity/CPO/nonce",
+      "implementation": "schema; terms",
+      "coverage": "own vectors + source mapping; no schema generated from author tooling",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage. Positive fixtures instantiate this schema, but no dedicated cold malformed-schema case covers this grouped row."
+    },
+    {
+      "id": "S05",
+      "section": "5.3",
+      "requirement": "Verification labels1..10; action at5, CPO at6, execute=1",
+      "implementation": "schema; terms",
+      "coverage": "own vectors + source mapping; no schema generated from author tooling",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage. Positive fixtures instantiate this schema, but no dedicated cold malformed-schema case covers this grouped row."
+    },
+    {
+      "id": "S06",
+      "section": "5.3",
+      "requirement": "Execution labels1..10; authorization-id at5, action at6, executed=1",
+      "implementation": "schema; terms",
+      "coverage": "own vectors + source mapping; no schema generated from author tooling",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage. Positive fixtures instantiate this schema, but no dedicated cold malformed-schema case covers this grouped row."
+    },
+    {
+      "id": "S07",
+      "section": "5.3",
+      "requirement": "Bundle labels1..8; embedded signed bstr, opaque action bstr, nonempty policy list",
+      "implementation": "schema; terms",
+      "coverage": "own vectors + source mapping; no schema generated from author tooling",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "unknown-member",
+          "json_index": 25,
+          "case_sha256": "ee1add56a2d8ae6b946e18b0cb2368a737f418ce2e809c5266c3bd0d35ab215c"
+        },
+        {
+          "name": "empty-policy",
+          "json_index": 26,
+          "case_sha256": "92ff6d217e51e322199f18a699d4513c19500837c9105f0eb53936c9b1428e09"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "S08",
+      "section": "5.3",
+      "requirement": "Every fixed vocabulary is closed; zero duration is B14, not CDDL failure",
+      "implementation": "schema; terms",
+      "coverage": "own vectors + source mapping; no schema generated from author tooling",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "effect-vocabulary",
+          "json_index": 34,
+          "case_sha256": "cca1e62884b6bda278fca329736cd7333b354f6c4a9d4aa79408e038a43d67c7"
+        },
+        {
+          "name": "zero-duration",
+          "json_index": 42,
+          "case_sha256": "33e4b433813263eb09e256485f6b2086ca65b2608b96a99c6e7ed748568bdd14"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "S09",
+      "section": "5.3",
+      "requirement": "Nonce objects have no equality, freshness or single-use relation",
+      "implementation": "schema; terms",
+      "coverage": "own vectors + source mapping; no schema generated from author tooling",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "positive",
+          "json_index": 0,
+          "case_sha256": "34944865fb31195072a5f738256d9165a61a44822d2f697e3786eceaa4ec92ab"
+        },
+        {
+          "name": "different-nonces",
+          "json_index": 5,
+          "case_sha256": "62c62c6ad5dc2d3735f09c34d5961b64f6f4f94192ae1c717c4e6acacb24672f"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "U01",
+      "section": "5.1; 7.1 B14",
+      "requirement": "Exact lowercase https and authority with nonempty host",
+      "implementation": "uri",
+      "coverage": "23 normative URI probes plus uppercase IPvFuture V",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "uri-0",
+          "json_index": 56,
+          "case_sha256": "be29ebdc422d5826f500a77971ecb8c763c8a8d4e0a85b59c786a449a2d00c23"
+        },
+        {
+          "name": "uri-7",
+          "json_index": 63,
+          "case_sha256": "13c2e95669bf5c44a59b50d504e1b888c4bd2c106cf35fdd9c03e69b680efdde"
+        },
+        {
+          "name": "uri-8",
+          "json_index": 64,
+          "case_sha256": "7c6c19ec4555f8d9318ab4e7a11552e3fb0c6b32b329e4c324c064926bae854d"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "U02",
+      "section": "5.1; 7.1 B14",
+      "requirement": "No userinfo, fragment or zone identifier",
+      "implementation": "uri",
+      "coverage": "23 normative URI probes plus uppercase IPvFuture V",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "uri-9",
+          "json_index": 65,
+          "case_sha256": "06649a574f6804c0b7af685d001d03855d3bc6c5ca41bdd019fc6127ff861404"
+        },
+        {
+          "name": "uri-17",
+          "json_index": 73,
+          "case_sha256": "b8600d6d58ad7509610eb73d0d3764be97640cfdd1f1c5aaeb35116222c37927"
+        },
+        {
+          "name": "uri-20",
+          "json_index": 76,
+          "case_sha256": "410434ac5886d6ed3bfdf498037ed91c064332ad12aad9d7f817b5a043a8f6cf"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "U03",
+      "section": "5.1; 7.1 B14",
+      "requirement": "Explicit port1..65535 lexical shortest decimal before conversion",
+      "implementation": "uri",
+      "coverage": "23 normative URI probes plus uppercase IPvFuture V",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "uri-1",
+          "json_index": 57,
+          "case_sha256": "b0ee640d4319d6d9a646533b9ab5d488a2210b5ff09ce0f17286123ddbb6d0d6"
+        },
+        {
+          "name": "uri-2",
+          "json_index": 58,
+          "case_sha256": "dd8e79cbe01e6582cfd3b0010fc5e6ec45c4861a2ee5b4b41a0fdaf9688eeeb6"
+        },
+        {
+          "name": "uri-3",
+          "json_index": 59,
+          "case_sha256": "f6dc6ed67bb42eb24dca4738cb7a2c57c50158e09320acfc9e42e8cceb6acb31"
+        },
+        {
+          "name": "uri-10",
+          "json_index": 66,
+          "case_sha256": "5f23551d45ff6510216c7119d446d3e54858270feede30938ddd9b03dfd82147"
+        },
+        {
+          "name": "uri-11",
+          "json_index": 67,
+          "case_sha256": "9f3ea288f5b97e4d57a85ecd528480bf40795adeb542e500f3b661742fe18fca"
+        },
+        {
+          "name": "uri-12",
+          "json_index": 68,
+          "case_sha256": "c9653d8ead6887d82e47e5b46340557d42b51be2de3b9340e26c6f27e2274187"
+        },
+        {
+          "name": "uri-13",
+          "json_index": 69,
+          "case_sha256": "b4151ecdabefc6d585b05bd6f737579b19096bb77065f33047916b4fab954f09"
+        },
+        {
+          "name": "uri-14",
+          "json_index": 70,
+          "case_sha256": "5b748123498e85566fa60ae38093194821c6a19831451d914b67b57a3c9ceccd"
+        },
+        {
+          "name": "uri-15",
+          "json_index": 71,
+          "case_sha256": "181528969fff8d55465512bbeced770390283ee8b1d7956b0639102998b92e72"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "U04",
+      "section": "5.1; 7.1 B14",
+      "requirement": "Complete RFC3986 component grammar, percent triplets and ASCII",
+      "implementation": "uri",
+      "coverage": "23 normative URI probes plus uppercase IPvFuture V",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "uri-6",
+          "json_index": 62,
+          "case_sha256": "5fd8a9e9f01b803580a6c0b773a8f3fc59150b0dc1680bd4541cfb9944ec6bac"
+        },
+        {
+          "name": "uri-16",
+          "json_index": 72,
+          "case_sha256": "c7d8915f5315e4750270b97fe384dc28a07002a1e6b8921991355c540707a466"
+        },
+        {
+          "name": "uri-21",
+          "json_index": 77,
+          "case_sha256": "3ca0a7ab1e2cf59748606f801bb55bb5e56673d142450cf0be5338be7f799119"
+        },
+        {
+          "name": "uri-22",
+          "json_index": 78,
+          "case_sha256": "8f042f06b273897424b2969fcbc43ac780321d43348b1fd68bf3eb4771ed6c12"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "U05",
+      "section": "5.1; 7.1 B14",
+      "requirement": "IP-literal validates IPv6/IPvFuture; brackets forbidden elsewhere",
+      "implementation": "uri",
+      "coverage": "23 normative URI probes plus uppercase IPvFuture V",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "uri-4",
+          "json_index": 60,
+          "case_sha256": "d49d22130cafb77c05f3f660de03ec6d7af39b7aac9d3d869a672ad11ad74cc4"
+        },
+        {
+          "name": "uri-5",
+          "json_index": 61,
+          "case_sha256": "bfc20a9fe495289a01854a4713f86a0b5f2d6ea49bcc97f4875ea5f90dd93c2e"
+        },
+        {
+          "name": "uri-18",
+          "json_index": 74,
+          "case_sha256": "9442c0e1a8ef60e934097b7e08ac4c539f53cbf15e9e6b15e75863378a93fc20"
+        },
+        {
+          "name": "uri-19",
+          "json_index": 75,
+          "case_sha256": "00977b793f1cd23587a64dbabc5187f5086ab6156e5a5e9a13aa6e58bd021183"
+        },
+        {
+          "name": "uri-20",
+          "json_index": 76,
+          "case_sha256": "410434ac5886d6ed3bfdf498037ed91c064332ad12aad9d7f817b5a043a8f6cf"
+        },
+        {
+          "name": "IPvFuture-uppercase-V",
+          "json_index": 81,
+          "case_sha256": "a7f7bf7bc283d50ec5cebf7dc9e21f03128c42fb1dba75866599a41afc54e72b"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "U06",
+      "section": "5.1; 7.1 B14",
+      "requirement": "No normalization; default-port spellings remain distinct",
+      "implementation": "uri",
+      "coverage": "23 normative URI probes plus uppercase IPvFuture V",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [
+        "forum-default-port-distinct",
+        "forum-case-distinct"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "T01",
+      "section": "5.2; 5.5; 7.1",
+      "requirement": "ATP is caller-trusted exact32bytes; ABP independently derived",
+      "implementation": "verify; signed",
+      "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "abp",
+          "json_index": 39,
+          "case_sha256": "814c6b34af922d7c3bfd92e4dafec96cc624f76991184c78e9449b6df847d5c1"
+        },
+        {
+          "name": "opaque-atp",
+          "json_index": 40,
+          "case_sha256": "eaade8c4f0677f85b34636a969a31dfbf843537a2b955857f5ab24b9d10ec139"
+        },
+        {
+          "name": "bad-atp",
+          "json_index": 14,
+          "case_sha256": "5ca693fa09322943e6af4eeb40d99e7cf1aa86ca28d54866034db6737f1189d9"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "T02",
+      "section": "5.2; 5.5; 7.1",
+      "requirement": "Empty trust list is valid; unknown role without forum authorization is valid",
+      "implementation": "verify; signed",
+      "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "empty-trust",
+          "json_index": 16,
+          "case_sha256": "5b04f294b4919c040125f0f410c6fae4349b35a1258a7e64f73dffa70ecd8acf"
+        },
+        {
+          "name": "unknown-local-role",
+          "json_index": 6,
+          "case_sha256": "15e873a73e5c1ee9015a7e1c4a2d66a00a7b26a6ba28537a8b783978cfd1cbae"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "T03",
+      "section": "5.2; 5.5; 7.1",
+      "requirement": "key-value contents opaque at B2; malformed matched keys count before structural test",
+      "implementation": "verify; signed",
+      "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "local-null-key-present",
+          "json_index": 15,
+          "case_sha256": "9ee05580359cd741a952401002479df873f1d9936a6ab46b6aada865c1611bf5"
+        },
+        {
+          "name": "duplicate-malformed-key-entry",
+          "json_index": 17,
+          "case_sha256": "10a1dbc36c9afcad0c44312a88a08dff812466b531439802bd95cbb0e1eba7e9"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "T04",
+      "section": "5.2; 5.5; 7.1",
+      "requirement": "COSE key kty1/crv6/x32, optional alg=-19; kid/key_ops ignored",
+      "implementation": "verify; signed",
+      "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "duplicate-key-metadata-ignored",
+          "json_index": 83,
+          "case_sha256": "f86d95669814664385dca34b9b95b9fcba4a271834bb982f39c536c42d7fde90"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "T05",
+      "section": "5.2; 5.5; 7.1",
+      "requirement": "Forum authorization absent means none; exact text, no wildcard/prefix",
+      "implementation": "verify; signed",
+      "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "forum-no-authorization",
+          "json_index": 46,
+          "case_sha256": "b15363161321031760c98e1f291a76da4e7dbc3ba4686bdf81b51776504c66c7"
+        },
+        {
+          "name": "forum-wildcard",
+          "json_index": 47,
+          "case_sha256": "8945a9bbbe759ea0e8de9386757dc2aaf34e239633138ab1644b2ee9fe746a9a"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "forum-default-port-distinct",
+        "forum-case-distinct"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "T06",
+      "section": "5.2; 5.5; 7.1",
+      "requirement": "Executor records resolve independently; no same-key or same-operator inference",
+      "implementation": "verify; signed",
+      "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "different-executors",
+          "json_index": 4,
+          "case_sha256": "f12133370730e65ac8aa107112bf3a0d4271d66161c2af17f38d98feed0dd517"
+        },
+        {
+          "name": "same-key-all-roles-placeholder",
+          "json_index": 92,
+          "case_sha256": "a2f6a5ec32e1006c72666d17ae7b39670d91cbe826922914176cca1be8dd7deb"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "T07",
+      "section": "5.2; 5.5; 7.1",
+      "requirement": "No protocol numeric ceiling on local trust list; operational failure must not fabricate result",
+      "implementation": "verify; signed",
+      "coverage": "own trust cases; resource-exhaustion operational path not exhaustively exercised",
+      "cold_status": "NO_DIRECT_COLD_VECTOR",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [
+        "trust-over64-positive",
+        "trust-over64-last-duplicate"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage. New >64 tests demonstrate no generic-64 trust ceiling; operational exhaustion handling remains untested."
+    },
+    {
+      "id": "R01",
+      "section": "3; 6; 7.2.1; 9",
+      "requirement": "Exactly16 semantic fields plus reasons; initialized table preserved",
+      "implementation": "verify; scope",
+      "coverage": "full-result expectations and review",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "positive",
+          "json_index": 0,
+          "case_sha256": "34944865fb31195072a5f738256d9165a61a44822d2f697e3786eceaa4ec92ab"
+        },
+        {
+          "name": "not-open",
+          "json_index": 1,
+          "case_sha256": "b9ce316ee077660e76e7160a5196287a93b5787464c5b32dd59e506c4e882dc0"
+        },
+        {
+          "name": "deadline-open",
+          "json_index": 2,
+          "case_sha256": "09b277aede6bb07f977c7f643917ef7126aedd651321de768ef962bef99575b8"
+        },
+        {
+          "name": "deadline-closed",
+          "json_index": 3,
+          "case_sha256": "c1403f26eb5ade01314ea9394f4e81837c46b9acc989e060587f1b274ba42d5f"
+        },
+        {
+          "name": "different-executors",
+          "json_index": 4,
+          "case_sha256": "f12133370730e65ac8aa107112bf3a0d4271d66161c2af17f38d98feed0dd517"
+        },
+        {
+          "name": "different-nonces",
+          "json_index": 5,
+          "case_sha256": "62c62c6ad5dc2d3735f09c34d5961b64f6f4f94192ae1c717c4e6acacb24672f"
+        },
+        {
+          "name": "unknown-local-role",
+          "json_index": 6,
+          "case_sha256": "15e873a73e5c1ee9015a7e1c4a2d66a00a7b26a6ba28537a8b783978cfd1cbae"
+        },
+        {
+          "name": "bad-time-True",
+          "json_index": 7,
+          "case_sha256": "ce8886ca5ad7bfd55c22f1b9b03611d05f4815213f84e436be040f3ef66cd217"
+        },
+        {
+          "name": "bad-time-False",
+          "json_index": 8,
+          "case_sha256": "4f3d1e2241b8bd3c56159defc0cb4c41eff90d3a25b2cc639a8c25f2791c6d7a"
+        },
+        {
+          "name": "bad-time-None",
+          "json_index": 9,
+          "case_sha256": "5ba6f8b3bfbc611630889c98ef7c8293acb80da409a087322e38520a6000b538"
+        },
+        {
+          "name": "bad-time-'5'",
+          "json_index": 10,
+          "case_sha256": "dd4c2534484aefc996ed4a543e337e3b72f000d81ebc3510ce4f1deecc58c7db"
+        },
+        {
+          "name": "bad-time--1",
+          "json_index": 11,
+          "case_sha256": "587a2ec76c6c6a2851e3cd16081145d68df5a2cfa7971253635d6b32647be4e0"
+        },
+        {
+          "name": "bad-time-18446744073709551616",
+          "json_index": 12,
+          "case_sha256": "e774806e06f1007d1ea0aa9d5a46769980012ff18bdeb89d4312711f42929eb8"
+        },
+        {
+          "name": "bad-time-1.5",
+          "json_index": 13,
+          "case_sha256": "482867e6db6b07451c860dfc656e8328fc64c47259720db91a9b8f8a09526ead"
+        },
+        {
+          "name": "bad-atp",
+          "json_index": 14,
+          "case_sha256": "5ca693fa09322943e6af4eeb40d99e7cf1aa86ca28d54866034db6737f1189d9"
+        },
+        {
+          "name": "local-null-key-present",
+          "json_index": 15,
+          "case_sha256": "9ee05580359cd741a952401002479df873f1d9936a6ab46b6aada865c1611bf5"
+        },
+        {
+          "name": "empty-trust",
+          "json_index": 16,
+          "case_sha256": "5b04f294b4919c040125f0f410c6fae4349b35a1258a7e64f73dffa70ecd8acf"
+        },
+        {
+          "name": "duplicate-malformed-key-entry",
+          "json_index": 17,
+          "case_sha256": "10a1dbc36c9afcad0c44312a88a08dff812466b531439802bd95cbb0e1eba7e9"
+        },
+        {
+          "name": "nonforum-auth-member",
+          "json_index": 18,
+          "case_sha256": "d4d5993596c07236bbe21c15104c5a3cc0f355c80be8bfc14a47f34bba824b9d"
+        },
+        {
+          "name": "outer-trailing",
+          "json_index": 19,
+          "case_sha256": "4caa89d9cc26a669aaa1ae14875fea13cf531f82a92779ad92c04a31dc067407"
+        },
+        {
+          "name": "outer-simple-valid-schema-invalid",
+          "json_index": 20,
+          "case_sha256": "f0e02a78ec7960db9759f639547c4049f3d8e9a731cb0c910b15c9f6579dc45b"
+        },
+        {
+          "name": "outer-array-key",
+          "json_index": 21,
+          "case_sha256": "52806f14403a246edffbf2c3488bb7e102c34fa4c625556f84063d6f4a247107"
+        },
+        {
+          "name": "nonshortest",
+          "json_index": 22,
+          "case_sha256": "d177870e0591bb42752b1497e6fbec6b80f9b962fd220386944674de904760e3"
+        },
+        {
+          "name": "duplicate-keys",
+          "json_index": 23,
+          "case_sha256": "82a295542897f4bbfa53d70b2574cb56e0a635251a05a5622361c959d73ca4b8"
+        },
+        {
+          "name": "truncated-length",
+          "json_index": 24,
+          "case_sha256": "e904ef96ecb4e9f0de11fbc837cb64876def3c930821e3360c9ff58cdb6f7455"
+        },
+        {
+          "name": "unknown-member",
+          "json_index": 25,
+          "case_sha256": "ee1add56a2d8ae6b946e18b0cb2368a737f418ce2e809c5266c3bd0d35ab215c"
+        },
+        {
+          "name": "empty-policy",
+          "json_index": 26,
+          "case_sha256": "92ff6d217e51e322199f18a699d4513c19500837c9105f0eb53936c9b1428e09"
+        },
+        {
+          "name": "policy-unsorted",
+          "json_index": 27,
+          "case_sha256": "a568618a1244d6d7b096b6bbfead67c0dfcf98737553b80590c4d0d4362c9160"
+        },
+        {
+          "name": "policy-integrity",
+          "json_index": 28,
+          "case_sha256": "6d450f036eeba8904e5100ad5851d203320718681596b45fe657c2a42e7e3695"
+        },
+        {
+          "name": "bad-signature-2",
+          "json_index": 29,
+          "case_sha256": "02ddb96009ff0dc4646b0a9158f9071229c613d370ac69645ac836dfd157ca81"
+        },
+        {
+          "name": "bad-signature-3",
+          "json_index": 30,
+          "case_sha256": "91b0758d13958bb8b1068b7075d2be10c0c62f3db6f5ed442767316dd5a86a74"
+        },
+        {
+          "name": "bad-signature-4",
+          "json_index": 31,
+          "case_sha256": "b007776b0cad0e865d64f16f0a8b5b8ae8930b24b188844fa3fa60c67b83f413"
+        },
+        {
+          "name": "bad-signature-5",
+          "json_index": 32,
+          "case_sha256": "2e8f49d932732725e73190f40abbb64d8f0d199c2d3c6844e93f74f3e8736f34"
+        },
+        {
+          "name": "bad-signature-6",
+          "json_index": 33,
+          "case_sha256": "528bf9446944aaeeaa21bd2bf571230cddd354281c4d993421c6cfcb0603998c"
+        },
+        {
+          "name": "effect-vocabulary",
+          "json_index": 34,
+          "case_sha256": "cca1e62884b6bda278fca329736cd7333b354f6c4a9d4aa79408e038a43d67c7"
+        },
+        {
+          "name": "cpo-digest",
+          "json_index": 35,
+          "case_sha256": "d9afed4cc5963b779a4720c65e953edcb2a24dec3164b58cbe2f552fb0e427b4"
+        },
+        {
+          "name": "acceptance-digest",
+          "json_index": 36,
+          "case_sha256": "6294b4b2c42bfdcfaaf813ae4e0a6bd21813636d286224e5cb79005b23f4b81b"
+        },
+        {
+          "name": "action-bytes",
+          "json_index": 37,
+          "case_sha256": "6c519d6d6521c25fab1e64f0a344acff7bba52ca6146f0f6613de0acc19eabef"
+        },
+        {
+          "name": "ev-action",
+          "json_index": 38,
+          "case_sha256": "432e9eff1367248bb8649f88030398cc70ddd36888becb070c8dca790a950b6c"
+        },
+        {
+          "name": "abp",
+          "json_index": 39,
+          "case_sha256": "814c6b34af922d7c3bfd92e4dafec96cc624f76991184c78e9449b6df847d5c1"
+        },
+        {
+          "name": "opaque-atp",
+          "json_index": 40,
+          "case_sha256": "eaade8c4f0677f85b34636a969a31dfbf843537a2b955857f5ab24b9d10ec139"
+        },
+        {
+          "name": "issuer-term",
+          "json_index": 41,
+          "case_sha256": "0dc8d624019521afc6d4827e44518a2a8b12bfeaa8898af7a9d8b1feccd25a03"
+        },
+        {
+          "name": "zero-duration",
+          "json_index": 42,
+          "case_sha256": "33e4b433813263eb09e256485f6b2086ca65b2608b96a99c6e7ed748568bdd14"
+        },
+        {
+          "name": "missing-policy",
+          "json_index": 43,
+          "case_sha256": "e12d399a90cc5b675fd1f05b62ffbe6b22759ccee5abce0ace8f02a3d51db9c3"
+        },
+        {
+          "name": "auth-projection",
+          "json_index": 44,
+          "case_sha256": "5ea4eb4dae482bb59751861405bb95840c2934427205a208e8e5212967fde4ec"
+        },
+        {
+          "name": "forum-projection",
+          "json_index": 45,
+          "case_sha256": "d5d49268f9c3759b97b7edccd93f56ab36f442947e23aab5bff2895666ad3bb0"
+        },
+        {
+          "name": "forum-no-authorization",
+          "json_index": 46,
+          "case_sha256": "b15363161321031760c98e1f291a76da4e7dbc3ba4686bdf81b51776504c66c7"
+        },
+        {
+          "name": "forum-wildcard",
+          "json_index": 47,
+          "case_sha256": "8945a9bbbe759ea0e8de9386757dc2aaf34e239633138ab1644b2ee9fe746a9a"
+        },
+        {
+          "name": "authorization-digest",
+          "json_index": 48,
+          "case_sha256": "5d4d6f6530992a7368df7f216a8b8b6f6ddcb21bc6924a444b094e4acf9fbc95"
+        },
+        {
+          "name": "ev-cpo-binding",
+          "json_index": 49,
+          "case_sha256": "a878cb0e8e5cc35f3ed90dca5bcad8146e02a16d4d764934bc95a83dda4ba88b"
+        },
+        {
+          "name": "execution-binding",
+          "json_index": 50,
+          "case_sha256": "9931741b12ba7a2b1c22108374ff52a53254f0f97b6ff2d55657900ca1ce3aba"
+        },
+        {
+          "name": "time-order",
+          "json_index": 51,
+          "case_sha256": "e6612d58ef56b467ab87fa06616a06e20d29756423290821f7c13ae216de66cd"
+        },
+        {
+          "name": "deadline-overflow",
+          "json_index": 52,
+          "case_sha256": "83fce8e6887237d765fd58b91987cb9a16a0f6120fa8d626e4e5050e300311dc"
+        },
+        {
+          "name": "forum-horizon",
+          "json_index": 53,
+          "case_sha256": "d593fefcfc5ebc969b71e3dcc60d03c0b0988a314e0eda4e2cac4dbf525a6a72"
+        },
+        {
+          "name": "cpo-horizon",
+          "json_index": 54,
+          "case_sha256": "3ae893c469a812f32f2c796c7581caeff1388bb030d2040d1b920d16ede64845"
+        },
+        {
+          "name": "access-horizon",
+          "json_index": 55,
+          "case_sha256": "3a4f17cf2a4d9f38c074d9048a9118a991ecb24c2f6fe41cea5d5a256530b09b"
+        },
+        {
+          "name": "uri-0",
+          "json_index": 56,
+          "case_sha256": "be29ebdc422d5826f500a77971ecb8c763c8a8d4e0a85b59c786a449a2d00c23"
+        },
+        {
+          "name": "uri-1",
+          "json_index": 57,
+          "case_sha256": "b0ee640d4319d6d9a646533b9ab5d488a2210b5ff09ce0f17286123ddbb6d0d6"
+        },
+        {
+          "name": "uri-2",
+          "json_index": 58,
+          "case_sha256": "dd8e79cbe01e6582cfd3b0010fc5e6ec45c4861a2ee5b4b41a0fdaf9688eeeb6"
+        },
+        {
+          "name": "uri-3",
+          "json_index": 59,
+          "case_sha256": "f6dc6ed67bb42eb24dca4738cb7a2c57c50158e09320acfc9e42e8cceb6acb31"
+        },
+        {
+          "name": "uri-4",
+          "json_index": 60,
+          "case_sha256": "d49d22130cafb77c05f3f660de03ec6d7af39b7aac9d3d869a672ad11ad74cc4"
+        },
+        {
+          "name": "uri-5",
+          "json_index": 61,
+          "case_sha256": "bfc20a9fe495289a01854a4713f86a0b5f2d6ea49bcc97f4875ea5f90dd93c2e"
+        },
+        {
+          "name": "uri-6",
+          "json_index": 62,
+          "case_sha256": "5fd8a9e9f01b803580a6c0b773a8f3fc59150b0dc1680bd4541cfb9944ec6bac"
+        },
+        {
+          "name": "uri-7",
+          "json_index": 63,
+          "case_sha256": "13c2e95669bf5c44a59b50d504e1b888c4bd2c106cf35fdd9c03e69b680efdde"
+        },
+        {
+          "name": "uri-8",
+          "json_index": 64,
+          "case_sha256": "7c6c19ec4555f8d9318ab4e7a11552e3fb0c6b32b329e4c324c064926bae854d"
+        },
+        {
+          "name": "uri-9",
+          "json_index": 65,
+          "case_sha256": "06649a574f6804c0b7af685d001d03855d3bc6c5ca41bdd019fc6127ff861404"
+        },
+        {
+          "name": "uri-10",
+          "json_index": 66,
+          "case_sha256": "5f23551d45ff6510216c7119d446d3e54858270feede30938ddd9b03dfd82147"
+        },
+        {
+          "name": "uri-11",
+          "json_index": 67,
+          "case_sha256": "9f3ea288f5b97e4d57a85ecd528480bf40795adeb542e500f3b661742fe18fca"
+        },
+        {
+          "name": "uri-12",
+          "json_index": 68,
+          "case_sha256": "c9653d8ead6887d82e47e5b46340557d42b51be2de3b9340e26c6f27e2274187"
+        },
+        {
+          "name": "uri-13",
+          "json_index": 69,
+          "case_sha256": "b4151ecdabefc6d585b05bd6f737579b19096bb77065f33047916b4fab954f09"
+        },
+        {
+          "name": "uri-14",
+          "json_index": 70,
+          "case_sha256": "5b748123498e85566fa60ae38093194821c6a19831451d914b67b57a3c9ceccd"
+        },
+        {
+          "name": "uri-15",
+          "json_index": 71,
+          "case_sha256": "181528969fff8d55465512bbeced770390283ee8b1d7956b0639102998b92e72"
+        },
+        {
+          "name": "uri-16",
+          "json_index": 72,
+          "case_sha256": "c7d8915f5315e4750270b97fe384dc28a07002a1e6b8921991355c540707a466"
+        },
+        {
+          "name": "uri-17",
+          "json_index": 73,
+          "case_sha256": "b8600d6d58ad7509610eb73d0d3764be97640cfdd1f1c5aaeb35116222c37927"
+        },
+        {
+          "name": "uri-18",
+          "json_index": 74,
+          "case_sha256": "9442c0e1a8ef60e934097b7e08ac4c539f53cbf15e9e6b15e75863378a93fc20"
+        },
+        {
+          "name": "uri-19",
+          "json_index": 75,
+          "case_sha256": "00977b793f1cd23587a64dbabc5187f5086ab6156e5a5e9a13aa6e58bd021183"
+        },
+        {
+          "name": "uri-20",
+          "json_index": 76,
+          "case_sha256": "410434ac5886d6ed3bfdf498037ed91c064332ad12aad9d7f817b5a043a8f6cf"
+        },
+        {
+          "name": "uri-21",
+          "json_index": 77,
+          "case_sha256": "3ca0a7ab1e2cf59748606f801bb55bb5e56673d142450cf0be5338be7f799119"
+        },
+        {
+          "name": "uri-22",
+          "json_index": 78,
+          "case_sha256": "8f042f06b273897424b2969fcbc43ac780321d43348b1fd68bf3eb4771ed6c12"
+        },
+        {
+          "name": "utf8-limit-4096",
+          "json_index": 79,
+          "case_sha256": "f7f3ec0e9d757ff8b1fdbaf3ef94a2fc1e7714663b55a8862c88aa6b6571c04e"
+        },
+        {
+          "name": "utf8-limit-4097",
+          "json_index": 80,
+          "case_sha256": "dc834f6ebe68b3c8282b2aacc48b556ae99265dac2beb65322b37374b5aecdcc"
+        },
+        {
+          "name": "IPvFuture-uppercase-V",
+          "json_index": 81,
+          "case_sha256": "a7f7bf7bc283d50ec5cebf7dc9e21f03128c42fb1dba75866599a41afc54e72b"
+        },
+        {
+          "name": "empty-action",
+          "json_index": 82,
+          "case_sha256": "839e53af265f8f41848d81b8456ad33d2a46541ef0c6491bb99238a14a5e4880"
+        },
+        {
+          "name": "duplicate-key-metadata-ignored",
+          "json_index": 83,
+          "case_sha256": "f86d95669814664385dca34b9b95b9fcba4a271834bb982f39c536c42d7fde90"
+        },
+        {
+          "name": "cpo-protected-trailing",
+          "json_index": 84,
+          "case_sha256": "2e7e31b8bd2f2e3f3b8451ae719e978980939fe03ad9bf1b247d7a9bb7824dd1"
+        },
+        {
+          "name": "cpo-payload-trailing",
+          "json_index": 85,
+          "case_sha256": "a62b5718d29ab5d578075d7bd14cd1088308e63c9ab99de2cd94d194dc4fc520"
+        },
+        {
+          "name": "deprecated-alg",
+          "json_index": 86,
+          "case_sha256": "c2724cce50f55bdc638d30797dbf1bb9208bd66c9ec3b9eff4ffb944f82665fb"
+        },
+        {
+          "name": "wrong-protected-kid",
+          "json_index": 87,
+          "case_sha256": "222c1ce393868f04ad6bd72a994bad74d8d664a9bae3791cf715ac00bbf85c2b"
+        },
+        {
+          "name": "short-signature-before-trust",
+          "json_index": 88,
+          "case_sha256": "bbe61ced32adfed9567d43daf6a43c8da0032aa65fdd376f1f56617ecedf8f41"
+        },
+        {
+          "name": "S-equals-L",
+          "json_index": 89,
+          "case_sha256": "85f852a6ffec3853755f0b75af96cfad1365b2b86edfbd769f6feff9746a1daa"
+        },
+        {
+          "name": "R-identity",
+          "json_index": 90,
+          "case_sha256": "3b40e3107877169aa3d97629da65f8ff3a230f78e153842b4f2125e5d1fa635d"
+        },
+        {
+          "name": "R-noncanonical",
+          "json_index": 91,
+          "case_sha256": "c90962e211b6c36f5c20937425aa38d29a9b57f31b93f6f7b48908769577609f"
+        },
+        {
+          "name": "same-key-all-roles-placeholder",
+          "json_index": 92,
+          "case_sha256": "a2f6a5ec32e1006c72666d17ae7b39670d91cbe826922914176cca1be8dd7deb"
+        },
+        {
+          "name": "bad-key-point-edffffff",
+          "json_index": 93,
+          "case_sha256": "68817cf14f35f4f232aa410f1491aa1fee596e4aea5dc1cbcda569fe11bbcc27"
+        },
+        {
+          "name": "bad-key-point-01000000",
+          "json_index": 94,
+          "case_sha256": "eed44dc6c974a1f082aa75dfa86cff3e6b3b6647c5f3786bbf5941217d045634"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "R02",
+      "section": "3; 6; 7.2.1; 9",
+      "requirement": "First failure only; no later derivation, no extra diagnostics in result",
+      "implementation": "verify; scope",
+      "coverage": "full-result expectations and review",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "bad-time-True",
+          "json_index": 7,
+          "case_sha256": "ce8886ca5ad7bfd55c22f1b9b03611d05f4815213f84e436be040f3ef66cd217"
+        },
+        {
+          "name": "bad-atp",
+          "json_index": 14,
+          "case_sha256": "5ca693fa09322943e6af4eeb40d99e7cf1aa86ca28d54866034db6737f1189d9"
+        },
+        {
+          "name": "short-signature-before-trust",
+          "json_index": 88,
+          "case_sha256": "bbe61ced32adfed9567d43daf6a43c8da0032aa65fdd376f1f56617ecedf8f41"
+        }
+      ],
+      "post_exposure_audit_tests": [
+        "B1-before-parse",
+        "B2-before-parse"
+      ],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "R03",
+      "section": "3; 6; 7.2.1; 9",
+      "requirement": "Per-field transitions as 7.2.1, including signature-vs-shape distinction",
+      "implementation": "verify; scope",
+      "coverage": "full-result expectations and review",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "bad-signature-2",
+          "json_index": 29,
+          "case_sha256": "02ddb96009ff0dc4646b0a9158f9071229c613d370ac69645ac836dfd157ca81"
+        },
+        {
+          "name": "cpo-protected-trailing",
+          "json_index": 84,
+          "case_sha256": "2e7e31b8bd2f2e3f3b8451ae719e978980939fe03ad9bf1b247d7a9bb7824dd1"
+        },
+        {
+          "name": "ev-action",
+          "json_index": 38,
+          "case_sha256": "432e9eff1367248bb8649f88030398cc70ddd36888becb070c8dca790a950b6c"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "R04",
+      "section": "3; 6; 7.2.1; 9",
+      "requirement": "B15 binding valid can survive later rejection; not whole-protocol success",
+      "implementation": "verify; scope",
+      "coverage": "full-result expectations and review",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "forum-projection",
+          "json_index": 45,
+          "case_sha256": "d5d49268f9c3759b97b7edccd93f56ab36f442947e23aab5bff2895666ad3bb0"
+        },
+        {
+          "name": "authorization-digest",
+          "json_index": 48,
+          "case_sha256": "5d4d6f6530992a7368df7f216a8b8b6f6ddcb21bc6924a444b094e4acf9fbc95"
+        },
+        {
+          "name": "ev-cpo-binding",
+          "json_index": 49,
+          "case_sha256": "a878cb0e8e5cc35f3ed90dca5bcad8146e02a16d4d764934bc95a83dda4ba88b"
+        },
+        {
+          "name": "execution-binding",
+          "json_index": 50,
+          "case_sha256": "9931741b12ba7a2b1c22108374ff52a53254f0f97b6ff2d55657900ca1ce3aba"
+        },
+        {
+          "name": "time-order",
+          "json_index": 51,
+          "case_sha256": "e6612d58ef56b467ab87fa06616a06e20d29756423290821f7c13ae216de66cd"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "R05",
+      "section": "3; 6; 7.2.1; 9",
+      "requirement": "B22 completes three positive fields only after all its predicates pass",
+      "implementation": "verify; scope",
+      "coverage": "full-result expectations and review",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "forum-horizon",
+          "json_index": 53,
+          "case_sha256": "d593fefcfc5ebc969b71e3dcc60d03c0b0988a314e0eda4e2cac4dbf525a6a72"
+        },
+        {
+          "name": "cpo-horizon",
+          "json_index": 54,
+          "case_sha256": "3ae893c469a812f32f2c796c7581caeff1388bb030d2040d1b920d16ede64845"
+        },
+        {
+          "name": "access-horizon",
+          "json_index": 55,
+          "case_sha256": "3a4f17cf2a4d9f38c074d9048a9118a991ecb24c2f6fe41cea5d5a256530b09b"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "R06",
+      "section": "3; 6; 7.2.1; 9",
+      "requirement": "Reachability/retrievability always not_checked; freshness indeterminate",
+      "implementation": "verify; scope",
+      "coverage": "full-result expectations and review",
+      "cold_status": "PARTIAL_COLD_CASES",
+      "cold_vector_refs": [
+        {
+          "name": "positive",
+          "json_index": 0,
+          "case_sha256": "34944865fb31195072a5f738256d9165a61a44822d2f697e3786eceaa4ec92ab"
+        },
+        {
+          "name": "not-open",
+          "json_index": 1,
+          "case_sha256": "b9ce316ee077660e76e7160a5196287a93b5787464c5b32dd59e506c4e882dc0"
+        },
+        {
+          "name": "deadline-open",
+          "json_index": 2,
+          "case_sha256": "09b277aede6bb07f977c7f643917ef7126aedd651321de768ef962bef99575b8"
+        },
+        {
+          "name": "deadline-closed",
+          "json_index": 3,
+          "case_sha256": "c1403f26eb5ade01314ea9394f4e81837c46b9acc989e060587f1b274ba42d5f"
+        },
+        {
+          "name": "different-executors",
+          "json_index": 4,
+          "case_sha256": "f12133370730e65ac8aa107112bf3a0d4271d66161c2af17f38d98feed0dd517"
+        },
+        {
+          "name": "different-nonces",
+          "json_index": 5,
+          "case_sha256": "62c62c6ad5dc2d3735f09c34d5961b64f6f4f94192ae1c717c4e6acacb24672f"
+        },
+        {
+          "name": "unknown-local-role",
+          "json_index": 6,
+          "case_sha256": "15e873a73e5c1ee9015a7e1c4a2d66a00a7b26a6ba28537a8b783978cfd1cbae"
+        },
+        {
+          "name": "bad-time-True",
+          "json_index": 7,
+          "case_sha256": "ce8886ca5ad7bfd55c22f1b9b03611d05f4815213f84e436be040f3ef66cd217"
+        },
+        {
+          "name": "bad-time-False",
+          "json_index": 8,
+          "case_sha256": "4f3d1e2241b8bd3c56159defc0cb4c41eff90d3a25b2cc639a8c25f2791c6d7a"
+        },
+        {
+          "name": "bad-time-None",
+          "json_index": 9,
+          "case_sha256": "5ba6f8b3bfbc611630889c98ef7c8293acb80da409a087322e38520a6000b538"
+        },
+        {
+          "name": "bad-time-'5'",
+          "json_index": 10,
+          "case_sha256": "dd4c2534484aefc996ed4a543e337e3b72f000d81ebc3510ce4f1deecc58c7db"
+        },
+        {
+          "name": "bad-time--1",
+          "json_index": 11,
+          "case_sha256": "587a2ec76c6c6a2851e3cd16081145d68df5a2cfa7971253635d6b32647be4e0"
+        },
+        {
+          "name": "bad-time-18446744073709551616",
+          "json_index": 12,
+          "case_sha256": "e774806e06f1007d1ea0aa9d5a46769980012ff18bdeb89d4312711f42929eb8"
+        },
+        {
+          "name": "bad-time-1.5",
+          "json_index": 13,
+          "case_sha256": "482867e6db6b07451c860dfc656e8328fc64c47259720db91a9b8f8a09526ead"
+        },
+        {
+          "name": "bad-atp",
+          "json_index": 14,
+          "case_sha256": "5ca693fa09322943e6af4eeb40d99e7cf1aa86ca28d54866034db6737f1189d9"
+        },
+        {
+          "name": "local-null-key-present",
+          "json_index": 15,
+          "case_sha256": "9ee05580359cd741a952401002479df873f1d9936a6ab46b6aada865c1611bf5"
+        },
+        {
+          "name": "empty-trust",
+          "json_index": 16,
+          "case_sha256": "5b04f294b4919c040125f0f410c6fae4349b35a1258a7e64f73dffa70ecd8acf"
+        },
+        {
+          "name": "duplicate-malformed-key-entry",
+          "json_index": 17,
+          "case_sha256": "10a1dbc36c9afcad0c44312a88a08dff812466b531439802bd95cbb0e1eba7e9"
+        },
+        {
+          "name": "nonforum-auth-member",
+          "json_index": 18,
+          "case_sha256": "d4d5993596c07236bbe21c15104c5a3cc0f355c80be8bfc14a47f34bba824b9d"
+        },
+        {
+          "name": "outer-trailing",
+          "json_index": 19,
+          "case_sha256": "4caa89d9cc26a669aaa1ae14875fea13cf531f82a92779ad92c04a31dc067407"
+        },
+        {
+          "name": "outer-simple-valid-schema-invalid",
+          "json_index": 20,
+          "case_sha256": "f0e02a78ec7960db9759f639547c4049f3d8e9a731cb0c910b15c9f6579dc45b"
+        },
+        {
+          "name": "outer-array-key",
+          "json_index": 21,
+          "case_sha256": "52806f14403a246edffbf2c3488bb7e102c34fa4c625556f84063d6f4a247107"
+        },
+        {
+          "name": "nonshortest",
+          "json_index": 22,
+          "case_sha256": "d177870e0591bb42752b1497e6fbec6b80f9b962fd220386944674de904760e3"
+        },
+        {
+          "name": "duplicate-keys",
+          "json_index": 23,
+          "case_sha256": "82a295542897f4bbfa53d70b2574cb56e0a635251a05a5622361c959d73ca4b8"
+        },
+        {
+          "name": "truncated-length",
+          "json_index": 24,
+          "case_sha256": "e904ef96ecb4e9f0de11fbc837cb64876def3c930821e3360c9ff58cdb6f7455"
+        },
+        {
+          "name": "unknown-member",
+          "json_index": 25,
+          "case_sha256": "ee1add56a2d8ae6b946e18b0cb2368a737f418ce2e809c5266c3bd0d35ab215c"
+        },
+        {
+          "name": "empty-policy",
+          "json_index": 26,
+          "case_sha256": "92ff6d217e51e322199f18a699d4513c19500837c9105f0eb53936c9b1428e09"
+        },
+        {
+          "name": "policy-unsorted",
+          "json_index": 27,
+          "case_sha256": "a568618a1244d6d7b096b6bbfead67c0dfcf98737553b80590c4d0d4362c9160"
+        },
+        {
+          "name": "policy-integrity",
+          "json_index": 28,
+          "case_sha256": "6d450f036eeba8904e5100ad5851d203320718681596b45fe657c2a42e7e3695"
+        },
+        {
+          "name": "bad-signature-2",
+          "json_index": 29,
+          "case_sha256": "02ddb96009ff0dc4646b0a9158f9071229c613d370ac69645ac836dfd157ca81"
+        },
+        {
+          "name": "bad-signature-3",
+          "json_index": 30,
+          "case_sha256": "91b0758d13958bb8b1068b7075d2be10c0c62f3db6f5ed442767316dd5a86a74"
+        },
+        {
+          "name": "bad-signature-4",
+          "json_index": 31,
+          "case_sha256": "b007776b0cad0e865d64f16f0a8b5b8ae8930b24b188844fa3fa60c67b83f413"
+        },
+        {
+          "name": "bad-signature-5",
+          "json_index": 32,
+          "case_sha256": "2e8f49d932732725e73190f40abbb64d8f0d199c2d3c6844e93f74f3e8736f34"
+        },
+        {
+          "name": "bad-signature-6",
+          "json_index": 33,
+          "case_sha256": "528bf9446944aaeeaa21bd2bf571230cddd354281c4d993421c6cfcb0603998c"
+        },
+        {
+          "name": "effect-vocabulary",
+          "json_index": 34,
+          "case_sha256": "cca1e62884b6bda278fca329736cd7333b354f6c4a9d4aa79408e038a43d67c7"
+        },
+        {
+          "name": "cpo-digest",
+          "json_index": 35,
+          "case_sha256": "d9afed4cc5963b779a4720c65e953edcb2a24dec3164b58cbe2f552fb0e427b4"
+        },
+        {
+          "name": "acceptance-digest",
+          "json_index": 36,
+          "case_sha256": "6294b4b2c42bfdcfaaf813ae4e0a6bd21813636d286224e5cb79005b23f4b81b"
+        },
+        {
+          "name": "action-bytes",
+          "json_index": 37,
+          "case_sha256": "6c519d6d6521c25fab1e64f0a344acff7bba52ca6146f0f6613de0acc19eabef"
+        },
+        {
+          "name": "ev-action",
+          "json_index": 38,
+          "case_sha256": "432e9eff1367248bb8649f88030398cc70ddd36888becb070c8dca790a950b6c"
+        },
+        {
+          "name": "abp",
+          "json_index": 39,
+          "case_sha256": "814c6b34af922d7c3bfd92e4dafec96cc624f76991184c78e9449b6df847d5c1"
+        },
+        {
+          "name": "opaque-atp",
+          "json_index": 40,
+          "case_sha256": "eaade8c4f0677f85b34636a969a31dfbf843537a2b955857f5ab24b9d10ec139"
+        },
+        {
+          "name": "issuer-term",
+          "json_index": 41,
+          "case_sha256": "0dc8d624019521afc6d4827e44518a2a8b12bfeaa8898af7a9d8b1feccd25a03"
+        },
+        {
+          "name": "zero-duration",
+          "json_index": 42,
+          "case_sha256": "33e4b433813263eb09e256485f6b2086ca65b2608b96a99c6e7ed748568bdd14"
+        },
+        {
+          "name": "missing-policy",
+          "json_index": 43,
+          "case_sha256": "e12d399a90cc5b675fd1f05b62ffbe6b22759ccee5abce0ace8f02a3d51db9c3"
+        },
+        {
+          "name": "auth-projection",
+          "json_index": 44,
+          "case_sha256": "5ea4eb4dae482bb59751861405bb95840c2934427205a208e8e5212967fde4ec"
+        },
+        {
+          "name": "forum-projection",
+          "json_index": 45,
+          "case_sha256": "d5d49268f9c3759b97b7edccd93f56ab36f442947e23aab5bff2895666ad3bb0"
+        },
+        {
+          "name": "forum-no-authorization",
+          "json_index": 46,
+          "case_sha256": "b15363161321031760c98e1f291a76da4e7dbc3ba4686bdf81b51776504c66c7"
+        },
+        {
+          "name": "forum-wildcard",
+          "json_index": 47,
+          "case_sha256": "8945a9bbbe759ea0e8de9386757dc2aaf34e239633138ab1644b2ee9fe746a9a"
+        },
+        {
+          "name": "authorization-digest",
+          "json_index": 48,
+          "case_sha256": "5d4d6f6530992a7368df7f216a8b8b6f6ddcb21bc6924a444b094e4acf9fbc95"
+        },
+        {
+          "name": "ev-cpo-binding",
+          "json_index": 49,
+          "case_sha256": "a878cb0e8e5cc35f3ed90dca5bcad8146e02a16d4d764934bc95a83dda4ba88b"
+        },
+        {
+          "name": "execution-binding",
+          "json_index": 50,
+          "case_sha256": "9931741b12ba7a2b1c22108374ff52a53254f0f97b6ff2d55657900ca1ce3aba"
+        },
+        {
+          "name": "time-order",
+          "json_index": 51,
+          "case_sha256": "e6612d58ef56b467ab87fa06616a06e20d29756423290821f7c13ae216de66cd"
+        },
+        {
+          "name": "deadline-overflow",
+          "json_index": 52,
+          "case_sha256": "83fce8e6887237d765fd58b91987cb9a16a0f6120fa8d626e4e5050e300311dc"
+        },
+        {
+          "name": "forum-horizon",
+          "json_index": 53,
+          "case_sha256": "d593fefcfc5ebc969b71e3dcc60d03c0b0988a314e0eda4e2cac4dbf525a6a72"
+        },
+        {
+          "name": "cpo-horizon",
+          "json_index": 54,
+          "case_sha256": "3ae893c469a812f32f2c796c7581caeff1388bb030d2040d1b920d16ede64845"
+        },
+        {
+          "name": "access-horizon",
+          "json_index": 55,
+          "case_sha256": "3a4f17cf2a4d9f38c074d9048a9118a991ecb24c2f6fe41cea5d5a256530b09b"
+        },
+        {
+          "name": "uri-0",
+          "json_index": 56,
+          "case_sha256": "be29ebdc422d5826f500a77971ecb8c763c8a8d4e0a85b59c786a449a2d00c23"
+        },
+        {
+          "name": "uri-1",
+          "json_index": 57,
+          "case_sha256": "b0ee640d4319d6d9a646533b9ab5d488a2210b5ff09ce0f17286123ddbb6d0d6"
+        },
+        {
+          "name": "uri-2",
+          "json_index": 58,
+          "case_sha256": "dd8e79cbe01e6582cfd3b0010fc5e6ec45c4861a2ee5b4b41a0fdaf9688eeeb6"
+        },
+        {
+          "name": "uri-3",
+          "json_index": 59,
+          "case_sha256": "f6dc6ed67bb42eb24dca4738cb7a2c57c50158e09320acfc9e42e8cceb6acb31"
+        },
+        {
+          "name": "uri-4",
+          "json_index": 60,
+          "case_sha256": "d49d22130cafb77c05f3f660de03ec6d7af39b7aac9d3d869a672ad11ad74cc4"
+        },
+        {
+          "name": "uri-5",
+          "json_index": 61,
+          "case_sha256": "bfc20a9fe495289a01854a4713f86a0b5f2d6ea49bcc97f4875ea5f90dd93c2e"
+        },
+        {
+          "name": "uri-6",
+          "json_index": 62,
+          "case_sha256": "5fd8a9e9f01b803580a6c0b773a8f3fc59150b0dc1680bd4541cfb9944ec6bac"
+        },
+        {
+          "name": "uri-7",
+          "json_index": 63,
+          "case_sha256": "13c2e95669bf5c44a59b50d504e1b888c4bd2c106cf35fdd9c03e69b680efdde"
+        },
+        {
+          "name": "uri-8",
+          "json_index": 64,
+          "case_sha256": "7c6c19ec4555f8d9318ab4e7a11552e3fb0c6b32b329e4c324c064926bae854d"
+        },
+        {
+          "name": "uri-9",
+          "json_index": 65,
+          "case_sha256": "06649a574f6804c0b7af685d001d03855d3bc6c5ca41bdd019fc6127ff861404"
+        },
+        {
+          "name": "uri-10",
+          "json_index": 66,
+          "case_sha256": "5f23551d45ff6510216c7119d446d3e54858270feede30938ddd9b03dfd82147"
+        },
+        {
+          "name": "uri-11",
+          "json_index": 67,
+          "case_sha256": "9f3ea288f5b97e4d57a85ecd528480bf40795adeb542e500f3b661742fe18fca"
+        },
+        {
+          "name": "uri-12",
+          "json_index": 68,
+          "case_sha256": "c9653d8ead6887d82e47e5b46340557d42b51be2de3b9340e26c6f27e2274187"
+        },
+        {
+          "name": "uri-13",
+          "json_index": 69,
+          "case_sha256": "b4151ecdabefc6d585b05bd6f737579b19096bb77065f33047916b4fab954f09"
+        },
+        {
+          "name": "uri-14",
+          "json_index": 70,
+          "case_sha256": "5b748123498e85566fa60ae38093194821c6a19831451d914b67b57a3c9ceccd"
+        },
+        {
+          "name": "uri-15",
+          "json_index": 71,
+          "case_sha256": "181528969fff8d55465512bbeced770390283ee8b1d7956b0639102998b92e72"
+        },
+        {
+          "name": "uri-16",
+          "json_index": 72,
+          "case_sha256": "c7d8915f5315e4750270b97fe384dc28a07002a1e6b8921991355c540707a466"
+        },
+        {
+          "name": "uri-17",
+          "json_index": 73,
+          "case_sha256": "b8600d6d58ad7509610eb73d0d3764be97640cfdd1f1c5aaeb35116222c37927"
+        },
+        {
+          "name": "uri-18",
+          "json_index": 74,
+          "case_sha256": "9442c0e1a8ef60e934097b7e08ac4c539f53cbf15e9e6b15e75863378a93fc20"
+        },
+        {
+          "name": "uri-19",
+          "json_index": 75,
+          "case_sha256": "00977b793f1cd23587a64dbabc5187f5086ab6156e5a5e9a13aa6e58bd021183"
+        },
+        {
+          "name": "uri-20",
+          "json_index": 76,
+          "case_sha256": "410434ac5886d6ed3bfdf498037ed91c064332ad12aad9d7f817b5a043a8f6cf"
+        },
+        {
+          "name": "uri-21",
+          "json_index": 77,
+          "case_sha256": "3ca0a7ab1e2cf59748606f801bb55bb5e56673d142450cf0be5338be7f799119"
+        },
+        {
+          "name": "uri-22",
+          "json_index": 78,
+          "case_sha256": "8f042f06b273897424b2969fcbc43ac780321d43348b1fd68bf3eb4771ed6c12"
+        },
+        {
+          "name": "utf8-limit-4096",
+          "json_index": 79,
+          "case_sha256": "f7f3ec0e9d757ff8b1fdbaf3ef94a2fc1e7714663b55a8862c88aa6b6571c04e"
+        },
+        {
+          "name": "utf8-limit-4097",
+          "json_index": 80,
+          "case_sha256": "dc834f6ebe68b3c8282b2aacc48b556ae99265dac2beb65322b37374b5aecdcc"
+        },
+        {
+          "name": "IPvFuture-uppercase-V",
+          "json_index": 81,
+          "case_sha256": "a7f7bf7bc283d50ec5cebf7dc9e21f03128c42fb1dba75866599a41afc54e72b"
+        },
+        {
+          "name": "empty-action",
+          "json_index": 82,
+          "case_sha256": "839e53af265f8f41848d81b8456ad33d2a46541ef0c6491bb99238a14a5e4880"
+        },
+        {
+          "name": "duplicate-key-metadata-ignored",
+          "json_index": 83,
+          "case_sha256": "f86d95669814664385dca34b9b95b9fcba4a271834bb982f39c536c42d7fde90"
+        },
+        {
+          "name": "cpo-protected-trailing",
+          "json_index": 84,
+          "case_sha256": "2e7e31b8bd2f2e3f3b8451ae719e978980939fe03ad9bf1b247d7a9bb7824dd1"
+        },
+        {
+          "name": "cpo-payload-trailing",
+          "json_index": 85,
+          "case_sha256": "a62b5718d29ab5d578075d7bd14cd1088308e63c9ab99de2cd94d194dc4fc520"
+        },
+        {
+          "name": "deprecated-alg",
+          "json_index": 86,
+          "case_sha256": "c2724cce50f55bdc638d30797dbf1bb9208bd66c9ec3b9eff4ffb944f82665fb"
+        },
+        {
+          "name": "wrong-protected-kid",
+          "json_index": 87,
+          "case_sha256": "222c1ce393868f04ad6bd72a994bad74d8d664a9bae3791cf715ac00bbf85c2b"
+        },
+        {
+          "name": "short-signature-before-trust",
+          "json_index": 88,
+          "case_sha256": "bbe61ced32adfed9567d43daf6a43c8da0032aa65fdd376f1f56617ecedf8f41"
+        },
+        {
+          "name": "S-equals-L",
+          "json_index": 89,
+          "case_sha256": "85f852a6ffec3853755f0b75af96cfad1365b2b86edfbd769f6feff9746a1daa"
+        },
+        {
+          "name": "R-identity",
+          "json_index": 90,
+          "case_sha256": "3b40e3107877169aa3d97629da65f8ff3a230f78e153842b4f2125e5d1fa635d"
+        },
+        {
+          "name": "R-noncanonical",
+          "json_index": 91,
+          "case_sha256": "c90962e211b6c36f5c20937425aa38d29a9b57f31b93f6f7b48908769577609f"
+        },
+        {
+          "name": "same-key-all-roles-placeholder",
+          "json_index": 92,
+          "case_sha256": "a2f6a5ec32e1006c72666d17ae7b39670d91cbe826922914176cca1be8dd7deb"
+        },
+        {
+          "name": "bad-key-point-edffffff",
+          "json_index": 93,
+          "case_sha256": "68817cf14f35f4f232aa410f1491aa1fee596e4aea5dc1cbcda569fe11bbcc27"
+        },
+        {
+          "name": "bad-key-point-01000000",
+          "json_index": 94,
+          "case_sha256": "eed44dc6c974a1f082aa75dfa86cff3e6b3b6647c5f3786bbf5941217d045634"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Grouped row: listed witnesses exercise selected predicates, not complete clause coverage."
+    },
+    {
+      "id": "R07",
+      "section": "3; 6; 7.2.1; 9",
+      "requirement": "Never infer adjudication, remedy, legal validity, operator independence or physical order",
+      "implementation": "verify; scope",
+      "coverage": "full-result expectations and review",
+      "cold_status": "SCOPE_REVIEW_ONLY",
+      "cold_vector_refs": [
+        {
+          "name": "same-key-all-roles-placeholder",
+          "json_index": 92,
+          "case_sha256": "a2f6a5ec32e1006c72666d17ae7b39670d91cbe826922914176cca1be8dd7deb"
+        },
+        {
+          "name": "different-executors",
+          "json_index": 4,
+          "case_sha256": "f12133370730e65ac8aa107112bf3a0d4271d66161c2af17f38d98feed0dd517"
+        },
+        {
+          "name": "not-open",
+          "json_index": 1,
+          "case_sha256": "b9ce316ee077660e76e7160a5196287a93b5787464c5b32dd59e506c4e882dc0"
+        }
+      ],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Output tests constrain fields, not human/operator independence or application integration behavior."
+    },
+    {
+      "id": "R08",
+      "section": "3; 6; 7.2.1; 9",
+      "requirement": "Separate application clock/skew/abuse policy must not rewrite result",
+      "implementation": "verify; scope",
+      "coverage": "full-result expectations and review",
+      "cold_status": "SCOPE_REVIEW_ONLY",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Output tests constrain fields, not human/operator independence or application integration behavior."
+    },
+    {
+      "id": "D01",
+      "section": "9.3\u20139.7",
+      "requirement": "Consistency claim: transparency registration SHOULD and split-view detection MUST be defined",
+      "implementation": "outside offline verifier",
+      "coverage": "NOT_EXECUTED: no deployment/network dereferencing",
+      "cold_status": "DEPLOYMENT_NOT_EXECUTED",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Application/deployment obligation; offline verifier tests cannot establish operational compliance."
+    },
+    {
+      "id": "D02",
+      "section": "9.3\u20139.7",
+      "requirement": "Optional dereferencing SHOULD bound redirects/time/bytes and reject privileged destinations unless authorized",
+      "implementation": "outside offline verifier",
+      "coverage": "NOT_EXECUTED: no deployment/network dereferencing",
+      "cold_status": "DEPLOYMENT_NOT_EXECUTED",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Application/deployment obligation; offline verifier tests cannot establish operational compliance."
+    },
+    {
+      "id": "D03",
+      "section": "9.3\u20139.7",
+      "requirement": "Minimum-window SHOULD be local policy; syntactic validity MUST NOT imply legitimacy",
+      "implementation": "outside offline verifier",
+      "coverage": "NOT_EXECUTED: no deployment/network dereferencing",
+      "cold_status": "DEPLOYMENT_NOT_EXECUTED",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Application/deployment obligation; offline verifier tests cannot establish operational compliance."
+    },
+    {
+      "id": "D04",
+      "section": "9.3\u20139.7",
+      "requirement": "Standing SHOULD use roles/policy; personal evidence SHOULD have confidentiality",
+      "implementation": "outside offline verifier",
+      "coverage": "NOT_EXECUTED: no deployment/network dereferencing",
+      "cold_status": "DEPLOYMENT_NOT_EXECUTED",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Application/deployment obligation; offline verifier tests cannot establish operational compliance."
+    },
+    {
+      "id": "D05",
+      "section": "9.3\u20139.7",
+      "requirement": "Abuse/replay controls MUST NOT silently alter bound standing/window",
+      "implementation": "outside offline verifier",
+      "coverage": "NOT_EXECUTED: no deployment/network dereferencing",
+      "cold_status": "DEPLOYMENT_NOT_EXECUTED",
+      "cold_vector_refs": [],
+      "post_exposure_audit_tests": [],
+      "author_vector_refs": [],
+      "scope_limit": "Application/deployment obligation; offline verifier tests cannot establish operational compliance."
+    }
+  ]
+}
