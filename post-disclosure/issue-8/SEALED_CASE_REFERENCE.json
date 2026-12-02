@@ -1,0 +1,220 @@
+{
+  "corpus_sha256": "0c993c5f016d0f5a4b7aee3cccb4dfb6afad2fbe629865885e01ea5eed4d9115",
+  "seal_sha256": "c8212d7fc8eafbe1d0df356681615d8ce281f2e4124036cbb0afcfb7fd29b2bc",
+  "case_index_zero_based": 17,
+  "case": {
+    "name": "duplicate-malformed-key-entry",
+    "input": {
+      "$map": [
+        [
+          "raw",
+          {
+            "$bytes": "a801010259023ed2844ba201320446697373756572a05901eaa60101020103b00150414141414141414141414141414141410258208d446b2763be237fc5e6dfed8eabafec7a82bfcbf948d58e873b1f347491876c035820600dd85247139e5c0c8bfb2811101054a2460233fd4f57bfcfefff9bb097521b04666973737565720582186418c8065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a0407837668747470733a2f2f666f72756d2e6578616d706c652f781c68747470733a2f2f666f72756d2e6578616d706c652f7375626d697465666f72756d08827568747470733a2f2f706f6c2e6578616d706c652f3058206fd57803a75fd1d669fb00312790fc08736ce5387016de39a2029faf00c35ab909827568747470733a2f2f706f6c2e6578616d706c652f315820e9b961dd28dc82c4b78d494203d53ae8989892df96f2d21dc6ece0f1a7aed4c50a8201181e0b81000c827568747470733a2f2f706f6c2e6578616d706c652f325820708ee741b9775963294db28113bf6dd1872888a2556fbc8d3fea3119ea366d6e0d8183037768747470733a2f2f6163636573732e6578616d706c652f19012c0e185a0f19012c10504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e04820058208e18f5c41d4734676d3790cf7b3ab79f7d75808e5676378663a69ff361344677058006666973737565725840bffef41f6b58f01e93eb643714e356ca027a63177dd6d136ada28435d6b70975903181b05d375b026f2b0c813e5f4f3041a1038b73770d7896f7565bf995a0010358ffd2844aa201320445666f72756da058ada9010102020358202bc23e8e54b0214eec325db569b2687967b3b5fffc63f0b135a33d198f7c2ef304185a0519012c06827568747470733a2f2f706f6c2e6578616d706c652f335820e34923e89904f63c86b50de647209d99c992a1bf4d1a61f6115472923ff458b607827568747470733a2f2f706f6c2e6578616d706c652f345820306a47f320f1908bfb8f9c6492bdc181eb5aa48630871a77cbe3a49b9fa1aa5808185a0965666f72756d58409bb9987c6167827bbe854b84d52b300a9d5e6f7b9346fe7efb27a37ee94c67df1854d7e178ce78fae62eed6ecea8a7f2a13373285d023557b0a3eef680880b050458e1d2844ba201320446697373756572a0588eaa010102030350414141414141414141414141414141410466697373756572056f73796e7468657469632d6167656e74065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a040718640818c8095820ff6f9bee1f5c1f32b30d631439269f290e28eabf73799416eeda5d637f7733b90a504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e5840ec95aae7368786f017cbc046098562b7fcacc64372d118a35821120a79ccb9356eb7ae57fd3006396fbb90e7ab9215ae09190ba404cef433e9e1f2a90422750d0558f6d2844da2013204486578656375746f72a058a1aa01010204035820b620249610a8199b97d43e41d00abf44b9d9e2de7c75e7ff1b28ddd796877e13045041414141414141414141414141414141055820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a04065820ff6f9bee1f5c1f32b30d631439269f290e28eabf73799416eeda5d637f7733b9070108186e09504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e0a686578656375746f725840c315bb15d8db77522b5c751e5c505a094c1dd15910757f570faacceb3aed06555ae0c4d28df59db4977df08e174a2bce35ae5badab5fc40cfbd46c222cb5e8060658f6d2844da2013204486578656375746f72a058a1aa01010205035820b620249610a8199b97d43e41d00abf44b9d9e2de7c75e7ff1b28ddd796877e13045820e306f15c266cf45dff1b88dfccaa4e191f61a95418cd1c99f1f7f1b8fa1182cc055041414141414141414141414141414141065820c9018631e8965fa425ab6f54dcf32367b80ba03d03977f68c5cb56435a6f7a04070108187809504e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e0a686578656375746f7258405cc2099454cdeafb0c5328bc4c4bf8ed591f28ee46cd74c9c682220957b4dab5d6bc87f3143959337cc71598041df0aad15ab587e43ef5016f35a23a7b0e950b0758246c6f63616c2073796e74686574696320616374696f6e3b206e6f20657865637574696f6e0885825820306a47f320f1908bfb8f9c6492bdc181eb5aa48630871a77cbe3a49b9fa1aa584f6f706171756520706f6c69637920348258206fd57803a75fd1d669fb00312790fc08736ce5387016de39a2029faf00c35ab94f6f706171756520706f6c6963792030825820708ee741b9775963294db28113bf6dd1872888a2556fbc8d3fea3119ea366d6e4f6f706171756520706f6c6963792032825820e34923e89904f63c86b50de647209d99c992a1bf4d1a61f6115472923ff458b64f6f706171756520706f6c6963792033825820e9b961dd28dc82c4b78d494203d53ae8989892df96f2d21dc6ece0f1a7aed4c54f6f706171756520706f6c6963792031"
+          }
+        ],
+        [
+          "verification_time",
+          125
+        ],
+        [
+          "expected_atp",
+          {
+            "$bytes": "600dd85247139e5c0c8bfb2811101054a2460233fd4f57bfcfefff9bb097521b"
+          }
+        ],
+        [
+          "trust",
+          [
+            {
+              "$map": [
+                [
+                  "role",
+                  "issuer-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "697373756572"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "3272e9c777d0f0d23c55b0cd7bb497a9f379552741770b3bdd903422c396bebc"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "forum-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "666f72756d"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "dafd8eadcf2f5be81e973a3fba491f916c9c9e0b9e48bc87e735b2c025017dfa"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  "forum-id-authorization",
+                  "https://forum.example/"
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "executor-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "6578656375746f72"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "9a26eceb7d4b881f90531ba4d96c977fa5c20931d23c3a5ddad419019bd59d2d"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "executor-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "6578656375746f7232"
+                  }
+                ],
+                [
+                  "key-value",
+                  {
+                    "$map": [
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        -1,
+                        6
+                      ],
+                      [
+                        -2,
+                        {
+                          "$bytes": "f3dfad0c859abae38f1bca77df8e660c605399f007bf56ed8150cbceda499d80"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            },
+            {
+              "$map": [
+                [
+                  "role",
+                  "issuer-role"
+                ],
+                [
+                  "entry-kid",
+                  {
+                    "$bytes": "697373756572"
+                  }
+                ],
+                [
+                  "key-value",
+                  null
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    "expected": {
+      "binding": "indeterminate",
+      "pre_execution_evidence": "indeterminate",
+      "discoverability": "indeterminate",
+      "forum_acknowledgement": "indeterminate",
+      "forum_operational_status": "not_checked",
+      "selection_provenance": "indeterminate",
+      "access_binding": "indeterminate",
+      "notice_evidence": "not_claimed",
+      "retrievability": "not_checked",
+      "filing_window_status": "indeterminate",
+      "policy_freshness": "indeterminate",
+      "declared_effect": "indeterminate",
+      "effect_acceptance": "indeterminate",
+      "effect_trigger": "indeterminate",
+      "effect_ordering": "indeterminate",
+      "effect_application": "indeterminate",
+      "reasons": [
+        "cpo_invalid"
+      ]
+    }
+  },
+  "case_record_sha256": "10a1dbc36c9afcad0c44312a88a08dff812466b531439802bd95cbb0e1eba7e9",
+  "record_digest_encoding": "UTF-8 JSON sort_keys=True separators comma/colon ensure_ascii=False; semantic record digest, not byte substring",
+  "generator_location": "stage1/vectors.py:76",
+  "verifier_location": "stage1/verifier.py:77-80"
+}

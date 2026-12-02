@@ -1,0 +1,8 @@
+{
+  "classification": "post-disclosure negative control",
+  "file": "verifier.py",
+  "old": "matches=[e for e in trust if e['role']==role and e['entry-kid']==protected[4]]",
+  "new": "matches=[e for e in trust if e['role']==role and e['entry-kid']==protected[4] and isinstance(e['key-value'],(dict,Map)) and fixed(keyget(e['key-value'],1),1) and fixed(keyget(e['key-value'],-1),6) and bs(keyget(e['key-value'],-2),32) and fixed(keyget(e['key-value'],3,-19),-19)]",
+  "original_sha256": "6d1c3d20110a8e54438e289dcb529922de4fabc392e7bea1fbddea46ecde207e",
+  "mutant_sha256": "d6d61753c373c09930a6b3604390269a3d37e58e022ebb74a0917cbda184c771"
+}

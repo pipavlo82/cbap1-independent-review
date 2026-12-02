@@ -1,0 +1,230 @@
+{
+  "classification": "post-disclosure review",
+  "already_in_frozen95": true,
+  "new_vectors_added_to_cold_corpus": 0,
+  "observations": [
+    {
+      "candidate": "healthy",
+      "total": 95,
+      "matched": 95,
+      "case_match": true,
+      "case_reasons": [
+        "cpo_invalid"
+      ],
+      "case_actual": {
+        "binding": "indeterminate",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      },
+      "positive_control_match": true,
+      "differences": []
+    },
+    {
+      "candidate": "healthy-optimized",
+      "total": 95,
+      "matched": 95,
+      "case_match": true,
+      "case_reasons": [
+        "cpo_invalid"
+      ],
+      "case_actual": {
+        "binding": "indeterminate",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      },
+      "positive_control_match": true,
+      "differences": []
+    },
+    {
+      "candidate": "remove_R_prime_only",
+      "total": 95,
+      "matched": 95,
+      "case_match": true,
+      "case_reasons": [
+        "cpo_invalid"
+      ],
+      "case_actual": {
+        "binding": "indeterminate",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      },
+      "positive_control_match": true,
+      "differences": []
+    },
+    {
+      "candidate": "map_order_primary_guard",
+      "total": 95,
+      "matched": 95,
+      "case_match": true,
+      "case_reasons": [
+        "cpo_invalid"
+      ],
+      "case_actual": {
+        "binding": "indeterminate",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      },
+      "positive_control_match": true,
+      "differences": []
+    },
+    {
+      "candidate": "remove_complete_consumption",
+      "total": 95,
+      "matched": 95,
+      "case_match": true,
+      "case_reasons": [
+        "cpo_invalid"
+      ],
+      "case_actual": {
+        "binding": "indeterminate",
+        "pre_execution_evidence": "indeterminate",
+        "discoverability": "indeterminate",
+        "forum_acknowledgement": "indeterminate",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "indeterminate",
+        "access_binding": "indeterminate",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "indeterminate",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "indeterminate",
+        "effect_acceptance": "indeterminate",
+        "effect_trigger": "indeterminate",
+        "effect_ordering": "indeterminate",
+        "effect_application": "indeterminate",
+        "reasons": [
+          "cpo_invalid"
+        ]
+      },
+      "positive_control_match": true,
+      "differences": []
+    },
+    {
+      "candidate": "duplicate_trust",
+      "total": 95,
+      "matched": 94,
+      "case_match": false,
+      "case_reasons": [],
+      "case_actual": {
+        "binding": "valid",
+        "pre_execution_evidence": "executor_attested",
+        "discoverability": "complete",
+        "forum_acknowledgement": "valid_exact",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "valid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "open",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": []
+      },
+      "positive_control_match": true,
+      "differences": [
+        "duplicate-malformed-key-entry"
+      ]
+    },
+    {
+      "candidate": "prefilter_malformed_key",
+      "total": 95,
+      "matched": 94,
+      "case_match": false,
+      "case_reasons": [],
+      "case_actual": {
+        "binding": "valid",
+        "pre_execution_evidence": "executor_attested",
+        "discoverability": "complete",
+        "forum_acknowledgement": "valid_exact",
+        "forum_operational_status": "not_checked",
+        "selection_provenance": "unilateral",
+        "access_binding": "valid",
+        "notice_evidence": "not_claimed",
+        "retrievability": "not_checked",
+        "filing_window_status": "open",
+        "policy_freshness": "indeterminate",
+        "declared_effect": "none",
+        "effect_acceptance": "not_required",
+        "effect_trigger": "not_applicable",
+        "effect_ordering": "not_applicable",
+        "effect_application": "not_applicable",
+        "reasons": []
+      },
+      "positive_control_match": true,
+      "differences": [
+        "duplicate-malformed-key-entry"
+      ]
+    }
+  ],
+  "original_files_unchanged": 711,
+  "published_files_unchanged": 746,
+  "no_push": true
+}
