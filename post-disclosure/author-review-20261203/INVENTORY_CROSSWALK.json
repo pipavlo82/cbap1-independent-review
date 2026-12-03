@@ -1,0 +1,1661 @@
+{
+  "scope": "Post-disclosure analytical crosswalk. Related positions are navigation aids. A mapping or a targeted position supplies no coverage or conformance finding.",
+  "sources": {
+    "frozen_matrix": {
+      "commit": "0e42b2bb0eaa5c468d550906e3b43bee28de09b0",
+      "path": "stage1/NORMATIVE_MATRIX.md",
+      "sha256": "50dda21898c1b86f2b3d12356070dac684d3763d7291d6a4a98f58eab9dce490"
+    },
+    "published_traceability": {
+      "commit": "0e42b2bb0eaa5c468d550906e3b43bee28de09b0",
+      "path": "audit/TRACEABILITY.json",
+      "sha256": "73aebb5b0c29e9fbd424115f116c28525934c1070914a6f33b398ed772c1d5af"
+    },
+    "normative_txt": {
+      "path": "stage1/source/draft-pinto-cbap-1-01.txt",
+      "sha256": "abc09260c9034708c747ee268f7c884780fc61d35bc688d75b27e48a3de93279"
+    },
+    "author_inventory": {
+      "commit": "7a44fdd4ece423d9a79767ab8b59137d88ac6e2a",
+      "path": "authority/CBAP-1-NORMATIVE-SURFACE-INVENTORY-PUBLIC-v1.1.md",
+      "sha256": "e15be3b058cdbc595ba0c4f0af3e73decf09d2056eb8f41c412c29055469bce4",
+      "parent": "382d63c43cfd2e66bad54bd819f333a4189cdcd0"
+    },
+    "author_matrix_review": "https://github.com/pipavlo82/cbap1-independent-review/issues/1#issuecomment-7391868413",
+    "corpus_publication_commits": {
+      "negative-v1": "65f3b7eea4be4727ed0c79bb88f56961b9f13b69",
+      "negative-v2": "382d63c43cfd2e66bad54bd819f333a4189cdcd0"
+    }
+  },
+  "counts": {
+    "grouped_matrix_rows": 79,
+    "validation_boundaries": 22,
+    "inventory_positions": 96,
+    "independently_reachable_negative_targets": 95,
+    "v1_b_row_negative_assignments_verified": 182,
+    "corpora": {
+      "1": {
+        "manifests": 185,
+        "negative": 182,
+        "positive": 3,
+        "positions_targeted": 95,
+        "sha256_payloads_verified": 555
+      },
+      "2": {
+        "manifests": 186,
+        "negative": 183,
+        "positive": 3,
+        "positions_targeted": 95,
+        "sha256_payloads_verified": 558
+      }
+    }
+  },
+  "legacy_author_material": {
+    "baseline": "df2275a9fc4beb56ccccde0068576b08d5328c9d",
+    "tracked_paths_verified_unchanged": 14,
+    "scope": "Every baseline path except the landing README, which was updated."
+  },
+  "position_catalog": [
+    {
+      "id": "B1.P01",
+      "name": "typed external verification-time input",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 5,
+      "negative_v2_vectors": 5
+    },
+    {
+      "id": "B2.P01",
+      "name": "required opaque ATP digest",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 5,
+      "negative_v2_vectors": 5
+    },
+    {
+      "id": "B2.P02",
+      "name": "required ordered local trust sequence",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 3,
+      "negative_v2_vectors": 3
+    },
+    {
+      "id": "B2.P03",
+      "name": "trust entry is a map",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 2,
+      "negative_v2_vectors": 2
+    },
+    {
+      "id": "B2.P04",
+      "name": "closed trust-entry member set",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 6,
+      "negative_v2_vectors": 6
+    },
+    {
+      "id": "B2.P05",
+      "name": "role presence and text-string type",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 4,
+      "negative_v2_vectors": 4
+    },
+    {
+      "id": "B2.P06",
+      "name": "entry-kid presence and byte-string type",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 3,
+      "negative_v2_vectors": 3
+    },
+    {
+      "id": "B2.P07",
+      "name": "key-value presence",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 3,
+      "negative_v2_vectors": 3
+    },
+    {
+      "id": "B2.P08",
+      "name": "forum-id-authorization role, type, cardinality",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 5,
+      "negative_v2_vectors": 5
+    },
+    {
+      "id": "B3.P01",
+      "name": "complete received bundle size",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B3.P02",
+      "name": "outer-item decoding and Core CBOR conformance",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 8,
+      "negative_v2_vectors": 8
+    },
+    {
+      "id": "B3.P03",
+      "name": "deterministic re-encoding equality",
+      "independent_negative_target": false,
+      "negative_v1_vectors": 0,
+      "negative_v2_vectors": 0
+    },
+    {
+      "id": "B4.P01",
+      "name": "closed outer bundle schema",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B4.P02",
+      "name": "policy-set non-empty cardinality",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B4.P03",
+      "name": "exact policy-pair shape",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B4.P04",
+      "name": "policy digest width",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B4.P05",
+      "name": "policy bytes type",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B5.P01",
+      "name": "policy-set upper bound",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B5.P02",
+      "name": "profile-defined ordering",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B5.P03",
+      "name": "digest uniqueness",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B5.P04",
+      "name": "digest integrity",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B6.P01",
+      "name": "complete tagged COSE_Sign1 encoding",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B6.P02",
+      "name": "COSE_Sign1 shape and outer header constraints",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B6.P03",
+      "name": "protected-header bytes",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B6.P04",
+      "name": "payload bytes",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B6.P05",
+      "name": "closed payload schema",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B6.P06",
+      "name": "protected kid / payload key-id equality",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B6.P07",
+      "name": "trust resolution and resolved-key usage restriction",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 18,
+      "negative_v2_vectors": 19
+    },
+    {
+      "id": "B6.P08",
+      "name": "signature verification",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B7.P01",
+      "name": "complete tagged COSE_Sign1 encoding",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B7.P02",
+      "name": "COSE_Sign1 shape and outer header constraints",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B7.P03",
+      "name": "protected-header bytes",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B7.P04",
+      "name": "payload bytes",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B7.P05",
+      "name": "closed payload schema",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B7.P06",
+      "name": "protected kid / payload key-id equality",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B7.P07",
+      "name": "trust resolution and resolved-key usage restriction",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 7,
+      "negative_v2_vectors": 7
+    },
+    {
+      "id": "B7.P08",
+      "name": "signature verification",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B8.P01",
+      "name": "complete tagged COSE_Sign1 encoding",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B8.P02",
+      "name": "COSE_Sign1 shape and outer header constraints",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B8.P03",
+      "name": "protected-header bytes",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B8.P04",
+      "name": "payload bytes",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B8.P05",
+      "name": "closed payload schema",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B8.P06",
+      "name": "protected kid / payload key-id equality",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B8.P07",
+      "name": "trust resolution and resolved-key usage restriction",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 7,
+      "negative_v2_vectors": 7
+    },
+    {
+      "id": "B8.P08",
+      "name": "signature verification",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B9.P01",
+      "name": "complete tagged COSE_Sign1 encoding",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B9.P02",
+      "name": "COSE_Sign1 shape and outer header constraints",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B9.P03",
+      "name": "protected-header bytes",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B9.P04",
+      "name": "payload bytes",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B9.P05",
+      "name": "closed payload schema",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B9.P06",
+      "name": "protected kid / payload key-id equality",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B9.P07",
+      "name": "trust resolution and resolved-key usage restriction",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 7,
+      "negative_v2_vectors": 7
+    },
+    {
+      "id": "B9.P08",
+      "name": "signature verification",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B10.P01",
+      "name": "complete tagged COSE_Sign1 encoding",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B10.P02",
+      "name": "COSE_Sign1 shape and outer header constraints",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B10.P03",
+      "name": "protected-header bytes",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B10.P04",
+      "name": "payload bytes",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B10.P05",
+      "name": "closed payload schema",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B10.P06",
+      "name": "protected kid / payload key-id equality",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B10.P07",
+      "name": "trust resolution and resolved-key usage restriction",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 7,
+      "negative_v2_vectors": 7
+    },
+    {
+      "id": "B10.P08",
+      "name": "signature verification",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B11.P01",
+      "name": "signed CPO digest binding",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B12.P01",
+      "name": "signed Exact Forum Acceptance digest binding",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B13.P01",
+      "name": "action digest / CPO terms",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B13.P02",
+      "name": "action digest / Authorization Artifact",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B13.P03",
+      "name": "action digest / Executor Verification",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B13.P04",
+      "name": "action digest / Execution Record",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B14.P01",
+      "name": "ABP identifier",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B14.P02",
+      "name": "Authorization Trust Profile identifier",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 2,
+      "negative_v2_vectors": 2
+    },
+    {
+      "id": "B14.P03",
+      "name": "CPO signer / authorization-issuer key-id",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B14.P04",
+      "name": "authorization validity interval order",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B14.P05",
+      "name": "filing-window duration range",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B14.P06",
+      "name": "required HTTPS URI conformance",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 8,
+      "negative_v2_vectors": 8
+    },
+    {
+      "id": "B14.P07",
+      "name": "forum key-id UTF-8 width",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B14.P08",
+      "name": "referenced policy presence",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B14.P09",
+      "name": "absence of unreferenced policies",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B15.P01",
+      "name": "authorization identifier projection",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B15.P02",
+      "name": "issuer key-id projection",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B15.P03",
+      "name": "validity projection",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 2,
+      "negative_v2_vectors": 2
+    },
+    {
+      "id": "B16.P01",
+      "name": "accepted forum_terms digest",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B16.P02",
+      "name": "Exact Forum Acceptance signer key-id",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B16.P03",
+      "name": "forum-id authorization",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 2,
+      "negative_v2_vectors": 2
+    },
+    {
+      "id": "B17.P01",
+      "name": "Authorization Artifact digest / Executor Verification",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B17.P02",
+      "name": "Authorization Artifact digest / Execution Record",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B18.P01",
+      "name": "Executor Verification authorization identifier",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B18.P02",
+      "name": "Executor Verification CPO digest",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B19.P01",
+      "name": "Execution Record Executor Verification digest",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B19.P02",
+      "name": "Execution Record authorization identifier",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B20.P01",
+      "name": "executor temporal ordering chain",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 3,
+      "negative_v2_vectors": 3
+    },
+    {
+      "id": "B21.P01",
+      "name": "checked filing-deadline arithmetic",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B22.P01",
+      "name": "acceptance signed-at horizon",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B22.P02",
+      "name": "acceptance valid-from horizon",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B22.P03",
+      "name": "acceptance valid-until horizon",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B22.P04",
+      "name": "CPO issued-at horizon",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B22.P05",
+      "name": "CPO expires-at horizon",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    },
+    {
+      "id": "B22.P06",
+      "name": "affected-party access horizon",
+      "independent_negative_target": true,
+      "negative_v1_vectors": 1,
+      "negative_v2_vectors": 1
+    }
+  ],
+  "grouped_matrix_crosswalk": [
+    {
+      "matrix_row": "B01",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B1.P01"
+      ]
+    },
+    {
+      "matrix_row": "B02",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B2.P01",
+        "B2.P02",
+        "B2.P03",
+        "B2.P04",
+        "B2.P05",
+        "B2.P06",
+        "B2.P07",
+        "B2.P08"
+      ]
+    },
+    {
+      "matrix_row": "B03",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B3.P01",
+        "B3.P02",
+        "B3.P03"
+      ]
+    },
+    {
+      "matrix_row": "B04",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B4.P01",
+        "B4.P02",
+        "B4.P03",
+        "B4.P04",
+        "B4.P05"
+      ]
+    },
+    {
+      "matrix_row": "B05",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B5.P01",
+        "B5.P02",
+        "B5.P03",
+        "B5.P04"
+      ]
+    },
+    {
+      "matrix_row": "B06",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B6.P01",
+        "B6.P02",
+        "B6.P03",
+        "B6.P04",
+        "B6.P05",
+        "B6.P06",
+        "B6.P07",
+        "B6.P08"
+      ]
+    },
+    {
+      "matrix_row": "B07",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B7.P01",
+        "B7.P02",
+        "B7.P03",
+        "B7.P04",
+        "B7.P05",
+        "B7.P06",
+        "B7.P07",
+        "B7.P08"
+      ]
+    },
+    {
+      "matrix_row": "B08",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B8.P01",
+        "B8.P02",
+        "B8.P03",
+        "B8.P04",
+        "B8.P05",
+        "B8.P06",
+        "B8.P07",
+        "B8.P08"
+      ]
+    },
+    {
+      "matrix_row": "B09",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B9.P01",
+        "B9.P02",
+        "B9.P03",
+        "B9.P04",
+        "B9.P05",
+        "B9.P06",
+        "B9.P07",
+        "B9.P08"
+      ]
+    },
+    {
+      "matrix_row": "B10",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B10.P01",
+        "B10.P02",
+        "B10.P03",
+        "B10.P04",
+        "B10.P05",
+        "B10.P06",
+        "B10.P07",
+        "B10.P08"
+      ]
+    },
+    {
+      "matrix_row": "B11",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B11.P01"
+      ]
+    },
+    {
+      "matrix_row": "B12",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B12.P01"
+      ]
+    },
+    {
+      "matrix_row": "B13",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B13.P01",
+        "B13.P02",
+        "B13.P03",
+        "B13.P04"
+      ]
+    },
+    {
+      "matrix_row": "B14",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B14.P01",
+        "B14.P02",
+        "B14.P03",
+        "B14.P04",
+        "B14.P05",
+        "B14.P06",
+        "B14.P07",
+        "B14.P08",
+        "B14.P09"
+      ]
+    },
+    {
+      "matrix_row": "B15",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B15.P01",
+        "B15.P02",
+        "B15.P03"
+      ]
+    },
+    {
+      "matrix_row": "B16",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B16.P01",
+        "B16.P02",
+        "B16.P03"
+      ]
+    },
+    {
+      "matrix_row": "B17",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B17.P01",
+        "B17.P02"
+      ]
+    },
+    {
+      "matrix_row": "B18",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B18.P01",
+        "B18.P02"
+      ]
+    },
+    {
+      "matrix_row": "B19",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B19.P01",
+        "B19.P02"
+      ]
+    },
+    {
+      "matrix_row": "B20",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B20.P01"
+      ]
+    },
+    {
+      "matrix_row": "B21",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B21.P01"
+      ]
+    },
+    {
+      "matrix_row": "B22",
+      "author_statement_disposition": "AGREED",
+      "relation": "BOUNDARY_GROUP",
+      "predicate_positions": [
+        "B22.P01",
+        "B22.P02",
+        "B22.P03",
+        "B22.P04",
+        "B22.P05",
+        "B22.P06"
+      ],
+      "note": "Filing-window status after all checks pass is a positive derivation without its own predicate ID."
+    },
+    {
+      "matrix_row": "P01",
+      "author_statement_disposition": "AGREED",
+      "relation": "REPEATED_PIPELINE_GROUP",
+      "predicate_positions": [
+        "B6.P01",
+        "B7.P01",
+        "B8.P01",
+        "B9.P01",
+        "B10.P01"
+      ]
+    },
+    {
+      "matrix_row": "P02",
+      "author_statement_disposition": "AGREED",
+      "relation": "REPEATED_PIPELINE_GROUP",
+      "predicate_positions": [
+        "B6.P02",
+        "B7.P02",
+        "B8.P02",
+        "B9.P02",
+        "B10.P02"
+      ]
+    },
+    {
+      "matrix_row": "P03",
+      "author_statement_disposition": "AGREED",
+      "relation": "REPEATED_PIPELINE_GROUP",
+      "predicate_positions": [
+        "B6.P03",
+        "B7.P03",
+        "B8.P03",
+        "B9.P03",
+        "B10.P03"
+      ]
+    },
+    {
+      "matrix_row": "P04",
+      "author_statement_disposition": "AGREED",
+      "relation": "REPEATED_PIPELINE_GROUP",
+      "predicate_positions": [
+        "B6.P04",
+        "B7.P04",
+        "B8.P04",
+        "B9.P04",
+        "B10.P04"
+      ]
+    },
+    {
+      "matrix_row": "P05",
+      "author_statement_disposition": "AGREED",
+      "relation": "REPEATED_PIPELINE_GROUP",
+      "predicate_positions": [
+        "B6.P05",
+        "B7.P05",
+        "B8.P05",
+        "B9.P05",
+        "B10.P05"
+      ]
+    },
+    {
+      "matrix_row": "P06",
+      "author_statement_disposition": "AGREED",
+      "relation": "REPEATED_PIPELINE_GROUP",
+      "predicate_positions": [
+        "B6.P06",
+        "B7.P06",
+        "B8.P06",
+        "B9.P06",
+        "B10.P06"
+      ]
+    },
+    {
+      "matrix_row": "P07",
+      "author_statement_disposition": "AGREED",
+      "relation": "REPEATED_PIPELINE_GROUP",
+      "predicate_positions": [
+        "B6.P07",
+        "B7.P07",
+        "B8.P07",
+        "B9.P07",
+        "B10.P07"
+      ]
+    },
+    {
+      "matrix_row": "P08",
+      "author_statement_disposition": "AGREED",
+      "relation": "REPEATED_PIPELINE_GROUP",
+      "predicate_positions": [
+        "B6.P08",
+        "B7.P08",
+        "B8.P08",
+        "B9.P08",
+        "B10.P08"
+      ]
+    },
+    {
+      "matrix_row": "E01",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P02",
+        "B6.P01",
+        "B6.P03",
+        "B6.P04",
+        "B7.P01",
+        "B7.P03",
+        "B7.P04",
+        "B8.P01",
+        "B8.P03",
+        "B8.P04",
+        "B9.P01",
+        "B9.P03",
+        "B9.P04",
+        "B10.P01",
+        "B10.P03",
+        "B10.P04"
+      ]
+    },
+    {
+      "matrix_row": "E02",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P02",
+        "B6.P01",
+        "B6.P03",
+        "B6.P04",
+        "B7.P01",
+        "B7.P03",
+        "B7.P04",
+        "B8.P01",
+        "B8.P03",
+        "B8.P04",
+        "B9.P01",
+        "B9.P03",
+        "B9.P04",
+        "B10.P01",
+        "B10.P03",
+        "B10.P04"
+      ]
+    },
+    {
+      "matrix_row": "E03",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B1.P01",
+        "B4.P01",
+        "B6.P05",
+        "B7.P05",
+        "B8.P05",
+        "B9.P05",
+        "B10.P05"
+      ],
+      "note": "Typed time and closed-schema type checks are the relevant positions. The codec-level distinction and the frozen examples do not establish coverage of every typed input."
+    },
+    {
+      "matrix_row": "E04",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P02",
+        "B6.P01",
+        "B6.P03",
+        "B6.P04",
+        "B7.P01",
+        "B7.P03",
+        "B7.P04",
+        "B8.P01",
+        "B8.P03",
+        "B8.P04",
+        "B9.P01",
+        "B9.P03",
+        "B9.P04",
+        "B10.P01",
+        "B10.P03",
+        "B10.P04"
+      ]
+    },
+    {
+      "matrix_row": "E05",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P02",
+        "B6.P01",
+        "B6.P03",
+        "B6.P04",
+        "B7.P01",
+        "B7.P03",
+        "B7.P04",
+        "B8.P01",
+        "B8.P03",
+        "B8.P04",
+        "B9.P01",
+        "B9.P03",
+        "B9.P04",
+        "B10.P01",
+        "B10.P03",
+        "B10.P04"
+      ]
+    },
+    {
+      "matrix_row": "E06",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P02",
+        "B6.P01",
+        "B6.P03",
+        "B6.P04",
+        "B7.P01",
+        "B7.P03",
+        "B7.P04",
+        "B8.P01",
+        "B8.P03",
+        "B8.P04",
+        "B9.P01",
+        "B9.P03",
+        "B9.P04",
+        "B10.P01",
+        "B10.P03",
+        "B10.P04"
+      ]
+    },
+    {
+      "matrix_row": "E07",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P02",
+        "B6.P01",
+        "B6.P03",
+        "B6.P04",
+        "B7.P01",
+        "B7.P03",
+        "B7.P04",
+        "B8.P01",
+        "B8.P03",
+        "B8.P04",
+        "B9.P01",
+        "B9.P03",
+        "B9.P04",
+        "B10.P01",
+        "B10.P03",
+        "B10.P04",
+        "B14.P06"
+      ]
+    },
+    {
+      "matrix_row": "E08",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P02",
+        "B6.P01",
+        "B6.P03",
+        "B6.P04",
+        "B7.P01",
+        "B7.P03",
+        "B7.P04",
+        "B8.P01",
+        "B8.P03",
+        "B8.P04",
+        "B9.P01",
+        "B9.P03",
+        "B9.P04",
+        "B10.P01",
+        "B10.P03",
+        "B10.P04"
+      ]
+    },
+    {
+      "matrix_row": "E09",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P02",
+        "B6.P01",
+        "B6.P03",
+        "B6.P04",
+        "B7.P01",
+        "B7.P03",
+        "B7.P04",
+        "B8.P01",
+        "B8.P03",
+        "B8.P04",
+        "B9.P01",
+        "B9.P03",
+        "B9.P04",
+        "B10.P01",
+        "B10.P03",
+        "B10.P04"
+      ]
+    },
+    {
+      "matrix_row": "E10",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P02",
+        "B6.P01",
+        "B6.P03",
+        "B6.P04",
+        "B7.P01",
+        "B7.P03",
+        "B7.P04",
+        "B8.P01",
+        "B8.P03",
+        "B8.P04",
+        "B9.P01",
+        "B9.P03",
+        "B9.P04",
+        "B10.P01",
+        "B10.P03",
+        "B10.P04"
+      ]
+    },
+    {
+      "matrix_row": "E11",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P01"
+      ]
+    },
+    {
+      "matrix_row": "E12",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P02",
+        "B6.P01",
+        "B6.P03",
+        "B6.P04",
+        "B7.P01",
+        "B7.P03",
+        "B7.P04",
+        "B8.P01",
+        "B8.P03",
+        "B8.P04",
+        "B9.P01",
+        "B9.P03",
+        "B9.P04",
+        "B10.P01",
+        "B10.P03",
+        "B10.P04"
+      ]
+    },
+    {
+      "matrix_row": "E13",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B3.P03"
+      ],
+      "note": "B3.P03 records a required confirmation without an independently reachable negative target."
+    },
+    {
+      "matrix_row": "E14",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B5.P04",
+        "B6.P08",
+        "B7.P08",
+        "B8.P08",
+        "B9.P08",
+        "B10.P08",
+        "B11.P01",
+        "B12.P01",
+        "B13.P01",
+        "B13.P02",
+        "B13.P03",
+        "B13.P04",
+        "B16.P01",
+        "B17.P01",
+        "B17.P02",
+        "B18.P02",
+        "B19.P01"
+      ]
+    },
+    {
+      "matrix_row": "S01",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B6.P05"
+      ]
+    },
+    {
+      "matrix_row": "S02",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B6.P05"
+      ]
+    },
+    {
+      "matrix_row": "S03",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B7.P05"
+      ]
+    },
+    {
+      "matrix_row": "S04",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B8.P05"
+      ]
+    },
+    {
+      "matrix_row": "S05",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B9.P05"
+      ]
+    },
+    {
+      "matrix_row": "S06",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B10.P05"
+      ]
+    },
+    {
+      "matrix_row": "S07",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B4.P01",
+        "B4.P02",
+        "B4.P03",
+        "B4.P04",
+        "B4.P05"
+      ]
+    },
+    {
+      "matrix_row": "S08",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B4.P01",
+        "B6.P05",
+        "B7.P05",
+        "B8.P05",
+        "B9.P05",
+        "B10.P05",
+        "B14.P05"
+      ],
+      "note": "B14.P05 is related to the zero-duration distinction in this row."
+    },
+    {
+      "matrix_row": "S09",
+      "author_statement_disposition": "AGREED",
+      "relation": "NO_SEPARATE_PREDICATE",
+      "predicate_positions": [],
+      "note": "No separately defined nonce relation."
+    },
+    {
+      "matrix_row": "U01",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B14.P06"
+      ]
+    },
+    {
+      "matrix_row": "U02",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B14.P06"
+      ]
+    },
+    {
+      "matrix_row": "U03",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B14.P06"
+      ]
+    },
+    {
+      "matrix_row": "U04",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B14.P06"
+      ]
+    },
+    {
+      "matrix_row": "U05",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B14.P06"
+      ]
+    },
+    {
+      "matrix_row": "U06",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B14.P06"
+      ]
+    },
+    {
+      "matrix_row": "T01",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B2.P01",
+        "B14.P01",
+        "B14.P02"
+      ]
+    },
+    {
+      "matrix_row": "T02",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B2.P02",
+        "B2.P05",
+        "B2.P08",
+        "B6.P07",
+        "B7.P07",
+        "B8.P07",
+        "B9.P07",
+        "B10.P07"
+      ]
+    },
+    {
+      "matrix_row": "T03",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B2.P07",
+        "B6.P07",
+        "B7.P07",
+        "B8.P07",
+        "B9.P07",
+        "B10.P07"
+      ]
+    },
+    {
+      "matrix_row": "T04",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B6.P07",
+        "B7.P07",
+        "B8.P07",
+        "B9.P07",
+        "B10.P07"
+      ]
+    },
+    {
+      "matrix_row": "T05",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B2.P08",
+        "B16.P03"
+      ]
+    },
+    {
+      "matrix_row": "T06",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B9.P07",
+        "B10.P07"
+      ]
+    },
+    {
+      "matrix_row": "T07",
+      "author_statement_disposition": "AGREED",
+      "relation": "RELATED_POSITIONS",
+      "predicate_positions": [
+        "B2.P02"
+      ],
+      "note": "B2.P02 is the trust-sequence check. The absence of a protocol length ceiling and the operational-failure rule are not separate positions."
+    },
+    {
+      "matrix_row": "R01",
+      "author_statement_disposition": "AGREED",
+      "relation": "RESULT_OR_SCOPE_ANNOTATION",
+      "predicate_positions": [],
+      "note": "Closed result shape, including the reason list."
+    },
+    {
+      "matrix_row": "R02",
+      "author_statement_disposition": "AGREED",
+      "relation": "RESULT_OR_SCOPE_ANNOTATION",
+      "predicate_positions": [],
+      "note": "First-failure procedure and result interface span the boundaries."
+    },
+    {
+      "matrix_row": "R03",
+      "author_statement_disposition": "AGREED",
+      "relation": "RESULT_OR_SCOPE_ANNOTATION",
+      "predicate_positions": [],
+      "note": "Result transitions annotate the inventory positions."
+    },
+    {
+      "matrix_row": "R04",
+      "author_statement_disposition": "AGREED",
+      "relation": "RESULT_OR_SCOPE_ANNOTATION",
+      "predicate_positions": [],
+      "note": "Successful B15 transition can persist across a later failure."
+    },
+    {
+      "matrix_row": "R05",
+      "author_statement_disposition": "AGREED",
+      "relation": "RESULT_OR_SCOPE_ANNOTATION",
+      "predicate_positions": [],
+      "note": "Positive derivations follow successful B22."
+    },
+    {
+      "matrix_row": "R06",
+      "author_statement_disposition": "AGREED",
+      "relation": "RESULT_OR_SCOPE_ANNOTATION",
+      "predicate_positions": [],
+      "note": "Fixed result properties and limits on inference."
+    },
+    {
+      "matrix_row": "R07",
+      "author_statement_disposition": "AGREED",
+      "relation": "RESULT_OR_SCOPE_ANNOTATION",
+      "predicate_positions": [],
+      "note": "Limits on inference and claims."
+    },
+    {
+      "matrix_row": "R08",
+      "author_statement_disposition": "AGREED",
+      "relation": "RESULT_OR_SCOPE_ANNOTATION",
+      "predicate_positions": [],
+      "note": "Application policy and the separation of the result."
+    },
+    {
+      "matrix_row": "D01",
+      "author_statement_disposition": "AGREED",
+      "relation": "DEPLOYMENT_OUTSIDE_INVENTORY",
+      "predicate_positions": []
+    },
+    {
+      "matrix_row": "D02",
+      "author_statement_disposition": "AGREED",
+      "relation": "DEPLOYMENT_OUTSIDE_INVENTORY",
+      "predicate_positions": []
+    },
+    {
+      "matrix_row": "D03",
+      "author_statement_disposition": "AGREED",
+      "relation": "DEPLOYMENT_OUTSIDE_INVENTORY",
+      "predicate_positions": []
+    },
+    {
+      "matrix_row": "D04",
+      "author_statement_disposition": "AGREED",
+      "relation": "DEPLOYMENT_OUTSIDE_INVENTORY",
+      "predicate_positions": []
+    },
+    {
+      "matrix_row": "D05",
+      "author_statement_disposition": "AGREED",
+      "relation": "DEPLOYMENT_OUTSIDE_INVENTORY",
+      "predicate_positions": []
+    }
+  ]
+}
