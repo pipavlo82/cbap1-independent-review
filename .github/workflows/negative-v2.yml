@@ -1,0 +1,53 @@
+name: Replay the CBAP-1 negative-v2 corpus
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'post-disclosure/negative-v2/**'
+      - '.github/workflows/negative-v2.yml'
+      - 'stage1/**'
+      - 'stage2/**'
+      - 'STAGE1_SEAL.json'
+  pull_request:
+    paths:
+      - 'post-disclosure/negative-v2/**'
+      - '.github/workflows/negative-v2.yml'
+      - 'stage1/**'
+      - 'stage2/**'
+      - 'STAGE1_SEAL.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  negative-v2:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out the review
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          path: review
+          persist-credentials: false
+      - name: Fetch the published corpus at its reviewed commit
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: CryptoGeekPT/draft-pinto-cbap-1
+          ref: 382d63c43cfd2e66bad54bd819f333a4189cdcd0
+          path: upstream
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.10'
+      - name: Check the approved files and reproduce all three runs
+        working-directory: review/post-disclosure/negative-v2
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum --check SHA256SUMS
+          for mode in normal repeat optimized; do
+            flags=(-I -B)
+            if [[ "$mode" == optimized ]]; then flags+=(-O); fi
+            python "${flags[@]}" replay.py --cold "$GITHUB_WORKSPACE/review" --upstream "$GITHUB_WORKSPACE/upstream" --out "$RUNNER_TEMP/$mode.json"
+            cmp "$mode.json" "$RUNNER_TEMP/$mode.json"
+          done
+          git diff --exit-code
